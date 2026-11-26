@@ -1,0 +1,18 @@
+
+FINAL VERIFIED SUMMARY (2026-11-20)
+Environment: work/mirrorbot-vision (original work/mirrorbot-conda unchanged)
+Python 3.11.18; mediapipe 0.10.35; opencv-contrib-python 4.14.0.94; numpy 2.4.6; PyBullet Python metadata 3.2.5; pytest 9.2.0.
+CPU HandLandmarker model creation and two blank VIDEO frames at timestamps 0/33 succeeded; zero hands is expected for blank input and is not real-hand evidence.
+PyBullet DIRECT connect/disconnect succeeded. pip check: No broken requirements found.
+Only opencv-contrib-python installed, not opencv-python.
+Official model version 1 downloaded to project models/hand_landmarker.task; 7819105 bytes; SHA256 fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1.
+Official model card page 2 says Apache License 2.0.
+Camera 0 DSHOW: default sandbox open failed; require_escalated probe read 10 frames at 640x480 successfully, then released.
+Camera 1 DSHOW: require_escalated probe did not open. No camera images or video were saved/transmitted.
+MediaPipe native Clearcut metrics upload attempt failed in sandbox with ConnectFailed 12007; CPU inference still succeeded. Installed Python/C options expose no opt-out. Official maintainer confirms no opt-out API in issue 6291; input data remains on device per official terms.
+Logs: vision-pip-install.log; vision-sdk-probe.log; vision-pip-check.log; camera-0-dshow.log; camera-0-dshow-escalated.log; camera-1-dshow-escalated.log.
+Source URLs:
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20(Lite_Full)%20with%20Fairness%20Oct%202021.pdf
+https://github.com/google-ai-edge/mediapipe/issues/6291
+https://developers.google.com/edge/mediapipe/legal/tos

@@ -1,0 +1,22 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1795172083.685338   27984 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1795172083.691128   27984 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1795172084.282917    4156 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "REPO_ROOT\src\mirrorbot\__main__.py", line 4, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "REPO_ROOT\src\mirrorbot\cli.py", line 147, in main
+    return args.handler(args)
+           ^^^^^^^^^^^^^^^^^^
+  File "REPO_ROOT\src\mirrorbot\cli.py", line 100, in run_teaching
+    return run_app(args)
+           ^^^^^^^^^^^^^
+  File "REPO_ROOT\src\mirrorbot\app.py", line 334, in run_app
+    window.close()
+  File "REPO_ROOT\src\mirrorbot\app.py", line 245, in close
+    self.cv.destroyWindow(self.name)
+cv2.error: OpenCV(4.14.0) D:\a\opencv-python\opencv-python\opencv\modules\highgui\src\window_w32.cpp:1261: error: (-27:Null pointer) NULL window: 'MirrorBot | Teach and Replay' in function 'cvDestroyWindow'
+

@@ -1,0 +1,112 @@
+{
+  "https://opensource.org/license/mit": [
+    "docs/LICENSING_OPTIONS.md"
+  ],
+  "https://www.apache.org/licenses/LICENSE-2.0": [
+    "docs/LICENSING_OPTIONS.md"
+  ],
+  "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task": [
+    "docs/PHASE2_3_EVIDENCE.md",
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://developers.google.com/edge/mediapipe/legal/tos": [
+    "docs/PHASE2_3_EVIDENCE.md",
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/google-ai-edge/mediapipe/issues/6291": [
+    "docs/PHASE2_3_EVIDENCE.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/en/Quick_start/system-burn/burn-sd-card": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/Basic_Application/pydev_demo_sample/RDK_X5/usb_camera_sample": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/Quick_start/remote_login": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/tros_doc/en/Quick_start/changelog": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/tree/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/palm_detection_mediapipe/tree/1e70dc0788301c4246c07c92bb0b8a778f5af864": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/rdk_model_zoo/tree/13d69a032eeaa88c7ba425a7056bbfc9e5b0ffc7": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/CHANGELOG.md": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/Basic_Application/multi_media_sp_dev_api/RDK_X5/pydev_multimedia_api_x5/ai-python-api": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/model_zoo_doc/blob/main/docs/infer_api_ref.md": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/Advanced_development/toolchain_development/intermediate/environment_config": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://developer.d-robotics.cc/rdk_x_doc/Advanced_development/toolchain_development/intermediate/ptq_process": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/src/mono2d_hand_lmk_node.cpp#L434-L447": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/src/post_process/hand_lmk_parser.cpp#L40-L67": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/src/post_process/gesture.cpp#L74-L80": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/launch/hand_landmarks.launch.py": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/LICENSE": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/D-Robotics/palm_detection_mediapipe/blob/1e70dc0788301c4246c07c92bb0b8a778f5af864/README.md": [
+    "docs/RDK_INTEGRATION.md"
+  ],
+  "https://github.com/bulletphysics/bullet3/blob/master/LICENSE.txt": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/google-ai-edge/mediapipe/blob/v0.10.35/LICENSE": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/opencv/opencv/blob/4.14.0/LICENSE": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/opencv/opencv-python/blob/4.x/LICENSE.txt": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/numpy/numpy/blob/v2.4.6/LICENSE.txt": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/python-pillow/Pillow/blob/13.0.0/LICENSE": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/pytest-dev/pytest/blob/9.2.0/LICENSE": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/pypa/setuptools/blob/main/LICENSE": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/pypa/wheel/blob/main/LICENSE.txt": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/opencv/opencv-python/blob/4.x/README.md#licensing": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/bulletphysics/bullet3/tree/master/examples/pybullet/gym/pybullet_data/franka_panda": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://github.com/bulletphysics/bullet3/blob/master/examples/pybullet/gym/pybullet_data/plane.urdf": [
+    "docs/THIRD_PARTY.md"
+  ],
+  "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf": [
+    "docs/THIRD_PARTY.md"
+  ]
+}

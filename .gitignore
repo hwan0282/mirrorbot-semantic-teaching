@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.simenv/
+runtime.local.json
+.visionenv/
+runtime.vision.local.json
+.env
+*.egg-info/
+build/
+dist/
+.coverage
+.vscode/
+.idea/
+# Generated outputs / camera footage / downloaded models
+runs/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.task
+*.bin
+*.pt
+!demo/.gitkeep

@@ -1,0 +1,100 @@
+........................................................................ [ 33%]
+........................................................................ [ 67%]
+.......F...F.........................................................    [100%]
+================================== FAILURES ===================================
+__ test_real_saved_task_replans_and_logs_all_positive_and_negative_attempts ___
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_real_saved_task_replans_a0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001A0DECEAD90>
+
+    def test_real_saved_task_replans_and_logs_all_positive_and_negative_attempts(tmp_path, monkeypatch):
+        def forbidden_input(*args, **kwargs):
+            raise AssertionError("Evaluation must never even create a camera pipeline")
+    
+        monkeypatch.setattr(HandInput, "__init__", forbidden_input)
+        original_reset = PyBulletScene.reset
+        reset_threads = []
+    
+        def reset(world, *args, **kwargs):
+            reset_threads.append(current_thread())
+            assert current_thread() is not main_thread()
+            return original_reset(world, *args, **kwargs)
+    
+        monkeypatch.setattr(PyBulletScene, "reset", reset)
+        paths = setup_files(tmp_path, [
+            case("left", [0.45, -0.14, 0.08], "success"),
+            case("short", [0.52, 0.18, 0.08], "success"),
+            case("unreachable", [0.90, 0, 0.08], "execution_failure"),
+            case("bad", [0.57, 0, 0.02], "invalid_position"),
+        ])
+        before = paths[0].read_bytes()
+        report = evaluate_starts(*paths)
+        assert report["completed"] and report["expectations_met"]
+        assert report["attempts"] == report["attempts_planned"] == 4
+        assert report["successes"] == 2 and report["execution_failures"] == 1
+        assert report["invalid_positions"] == 1 and report["runtime_errors"] == 0
+        assert paths[0].read_bytes() == before
+        assert report["task_sha256"] == hashlib.sha256(before).hexdigest()
+        assert len(reset_threads) == 6  # each physical attempt: initial world then selected reset
+        for trial in report["trials"][:3]:
+            assert trial["camera_reads_during"] == 0
+            assert trial["actual_start_m"][:2] == pytest.approx(trial["requested_start_m"][:2], abs=1e-3)
+            approach = trial["result"]["motion_steps"][0]["xyz_m"]
+            assert approach[:2] == trial["actual_start_m"][:2]
+            assert trial["scene_revision"] == 2
+            assert trial["execution_elapsed_s"] > 0
+        assert "workspace" in report["trials"][2]["failure_reason"]
+        invalid = report["trials"][3]
+        assert invalid["target_error_m"] is None and invalid["execution_elapsed_s"] is None
+        assert all(t["task_unchanged"] and t["attempt_elapsed_s"] > 0 for t in report["trials"])
+>       assert json.loads(paths[2].read_text()) == report
+E       AssertionError: assert {'schema_vers...ne_B'}]}, ...} == {'schema_vers...ne_B'}]}, ...}
+E         
+E         Omitting 19 identical items, use -vv to show
+E         Differing items:
+E         {'trials': [{'case_id': 'left', 'repetition': 1, 'expected_outcome': 'success', 'requested_start_m': [0.45, -0.14, 0.0...'case_id': 'bad', 'repetition': 1, 'expected_outcome': 'invalid_position', 'requested_start_m': [0.57, 0, 0.02], ...}]} != {'trials': [{'case_id': 'left', 'repetition': 1, 'expected_outcome': 'success', 'requested_start_m': [0.45, -0.14, 0.0...'case_id': 'bad', 'repetition': 1, 'expected_outcome': 'invalid_position', 'requested_start_m': [0.57, 0, 0.02], ...}]}
+E         Use -v to get more diff
+
+tests\test_start_evaluation.py:74: AssertionError
+---------------------------- Captured stdout call -----------------------------
+left #1: success; expected=True; error_m=0.00013919815087204589; elapsed_s=4.397; reason=None
+short #1: success; expected=True; error_m=6.238015031403442e-05; elapsed_s=3.773; reason=None
+unreachable #1: execution_failure; expected=True; error_m=0.44416424294479334; elapsed_s=0.855; reason=Step 1 (move) failed: TCP target outside bounded simulation workspace
+bad #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube z must be between resting center 0.070 and 0.550 m
+Recorded 4 attempts: 2 successful, 1 execution failures, 1 invalid, 0 runtime errors. Protocol matched: True
+_ test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success _
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_worker_failure_preserves_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001A0E268C990>
+
+    def test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success(tmp_path, monkeypatch):
+        from mirrorbot.sim import session
+    
+        def fail(*args, **kwargs):
+            raise RuntimeError("injected physics worker failure")
+    
+        monkeypatch.setattr(session, "run_trial", fail)
+        paths = setup_files(tmp_path, [case("worker_error", [0.57, 0, 0.08], "success")])
+        report = evaluate_starts(*paths)
+        assert report["completed"] and not report["expectations_met"]
+        assert report["runtime_errors"] == 1 and report["successes"] == 0
+        trial = report["trials"][0]
+>       assert "injected physics worker failure" in trial["failure_reason"]
+E       AssertionError: assert 'injected physics worker failure' in 'Replay did not publish exactly one measured result'
+
+tests\test_start_evaluation.py:143: AssertionError
+---------------------------- Captured stdout call -----------------------------
+Traceback (most recent call last):
+  File "REPO_ROOT\src\mirrorbot\sim\session.py", line 130, in _run
+    result = run_trial(world, command.task, stop_requested=self._stop.is_set,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "REPO_ROOT\tests\test_start_evaluation.py", line 135, in fail
+    raise RuntimeError("injected physics worker failure")
+RuntimeError: injected physics worker failure
+
+worker_error #1: runtime_error; expected=False; error_m=None; elapsed_s=0.764; reason=Replay did not publish exactly one measured result
+Recorded 1 attempts: 0 successful, 0 execution failures, 0 invalid, 1 runtime errors. Protocol matched: False
+=========================== short test summary info ===========================
+FAILED tests/test_start_evaluation.py::test_real_saved_task_replans_and_logs_all_positive_and_negative_attempts
+FAILED tests/test_start_evaluation.py::test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success
+2 failed, 211 passed in 155.49s (0:02:35)

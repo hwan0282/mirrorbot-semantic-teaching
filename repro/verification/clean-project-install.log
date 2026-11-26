@@ -1,0 +1,13 @@
+Obtaining <ISOLATED_SOURCE>
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: mirrorbot-rdk
+  Building editable for mirrorbot-rdk (pyproject.toml): started
+  Building editable for mirrorbot-rdk (pyproject.toml): finished with status 'done'
+  Created wheel for mirrorbot-rdk: filename=mirrorbot_rdk-0.1.0-0.editable-py3-none-any.whl size=5916 sha256=616b692e5a1d794ee9753c2cd6bc3a0ce1a2e632734a1ffc1f4db7efa51f00d0
+  Stored in directory: <AUDIT_WORK>\build-temp\pip-ephem-wheel-cache-xf9vvp94\wheels\c2\d6\f6\ad8854b795172a094c28d79a92b246db3b573ee0f3a1b2df0e
+Successfully built mirrorbot-rdk
+Installing collected packages: mirrorbot-rdk
+Successfully installed mirrorbot-rdk-0.1.0

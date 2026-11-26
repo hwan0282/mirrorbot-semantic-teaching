@@ -1,0 +1,19 @@
+{
+  "input_kind": "manual_events",
+  "events": [
+    {"action": "begin"},
+    {"action": "wait"},
+    {"action": "pointer", "x": 0.28, "y": 0.50},
+    {"action": "pinch"},
+    {"action": "pointer", "x": 0.72, "y": 0.16},
+    {"action": "pinch"},
+    {"action": "confirm"},
+    {"action": "wait"},
+    {"action": "save"},
+    {"action": "reset"},
+    {"action": "wait"},
+    {"action": "load"},
+    {"action": "replay"},
+    {"action": "wait"}
+  ]
+}

@@ -1,0 +1,12 @@
+pybullet build time: Oct 21 2025 11:46:21
+default #1: success; expected=True; error_m=6.463372467049588e-05; elapsed_s=1.067; reason=None
+near_left #1: success; expected=True; error_m=0.00013919815087204589; elapsed_s=0.886; reason=None
+far_right #1: success; expected=True; error_m=6.912776462569248e-05; elapsed_s=1.664; reason=None
+left_positive_y #1: success; expected=True; error_m=6.182204353443039e-05; elapsed_s=4.014; reason=None
+right_positive_y #1: success; expected=True; error_m=6.365035440332001e-05; elapsed_s=3.899; reason=None
+short_transfer #1: success; expected=True; error_m=6.238015031403442e-05; elapsed_s=4.016; reason=None
+outside_tcp_workspace #1: execution_failure; expected=True; error_m=0.44416424294479334; elapsed_s=0.901; reason=Step 1 (move) failed: TCP target outside bounded simulation workspace
+off_table #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube x must keep its complete footprint on the table (0.125..0.975 m)
+below_table #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube z must be between resting center 0.070 and 0.550 m
+not_numeric #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Coordinates must be numeric
+Recorded 10 attempts: 6 successful, 1 execution failures, 3 invalid, 0 runtime errors. Protocol matched: True

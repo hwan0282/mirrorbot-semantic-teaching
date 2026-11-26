@@ -1,0 +1,602 @@
+[
+  {
+    "elapsed_s": 0.015,
+    "source_mtime": 1795188767.3805153,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2809
+  },
+  {
+    "elapsed_s": 0.828,
+    "source_mtime": 1795188768.4016285,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2840
+  },
+  {
+    "elapsed_s": 1.844,
+    "source_mtime": 1795188769.4089382,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2869
+  },
+  {
+    "elapsed_s": 2.875,
+    "source_mtime": 1795188770.433367,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2900
+  },
+  {
+    "elapsed_s": 3.89,
+    "source_mtime": 1795188771.4418552,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2930
+  },
+  {
+    "elapsed_s": 4.906,
+    "source_mtime": 1795188772.4322515,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2960
+  },
+  {
+    "elapsed_s": 5.922,
+    "source_mtime": 1795188773.4572904,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 2991
+  },
+  {
+    "elapsed_s": 6.937,
+    "source_mtime": 1795188774.4682438,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3021
+  },
+  {
+    "elapsed_s": 7.953,
+    "source_mtime": 1795188775.489348,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3052
+  },
+  {
+    "elapsed_s": 8.969,
+    "source_mtime": 1795188776.4981227,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3082
+  },
+  {
+    "elapsed_s": 10.0,
+    "source_mtime": 1795188777.5204368,
+    "tracking": true,
+    "gesture": "OPEN / READY",
+    "starts": 4,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3113
+  },
+  {
+    "elapsed_s": 10.828,
+    "source_mtime": 1795188778.5117106,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3143
+  },
+  {
+    "elapsed_s": 11.844,
+    "source_mtime": 1795188779.5208218,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3173
+  },
+  {
+    "elapsed_s": 12.875,
+    "source_mtime": 1795188780.5120504,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3203
+  },
+  {
+    "elapsed_s": 13.906,
+    "source_mtime": 1795188781.535882,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3234
+  },
+  {
+    "elapsed_s": 14.922,
+    "source_mtime": 1795188782.54337,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3264
+  },
+  {
+    "elapsed_s": 15.953,
+    "source_mtime": 1795188783.5673347,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3295
+  },
+  {
+    "elapsed_s": 16.984,
+    "source_mtime": 1795188784.5765817,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3325
+  },
+  {
+    "elapsed_s": 18.0,
+    "source_mtime": 1795188785.599672,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3356
+  },
+  {
+    "elapsed_s": 19.015,
+    "source_mtime": 1795188786.5917745,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3386
+  },
+  {
+    "elapsed_s": 20.031,
+    "source_mtime": 1795188787.6005106,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3416
+  },
+  {
+    "elapsed_s": 21.062,
+    "source_mtime": 1795188788.5906384,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3446
+  },
+  {
+    "elapsed_s": 22.078,
+    "source_mtime": 1795188789.632638,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3477
+  },
+  {
+    "elapsed_s": 23.094,
+    "source_mtime": 1795188790.622407,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3507
+  },
+  {
+    "elapsed_s": 24.109,
+    "source_mtime": 1795188791.6562057,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3538
+  },
+  {
+    "elapsed_s": 25.125,
+    "source_mtime": 1795188792.657529,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3568
+  },
+  {
+    "elapsed_s": 26.14,
+    "source_mtime": 1795188793.683254,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3599
+  },
+  {
+    "elapsed_s": 27.156,
+    "source_mtime": 1795188794.720648,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3630
+  },
+  {
+    "elapsed_s": 28.172,
+    "source_mtime": 1795188795.743338,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3661
+  },
+  {
+    "elapsed_s": 29.187,
+    "source_mtime": 1795188796.736244,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3691
+  },
+  {
+    "elapsed_s": 30.219,
+    "source_mtime": 1795188797.7441938,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3721
+  },
+  {
+    "elapsed_s": 31.234,
+    "source_mtime": 1795188798.7673926,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3752
+  },
+  {
+    "elapsed_s": 32.25,
+    "source_mtime": 1795188799.8085136,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3783
+  },
+  {
+    "elapsed_s": 33.265,
+    "source_mtime": 1795188800.8304546,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3814
+  },
+  {
+    "elapsed_s": 34.281,
+    "source_mtime": 1795188801.8314998,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3844
+  },
+  {
+    "elapsed_s": 35.297,
+    "source_mtime": 1795188802.8345506,
+    "tracking": true,
+    "gesture": "PINCH HELD",
+    "starts": 5,
+    "ends": 4,
+    "losses": 5,
+    "frames_read": 3874
+  },
+  {
+    "elapsed_s": 36.109,
+    "source_mtime": 1795188803.8254514,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 3904
+  },
+  {
+    "elapsed_s": 37.14,
+    "source_mtime": 1795188804.8497286,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 3935
+  },
+  {
+    "elapsed_s": 38.156,
+    "source_mtime": 1795188805.8577204,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 3965
+  },
+  {
+    "elapsed_s": 39.172,
+    "source_mtime": 1795188806.8816154,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 3996
+  },
+  {
+    "elapsed_s": 40.187,
+    "source_mtime": 1795188807.8886745,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4026
+  },
+  {
+    "elapsed_s": 41.219,
+    "source_mtime": 1795188808.9123561,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4057
+  },
+  {
+    "elapsed_s": 42.219,
+    "source_mtime": 1795188809.9074867,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4087
+  },
+  {
+    "elapsed_s": 43.25,
+    "source_mtime": 1795188810.9145732,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4117
+  },
+  {
+    "elapsed_s": 44.265,
+    "source_mtime": 1795188811.9059057,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4147
+  },
+  {
+    "elapsed_s": 45.281,
+    "source_mtime": 1795188812.945425,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4178
+  },
+  {
+    "elapsed_s": 46.297,
+    "source_mtime": 1795188813.937822,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4208
+  },
+  {
+    "elapsed_s": 47.312,
+    "source_mtime": 1795188814.96265,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4239
+  },
+  {
+    "elapsed_s": 48.328,
+    "source_mtime": 1795188815.9697392,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4269
+  },
+  {
+    "elapsed_s": 49.359,
+    "source_mtime": 1795188816.998337,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4300
+  },
+  {
+    "elapsed_s": 50.375,
+    "source_mtime": 1795188818.031773,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4331
+  },
+  {
+    "elapsed_s": 51.39,
+    "source_mtime": 1795188819.0589707,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4362
+  },
+  {
+    "elapsed_s": 52.406,
+    "source_mtime": 1795188820.0822287,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4393
+  },
+  {
+    "elapsed_s": 53.437,
+    "source_mtime": 1795188821.0886312,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4423
+  },
+  {
+    "elapsed_s": 54.453,
+    "source_mtime": 1795188822.1151075,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4454
+  },
+  {
+    "elapsed_s": 55.484,
+    "source_mtime": 1795188823.1214266,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4484
+  },
+  {
+    "elapsed_s": 56.515,
+    "source_mtime": 1795188824.1441534,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4515
+  },
+  {
+    "elapsed_s": 57.547,
+    "source_mtime": 1795188825.1373007,
+    "tracking": true,
+    "gesture": "OPEN / READY",
+    "starts": 5,
+    "ends": 4,
+    "losses": 6,
+    "frames_read": 4545
+  },
+  {
+    "elapsed_s": 58.562,
+    "source_mtime": 1795188826.145992,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 7,
+    "frames_read": 4575
+  },
+  {
+    "elapsed_s": 59.594,
+    "source_mtime": 1795188827.1379373,
+    "tracking": false,
+    "gesture": "NO HAND - open hand to re-arm",
+    "starts": 5,
+    "ends": 4,
+    "losses": 7,
+    "frames_read": 4605
+  }
+]

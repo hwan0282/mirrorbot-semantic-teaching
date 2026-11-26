@@ -1,0 +1,11 @@
+{
+  "index": 0,
+  "requested_backend": "DSHOW",
+  "opened": true,
+  "frames_read": 10,
+  "backend": "DSHOW",
+  "resolution": [
+    640,
+    480
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "powershell_location": "WORKSPACE_ROOT\\work",
+  "dotnet_current_directory": "REPO_ROOT",
+  "relative_environment": ".\\phase5f-clean-env",
+  "dotnet_full_path": "REPO_ROOT\\phase5f-clean-env",
+  "powershell_full_path": "PYTHON_ENV",
+  "expected_python_exists": true,
+  "original_launcher_error": "Create the conda environment in README first, or pass -EnvironmentPrefix."
+}

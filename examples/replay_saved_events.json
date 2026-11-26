@@ -1,0 +1,11 @@
+{
+  "input_kind": "manual_events",
+  "events": [
+    {"action": "replay"},
+    {"action": "wait"},
+    {"action": "reset", "cube_position_m": [0.45, -0.14, 0.08]},
+    {"action": "wait"},
+    {"action": "replay"},
+    {"action": "wait"}
+  ]
+}

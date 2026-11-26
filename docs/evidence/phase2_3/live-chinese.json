@@ -1,0 +1,264 @@
+{
+  "input_mode": "webcam",
+  "input_active": false,
+  "camera_reads": 8759,
+  "tracking": false,
+  "gesture": "INPUT CLOSED",
+  "pointer": null,
+  "selected_object": "red_cube",
+  "selected_zone": "zone_B",
+  "message": "Calibration: sweep OPEN hand left/right/up/down (0.0s left)",
+  "error": null,
+  "calibration_stage": null,
+  "calibration_samples": 71,
+  "calibration": {
+    "x_min": 0.4555099308490753,
+    "y_min": 0.330341100692749,
+    "x_max": 0.8444265127182007,
+    "y_max": 0.8935104608535767,
+    "mirror_x": false
+  },
+  "statistics": {
+    "frames_read": 8759,
+    "frames_with_hand": 3168,
+    "tracking_losses": 9,
+    "pinch_starts": 5,
+    "pinch_ends": 4
+  },
+  "task": {
+    "schema_version": 1,
+    "name": "gesture_taught_red_cube_to_B",
+    "actions": [
+      {
+        "action": "pick",
+        "object_id": "red_cube"
+      },
+      {
+        "action": "place",
+        "zone_id": "zone_B"
+      }
+    ]
+  },
+  "state": "RECORDED",
+  "events": [
+    {
+      "elapsed_s": 0.0,
+      "event": "task_restored",
+      "path": "REPO_ROOT\\runs\\taught-task.json",
+      "task": {
+        "schema_version": 1,
+        "name": "gesture_taught_red_cube_to_B",
+        "actions": [
+          {
+            "action": "pick",
+            "object_id": "red_cube"
+          },
+          {
+            "action": "place",
+            "zone_id": "zone_B"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_s": 1.625,
+      "event": "ready"
+    },
+    {
+      "elapsed_s": 79.094,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 79.094,
+      "event": "calibration_started",
+      "duration_s": 5.0
+    },
+    {
+      "elapsed_s": 84.094,
+      "event": "calibration_saved",
+      "bounds": {
+        "x_min": 0.4370678663253784,
+        "y_min": 0.257392019033432,
+        "x_max": 0.8094918727874756,
+        "y_max": 0.4081050455570221,
+        "mirror_x": false
+      },
+      "samples": 37
+    },
+    {
+      "elapsed_s": 100.422,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 117.5,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 128.657,
+      "event": "input_closed",
+      "frames_read": 1465
+    },
+    {
+      "elapsed_s": 128.657,
+      "event": "stop_requested"
+    },
+    {
+      "elapsed_s": 130.125,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 130.125,
+      "event": "calibration_started",
+      "duration_s": 5.0
+    },
+    {
+      "elapsed_s": 135.141,
+      "event": "calibration_saved",
+      "bounds": {
+        "x_min": 0.4555099308490753,
+        "y_min": 0.330341100692749,
+        "x_max": 0.8444265127182007,
+        "y_max": 0.8935104608535767,
+        "mirror_x": false
+      },
+      "samples": 91
+    },
+    {
+      "elapsed_s": 136.922,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 139.453,
+      "event": "calibration_started",
+      "duration_s": 5.0
+    },
+    {
+      "elapsed_s": 144.453,
+      "event": "calibration_failed",
+      "message": "Move your hand farther left/right AND up/down, then click Calibrate again.",
+      "samples": 71
+    },
+    {
+      "elapsed_s": 147.297,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.23304859241946763,
+        0.4783866371647136
+      ],
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 147.828,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 148.625,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.21123627620954225,
+        0.5196174723080509
+      ],
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 149.25,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 150.141,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.21121987758503433,
+        0.5703952007183428
+      ],
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 151.125,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 153.813,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.5764983189494153,
+        0.5285200246305888
+      ],
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 154.813,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 158.125,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 170.828,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 185.36,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.478697075642487,
+        0.3787983888089578
+      ],
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 211.344,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 233.625,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 245.0,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 252.172,
+      "event": "tracking_lost",
+      "state": "RECORDED"
+    },
+    {
+      "elapsed_s": 372.969,
+      "event": "window_exit_requested",
+      "reason": "quit_button_or_key"
+    },
+    {
+      "elapsed_s": 373.25,
+      "event": "input_closed",
+      "frames_read": 8759
+    },
+    {
+      "elapsed_s": 373.282,
+      "event": "application_closed"
+    }
+  ],
+  "executions": [],
+  "grasp_model": "proximity-checked fixed constraint, not frictional grasp",
+  "object_pose_source": "PyBullet internal state"
+}

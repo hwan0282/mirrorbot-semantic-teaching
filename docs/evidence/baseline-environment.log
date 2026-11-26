@@ -1,0 +1,3 @@
+pybullet build time: Oct 21 2025 11:46:21
+{"python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]", "python_executable": "WORKSPACE_ROOT\\work\\mirrorbot-conda\\python.exe", "pybullet_metadata": "3.2.5", "pybullet_api": 202010061, "pybullet_file": "WORKSPACE_ROOT\\work\\mirrorbot-conda\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd", "data_path": "WORKSPACE_ROOT\\work\\mirrorbot-conda\\Lib\\site-packages\\pybullet_data"}
+DIRECT client: 0

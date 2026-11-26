@@ -1,0 +1,35 @@
+pybullet build time: Oct 21 2025 11:46:21
+SIMULATION: proximity-checked fixed attachment; positions from PyBullet state.
+GUI software stop: Q or Escape. Reset starts a fresh trial.
+Step 1/8: move
+Step 2/8: move
+Step 3/8: grasp
+Step 4/8: move
+Step 5/8: move
+Step 6/8: move
+Step 7/8: release
+Step 8/8: move
+Trial 1: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Result: 1/1 successful trials.
+starting thread 0
+started testThreads thread 0 with threadHandle 0000000000000264
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 - Build 32.0.101.6881
+Vendor = Intel
+Renderer = Intel(R) RaptorLake-S Mobile Graphics Controller
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 0000000000000534
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 0000000000000534 exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 0000000000000264 exiting
+Thread TERMINATED

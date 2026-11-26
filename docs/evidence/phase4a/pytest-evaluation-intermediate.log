@@ -1,0 +1,37 @@
+....F.                                                                   [100%]
+================================== FAILURES ===================================
+_ test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success _
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_worker_failure_preserves_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001DF20BA0F50>
+
+    def test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success(tmp_path, monkeypatch):
+        from mirrorbot.sim import session
+    
+        def fail(*args, **kwargs):
+            raise RuntimeError("injected physics worker failure")
+    
+        monkeypatch.setattr(session, "run_trial", fail)
+        paths = setup_files(tmp_path, [case("worker_error", [0.57, 0, 0.08], "success")])
+        report = evaluate_starts(*paths)
+        assert report["completed"] and not report["expectations_met"]
+        assert report["runtime_errors"] == 1 and report["successes"] == 0
+        trial = report["trials"][0]
+>       assert "injected physics worker failure" in trial["failure_reason"]
+E       AssertionError: assert 'injected physics worker failure' in 'Replay did not publish exactly one measured result'
+
+tests\test_start_evaluation.py:143: AssertionError
+---------------------------- Captured stdout call -----------------------------
+Traceback (most recent call last):
+  File "REPO_ROOT\src\mirrorbot\sim\session.py", line 130, in _run
+    result = run_trial(world, command.task, stop_requested=self._stop.is_set,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "REPO_ROOT\tests\test_start_evaluation.py", line 135, in fail
+    raise RuntimeError("injected physics worker failure")
+RuntimeError: injected physics worker failure
+
+worker_error #1: runtime_error; expected=False; error_m=None; elapsed_s=0.927; reason=Replay did not publish exactly one measured result
+Recorded 1 attempts: 0 successful, 0 execution failures, 0 invalid, 1 runtime errors. Protocol matched: False
+=========================== short test summary info ===========================
+FAILED tests/test_start_evaluation.py::test_worker_failure_preserves_original_reason_instead_of_treating_idle_as_success
+1 failed, 5 passed in 13.61s

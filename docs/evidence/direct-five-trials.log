@@ -1,0 +1,9 @@
+pybullet build time: Oct 21 2025 11:46:21
+SIMULATION: proximity-checked fixed attachment; positions from PyBullet state.
+GUI software stop: Q or Escape. Reset starts a fresh trial.
+Trial 1: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Trial 2: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Trial 3: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Trial 4: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Trial 5: PASS; error=0.000065 m; lift=0.249 m; reason=None
+Result: 5/5 successful trials.

@@ -1,0 +1,15 @@
+{
+  "input_kind": "manual_events",
+  "events": [
+    {"action": "replay"},
+    {"action": "wait"},
+    {"action": "reset", "cube_position_m": [0.52, 0.18, 0.08]},
+    {"action": "wait"},
+    {"action": "replay"},
+    {"action": "wait"},
+    {"action": "reset", "cube_position_m": [0.65, -0.18, 0.08]},
+    {"action": "wait"},
+    {"action": "replay"},
+    {"action": "wait"}
+  ]
+}

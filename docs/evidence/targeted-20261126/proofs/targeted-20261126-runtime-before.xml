@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="8" time="1.643" timestamp="2026-11-26T22:52:25.137720+08:00" hostname="REDACTED_HOST"><testcase classname="tests.test_runtime_release_fixes" name="test_input_close_failure_submits_nothing_and_reset_recovers_real_execution[close-only]" file="tests\test_runtime_release_fixes.py" line="69" time="1.069"><failure message="AssertionError: assert &lt;TeachingStat...: 'EXECUTING'&gt; == &lt;TeachingState.ERROR: 'ERROR'&gt;&#10;  &#10;  - ERROR&#10;  + EXECUTING">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_input_close_failure_submi0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000023DD10FE510&gt;
+stop_also_fails = False
+
+    @pytest.mark.parametrize("stop_also_fails", [False, True], ids=["close-only", "close-and-stop"])
+    def test_input_close_failure_submits_nothing_and_reset_recovers_real_execution(tmp_path, monkeypatch, stop_also_fails):
+        original = RuntimeError("injected capture close failure")
+        original.add_note("tracker secondary failure retained from adapter")
+        pipeline = FaultInput(original)
+        saved_task().save(tmp_path / "task.json")
+        runtime = make_runtime(tmp_path, input_pipeline=pipeline)
+        submitted = []
+        real_execute, real_stop = runtime.session.execute, runtime.session.stop
+    
+        def execute(task):
+            submitted.append(task)
+            return real_execute(task)
+    
+        stop_failure = RuntimeError("injected stop notification failure")
+    
+        def stop():
+            nonlocal stop_failure
+            real_stop()
+            if stop_also_fails and stop_failure is not None:
+                failure, stop_failure = stop_failure, None
+                raise failure
+    
+        monkeypatch.setattr(runtime.session, "execute", execute)
+        monkeypatch.setattr(runtime.session, "stop", stop)
+        try:
+            wait(runtime, lambda: runtime.ready)
+            with pytest.raises(RuntimeError) as caught:
+                runtime.confirm()
+            assert caught.value is original
+&gt;           assert runtime.controller.state == TeachingState.ERROR
+E           AssertionError: assert &lt;TeachingStat...: 'EXECUTING'&gt; == &lt;TeachingState.ERROR: 'ERROR'&gt;
+E             
+E             - ERROR
+E             + EXECUTING
+
+tests\test_runtime_release_fixes.py:100: AssertionError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_input_close_failure_submits_nothing_and_reset_recovers_real_execution[close-and-stop]" file="tests\test_runtime_release_fixes.py" line="69" time="0.104"><failure message="RuntimeError: injected stop notification failure&#10;Cleanup stage: physics stop request">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_input_close_failure_submi1')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000023DD1347550&gt;
+stop_also_fails = True
+
+    @pytest.mark.parametrize("stop_also_fails", [False, True], ids=["close-only", "close-and-stop"])
+    def test_input_close_failure_submits_nothing_and_reset_recovers_real_execution(tmp_path, monkeypatch, stop_also_fails):
+        original = RuntimeError("injected capture close failure")
+        original.add_note("tracker secondary failure retained from adapter")
+        pipeline = FaultInput(original)
+        saved_task().save(tmp_path / "task.json")
+        runtime = make_runtime(tmp_path, input_pipeline=pipeline)
+        submitted = []
+        real_execute, real_stop = runtime.session.execute, runtime.session.stop
+    
+        def execute(task):
+            submitted.append(task)
+            return real_execute(task)
+    
+        stop_failure = RuntimeError("injected stop notification failure")
+    
+        def stop():
+            nonlocal stop_failure
+            real_stop()
+            if stop_also_fails and stop_failure is not None:
+                failure, stop_failure = stop_failure, None
+                raise failure
+    
+        monkeypatch.setattr(runtime.session, "execute", execute)
+        monkeypatch.setattr(runtime.session, "stop", stop)
+        try:
+            wait(runtime, lambda: runtime.ready)
+            with pytest.raises(RuntimeError) as caught:
+                runtime.confirm()
+            assert caught.value is original
+&gt;           assert runtime.controller.state == TeachingState.ERROR
+E           AssertionError: assert &lt;TeachingStat...: 'EXECUTING'&gt; == &lt;TeachingState.ERROR: 'ERROR'&gt;
+E             
+E             - ERROR
+E             + EXECUTING
+
+tests\test_runtime_release_fixes.py:100: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_input_close_failure_submi1')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000023DD1347550&gt;
+stop_also_fails = True
+
+    @pytest.mark.parametrize("stop_also_fails", [False, True], ids=["close-only", "close-and-stop"])
+    def test_input_close_failure_submits_nothing_and_reset_recovers_real_execution(tmp_path, monkeypatch, stop_also_fails):
+        original = RuntimeError("injected capture close failure")
+        original.add_note("tracker secondary failure retained from adapter")
+        pipeline = FaultInput(original)
+        saved_task().save(tmp_path / "task.json")
+        runtime = make_runtime(tmp_path, input_pipeline=pipeline)
+        submitted = []
+        real_execute, real_stop = runtime.session.execute, runtime.session.stop
+    
+        def execute(task):
+            submitted.append(task)
+            return real_execute(task)
+    
+        stop_failure = RuntimeError("injected stop notification failure")
+    
+        def stop():
+            nonlocal stop_failure
+            real_stop()
+            if stop_also_fails and stop_failure is not None:
+                failure, stop_failure = stop_failure, None
+                raise failure
+    
+        monkeypatch.setattr(runtime.session, "execute", execute)
+        monkeypatch.setattr(runtime.session, "stop", stop)
+        try:
+            wait(runtime, lambda: runtime.ready)
+            with pytest.raises(RuntimeError) as caught:
+                runtime.confirm()
+            assert caught.value is original
+            assert runtime.controller.state == TeachingState.ERROR
+            assert runtime.controller.task == saved_task()
+            assert runtime.software_stopped
+            assert runtime.session._stop.is_set()
+            assert not runtime.session.busy
+            assert submitted == [] and runtime.executions == []
+            assert not any(event["event"] == "execution_started" for event in runtime.events)
+            notes = "\n".join(original.__notes__)
+            assert "tracker secondary failure" in notes
+            if stop_also_fails:
+                assert "stop notification failure" in notes
+            runtime.read_input()  # retained input may still report active after a failed release
+            with pytest.raises(ValueError, match="Reset Scene"):
+                runtime.confirm()
+            runtime.reset()
+            wait(runtime, lambda: not runtime.session.busy and not runtime.software_stopped)
+            runtime.confirm()
+            wait(runtime, lambda: len(runtime.executions) == 1)
+            result = runtime.executions[0]
+            assert submitted == [saved_task()]
+            assert result["result"]["success"] and result["result"]["released"]
+            assert result["camera_reads_during"] == 0
+            assert runtime.controller.state == TeachingState.RECORDED
+            rejected = next(event for event in runtime.events if event["event"] == "execution_rejected")
+            assert rejected["reason"] == "input_close_failed"
+            assert "tracker secondary failure" in "\n".join(rejected["error_notes"])
+        finally:
+&gt;           runtime.close()
+
+tests\test_runtime_release_fixes.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\mirrorbot\interaction\runtime.py:668: in close
+    _raise_cleanup_errors(errors)
+src\mirrorbot\interaction\runtime.py:38: in _raise_cleanup_errors
+    raise first
+src\mirrorbot\interaction\runtime.py:632: in close
+    self.session.stop()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def stop():
+        nonlocal stop_failure
+        real_stop()
+        if stop_also_fails and stop_failure is not None:
+            failure, stop_failure = stop_failure, None
+&gt;           raise failure
+E           RuntimeError: injected stop notification failure
+E           Cleanup stage: physics stop request
+
+tests\test_runtime_release_fixes.py:91: RuntimeError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[broken-json]" file="tests\test_runtime_release_fixes.py" line="130" time="0.013"><failure message="json.decoder.JSONDecodeError: Expecting value: line 1 column 10 (char 9)">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_invalid_calibration_start0')
+capsys = &lt;_pytest.capture.CaptureFixture object at 0x0000023DD054F390&gt;
+contents = b'{"x_min":'
+
+    @pytest.mark.parametrize("contents", [b'{"x_min":', b'{"unexpected": true}', b'\xff\xfe'],
+                             ids=["broken-json", "wrong-structure", "invalid-utf8"])
+    def test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file(tmp_path, capsys, contents):
+        path = tmp_path / "calibration.json"
+        path.write_bytes(contents)
+&gt;       runtime = make_runtime(tmp_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_runtime_release_fixes.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_runtime_release_fixes.py:52: in make_runtime
+    return TeachingRuntime(manual=True, gui=False, task_path=tmp_path / "task.json",
+src\mirrorbot\interaction\runtime.py:155: in __init__
+    self.calibration = Calibration.from_dict(json.loads(calibration_path.read_text(encoding="utf-8")))
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\work\phase5f-clean-env\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\work\phase5f-clean-env\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;json.decoder.JSONDecoder object at 0x0000023DCDE12790&gt;, s = '{"x_min":'
+idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+&gt;           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 10 (char 9)
+
+..\..\work\phase5f-clean-env\Lib\json\decoder.py:355: JSONDecodeError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[wrong-structure]" file="tests\test_runtime_release_fixes.py" line="130" time="0.016"><failure message="ValueError: Invalid calibration document fields">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_invalid_calibration_start1')
+capsys = &lt;_pytest.capture.CaptureFixture object at 0x0000023DD16054D0&gt;
+contents = b'{"unexpected": true}'
+
+    @pytest.mark.parametrize("contents", [b'{"x_min":', b'{"unexpected": true}', b'\xff\xfe'],
+                             ids=["broken-json", "wrong-structure", "invalid-utf8"])
+    def test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file(tmp_path, capsys, contents):
+        path = tmp_path / "calibration.json"
+        path.write_bytes(contents)
+&gt;       runtime = make_runtime(tmp_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_runtime_release_fixes.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_runtime_release_fixes.py:52: in make_runtime
+    return TeachingRuntime(manual=True, gui=False, task_path=tmp_path / "task.json",
+src\mirrorbot\interaction\runtime.py:155: in __init__
+    self.calibration = Calibration.from_dict(json.loads(calibration_path.read_text(encoding="utf-8")))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+cls = &lt;class 'mirrorbot.interaction.teaching.Calibration'&gt;
+raw = {'unexpected': True}
+
+    @classmethod
+    def from_dict(cls, raw: object) -&gt; Calibration:
+        required = {"x_min", "y_min", "x_max", "y_max"}
+        if (not isinstance(raw, dict) or not required &lt;= set(raw)
+                or set(raw) - required - {"mirror_x"}):
+&gt;           raise ValueError("Invalid calibration document fields")
+E           ValueError: Invalid calibration document fields
+
+src\mirrorbot\interaction\teaching.py:79: ValueError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[invalid-utf8]" file="tests\test_runtime_release_fixes.py" line="130" time="0.005"><failure message="UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_invalid_calibration_start2')
+capsys = &lt;_pytest.capture.CaptureFixture object at 0x0000023DD14BE290&gt;
+contents = b'\xff\xfe'
+
+    @pytest.mark.parametrize("contents", [b'{"x_min":', b'{"unexpected": true}', b'\xff\xfe'],
+                             ids=["broken-json", "wrong-structure", "invalid-utf8"])
+    def test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file(tmp_path, capsys, contents):
+        path = tmp_path / "calibration.json"
+        path.write_bytes(contents)
+&gt;       runtime = make_runtime(tmp_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_runtime_release_fixes.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_runtime_release_fixes.py:52: in make_runtime
+    return TeachingRuntime(manual=True, gui=False, task_path=tmp_path / "task.json",
+src\mirrorbot\interaction\runtime.py:155: in __init__
+    self.calibration = Calibration.from_dict(json.loads(calibration_path.read_text(encoding="utf-8")))
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\work\phase5f-clean-env\Lib\pathlib.py:1059: in read_text
+    return f.read()
+           ^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;encodings.utf_8.IncrementalDecoder object at 0x0000023DD15D62D0&gt;
+input = b'\xff\xfe', final = True
+
+&gt;   ???
+E   UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+
+&lt;frozen codecs&gt;:322: UnicodeDecodeError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_calibration_replace_failure_preserves_previous_file_and_bounds_and_cleans_temp" file="tests\test_runtime_release_fixes.py" line="169" time="0.018"><failure message="AssertionError: assert Calibration(x...irror_x=False) == Calibration(x...irror_x=False)&#10;  &#10;  Omitting 1 identical items, use -vv to show&#10;  Differing attributes:&#10;  ['x_min', 'y_min', 'x_max', 'y_max']&#10;  &#10;  Drill down into differing attribute x_min:&#10;    x_min: 0.2 != 0.1...&#10;  &#10;  ...Full output truncated, use '-vv' to show">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_calibration_replace_failu0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000023DD14C2B90&gt;
+
+    def test_calibration_replace_failure_preserves_previous_file_and_bounds_and_cleans_temp(tmp_path, monkeypatch):
+        path = tmp_path / "calibration.json"
+        previous = Calibration(.1, .15, .85, .9)
+        original = (json.dumps(previous.as_dict(), separators=(",", ":")) + "\r\n").encode()
+        path.write_bytes(original)
+        runtime = preview_runtime(tmp_path)
+        actual_replace = Path.replace
+        attempted = []
+    
+        def fail_replace(self, target):
+            if Path(target) == path:
+                attempted.append(self)
+                assert path.read_bytes() == original
+                raise OSError("injected calibration replace failure")
+            return actual_replace(self, target)
+    
+        monkeypatch.setattr(Path, "replace", fail_replace)
+        try:
+            finish_sampling(runtime)
+&gt;           assert runtime.calibration == previous
+E           AssertionError: assert Calibration(x...irror_x=False) == Calibration(x...irror_x=False)
+E             
+E             Omitting 1 identical items, use -vv to show
+E             Differing attributes:
+E             ['x_min', 'y_min', 'x_max', 'y_max']
+E             
+E             Drill down into differing attribute x_min:
+E               x_min: 0.2 != 0.1...
+E             
+E             ...Full output truncated, use '-vv' to show
+
+tests\test_runtime_release_fixes.py:189: AssertionError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_successful_calibration_atomically_replaces_and_never_touches_old_fixed_temp_name" file="tests\test_runtime_release_fixes.py" line="200" time="0.017"><failure message="assert ([])">tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_successful_calibration_at0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000023DD14B9590&gt;
+
+    def test_successful_calibration_atomically_replaces_and_never_touches_old_fixed_temp_name(tmp_path, monkeypatch):
+        path = tmp_path / "calibration.json"
+        path.write_text(json.dumps(Calibration().as_dict()), encoding="utf-8")
+        occupied = tmp_path / "calibration.json.tmp"
+        saved_task().save(occupied)
+        occupied_bytes = occupied.read_bytes()
+        runtime = preview_runtime(tmp_path)
+        actual_replace = Path.replace
+        committed = []
+    
+        def replace(self, target):
+            if Path(target) == path:
+                committed.append(self)
+                assert self != occupied and self.parent == path.parent
+                assert Calibration.from_dict(json.loads(self.read_text(encoding="utf-8"))) == Calibration(.2, .2, .8, .8)
+            return actual_replace(self, target)
+    
+        monkeypatch.setattr(Path, "replace", replace)
+        try:
+            finish_sampling(runtime)
+&gt;           assert committed and not committed[0].exists()
+E           assert ([])
+
+tests\test_runtime_release_fixes.py:221: AssertionError</failure></testcase><testcase classname="tests.test_runtime_release_fixes" name="test_valid_task_misused_as_calibration_is_still_rejected_before_physics" file="tests\test_runtime_release_fixes.py" line="229" time="0.007" /></testsuite></testsuites>

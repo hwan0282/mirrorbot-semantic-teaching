@@ -1,0 +1,8 @@
+pybullet build time: Oct 21 2025 11:46:21
+unreachable_destination #1: execution_failure; physical_success=False; expected_match=True; reason=Step 5 (move) failed: TCP target outside bounded simulation workspace
+reset_recovery #1: success; physical_success=True; expected_match=True; reason=None
+unreachable_destination #2: execution_failure; physical_success=False; expected_match=True; reason=Step 5 (move) failed: TCP target outside bounded simulation workspace
+reset_recovery #2: success; physical_success=True; expected_match=True; reason=None
+unreachable_destination #3: execution_failure; physical_success=False; expected_match=True; reason=Step 5 (move) failed: TCP target outside bounded simulation workspace
+reset_recovery #3: success; physical_success=True; expected_match=True; reason=None
+Recorded 6 attempts; protocol matched: True

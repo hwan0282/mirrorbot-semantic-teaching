@@ -1,0 +1,170 @@
+Transaction
+
+  Prefix: <CLEAN_PREFIX>
+
+  Updating specs:
+
+   - bullet-cpp==3.25=h11fd7f3_5
+   - bzip2==1.0.8=h0ad9c76_10
+   - ca-certificates==2026.10.23=h4c7d964_0
+   - colorama==0.4.6=pyhd8ed1ab_1
+   - exceptiongroup==1.3.1=pyhd8ed1ab_0
+   - icu==78.3=h5112557_2
+   - iniconfig==2.3.1=pyhd8ed1ab_0
+   - libblas==3.11.0=12_h8455456_mkl
+   - libcblas==3.11.0=12_h2a3cdd5_mkl
+   - libexpat==2.9.0=hac47afa_0
+   - libffi==3.7.0=h3d046cb_1
+   - libhwloc==2.15.0=default_hae90fe0_1001
+   - libiconv==1.18=hc1393d2_3
+   - liblapack==3.11.0=12_hf9ab0e9_mkl
+   - liblzma==5.8.3=hfd05255_1
+   - libpython==3.11.18=hfb4101e_0_cpython
+   - libsqlite==3.54.1=hf5d6505_101
+   - libwinpthread==12.0.0.r688.g6b2176247.1=h57928b3_0
+   - libxml2==2.15.4=he095d88_1
+   - libxml2-16==2.15.4=h3cfd58e_1
+   - libzlib==1.3.2=hfd05255_3
+   - llvm-openmp==23.1.6=ha52be66_0
+   - mkl==2026.1.0=hac47afa_235
+   - numpy==2.4.6=py311h65cb7f3_0
+   - openssl==3.6.5=hf411b9b_0
+   - packaging==26.3=pyhc364b38_0
+   - pip==26.2.2=pyh8b19718_2
+   - pluggy==1.7.0=pyh5ded981_0
+   - pybullet==3.25=py311h3e17986_5
+   - pygments==2.21.0=pyhcf101f3_0
+   - pytest==9.2.0=pyhc364b38_1
+   - python==3.11.18=hb12b558_0_cpython
+   - python_abi==3.11=9_cp311
+   - setuptools==84.2.1=pyhe730653_0
+   - tbb==2023.1.0=h272cf33_4
+   - tk==8.6.13=h967ab96_4
+   - tomli==2.5.0=pyh5ded981_0
+   - typing_extensions==4.16.0=pyhcf101f3_0
+   - tzdata==2026e=h5d301ff_0
+   - ucrt==10.0.26100.0=h57928b3_0
+   - vc==14.5=hda273ae_44
+   - vc14_runtime==14.51.36247=hb06f545_44
+   - vcomp14==14.51.36247=h1c3f1cb_44
+   - wheel==0.48.0=pyhd8ed1ab_0
+
+
+  Package                               Version  Build                  Channel         Size
+----------------------------------------------------------------------------------------------
+  Install:
+----------------------------------------------------------------------------------------------
+
+  + bullet-cpp                             3.25  h11fd7f3_5             conda-forge         
+  + bzip2                                 1.0.8  h0ad9c76_10            conda-forge         
+  + ca-certificates                  2026.10.23  h4c7d964_0             conda-forge         
+  + colorama                              0.4.6  pyhd8ed1ab_1           conda-forge         
+  + exceptiongroup                        1.3.1  pyhd8ed1ab_0           conda-forge         
+  + icu                                    78.3  h5112557_2             conda-forge         
+  + iniconfig                             2.3.1  pyhd8ed1ab_0           conda-forge         
+  + libblas                              3.11.0  12_h8455456_mkl        conda-forge         
+  + libcblas                             3.11.0  12_h2a3cdd5_mkl        conda-forge         
+  + libexpat                              2.9.0  hac47afa_0             conda-forge         
+  + libffi                                3.7.0  h3d046cb_1             conda-forge         
+  + libhwloc                             2.15.0  default_hae90fe0_1001  conda-forge         
+  + libiconv                               1.18  hc1393d2_3             conda-forge         
+  + liblapack                            3.11.0  12_hf9ab0e9_mkl        conda-forge         
+  + liblzma                               5.8.3  hfd05255_1             conda-forge         
+  + libpython                           3.11.18  hfb4101e_0_cpython     conda-forge         
+  + libsqlite                            3.54.1  hf5d6505_101           conda-forge         
+  + libwinpthread      12.0.0.r688.g6b2176247.1  h57928b3_0             conda-forge         
+  + libxml2                              2.15.4  he095d88_1             conda-forge         
+  + libxml2-16                           2.15.4  h3cfd58e_1             conda-forge         
+  + libzlib                               1.3.2  hfd05255_3             conda-forge         
+  + llvm-openmp                          23.1.6  ha52be66_0             conda-forge         
+  + mkl                                2026.1.0  hac47afa_235           conda-forge         
+  + numpy                                 2.4.6  py311h65cb7f3_0        conda-forge         
+  + openssl                               3.6.5  hf411b9b_0             conda-forge         
+  + packaging                              26.3  pyhc364b38_0           conda-forge         
+  + pip                                  26.2.2  pyh8b19718_2           conda-forge         
+  + pluggy                                1.7.0  pyh5ded981_0           conda-forge         
+  + pybullet                               3.25  py311h3e17986_5        conda-forge         
+  + pygments                             2.21.0  pyhcf101f3_0           conda-forge         
+  + pytest                                9.2.0  pyhc364b38_1           conda-forge         
+  + python                              3.11.18  hb12b558_0_cpython     conda-forge         
+  + python_abi                             3.11  9_cp311                conda-forge         
+  + setuptools                           84.2.1  pyhe730653_0           conda-forge         
+  + tbb                                2023.1.0  h272cf33_4             conda-forge         
+  + tk                                   8.6.13  h967ab96_4             conda-forge         
+  + tomli                                 2.5.0  pyh5ded981_0           conda-forge         
+  + typing_extensions                    4.16.0  pyhcf101f3_0           conda-forge         
+  + tzdata                                2026e  h5d301ff_0             conda-forge         
+  + ucrt                           10.0.26100.0  h57928b3_0             conda-forge         
+  + vc                                     14.5  hda273ae_44            conda-forge         
+  + vc14_runtime                    14.51.36247  hb06f545_44            conda-forge         
+  + vcomp14                         14.51.36247  h1c3f1cb_44            conda-forge         
+  + wheel                                0.48.0  pyhd8ed1ab_0           conda-forge         
+
+  Summary:
+
+  Install: 44 packages
+
+  Total download: 0 B
+
+----------------------------------------------------------------------------------------------
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking bullet-cpp-3.25-h11fd7f3_5
+Linking bzip2-1.0.8-h0ad9c76_10
+Linking ca-certificates-2026.10.23-h4c7d964_0
+Linking colorama-0.4.6-pyhd8ed1ab_1
+Linking exceptiongroup-1.3.1-pyhd8ed1ab_0
+Linking icu-78.3-h5112557_2
+Linking iniconfig-2.3.1-pyhd8ed1ab_0
+Linking libblas-3.11.0-12_h8455456_mkl
+Linking libcblas-3.11.0-12_h2a3cdd5_mkl
+Linking libexpat-2.9.0-hac47afa_0
+Linking libffi-3.7.0-h3d046cb_1
+Linking libhwloc-2.15.0-default_hae90fe0_1001
+Linking libiconv-1.18-hc1393d2_3
+Linking liblapack-3.11.0-12_hf9ab0e9_mkl
+Linking liblzma-5.8.3-hfd05255_1
+Linking libpython-3.11.18-hfb4101e_0_cpython
+Linking libsqlite-3.54.1-hf5d6505_101
+Linking libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0
+Linking libxml2-2.15.4-he095d88_1
+Linking libxml2-16-2.15.4-h3cfd58e_1
+Linking libzlib-1.3.2-hfd05255_3
+Linking llvm-openmp-23.1.6-ha52be66_0
+Linking mkl-2026.1.0-hac47afa_235
+Linking numpy-2.4.6-py311h65cb7f3_0
+Linking openssl-3.6.5-hf411b9b_0
+Linking packaging-26.3-pyhc364b38_0
+Linking pip-26.2.2-pyh8b19718_2
+Linking pluggy-1.7.0-pyh5ded981_0
+Linking pybullet-3.25-py311h3e17986_5
+Linking pygments-2.21.0-pyhcf101f3_0
+Linking pytest-9.2.0-pyhc364b38_1
+Linking python-3.11.18-hb12b558_0_cpython
+Linking python_abi-3.11-9_cp311
+Linking setuptools-84.2.1-pyhe730653_0
+Linking tbb-2023.1.0-h272cf33_4
+Linking tk-8.6.13-h967ab96_4
+Linking tomli-2.5.0-pyh5ded981_0
+Linking typing_extensions-4.16.0-pyhcf101f3_0
+Linking tzdata-2026e-h5d301ff_0
+Linking ucrt-10.0.26100.0-h57928b3_0
+Linking vc-14.5-hda273ae_44
+Linking vc14_runtime-14.51.36247-hb06f545_44
+Linking vcomp14-14.51.36247-h1c3f1cb_44
+Linking wheel-0.48.0-pyhd8ed1ab_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate <CLEAN_PREFIX>
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p <CLEAN_PREFIX> mycommand
+

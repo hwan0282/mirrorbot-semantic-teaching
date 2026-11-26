@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "gesture_taught_task",
+  "actions": [
+    {
+      "action": "pick",
+      "object_id": "red_cube"
+    },
+    {
+      "action": "place",
+      "zone_id": "zone_B"
+    }
+  ]
+}

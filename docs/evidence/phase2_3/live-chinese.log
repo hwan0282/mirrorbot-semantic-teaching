@@ -1,0 +1,60 @@
+pybullet build time: Oct 21 2025 11:46:21
+Traceback (most recent call last):
+  File "WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\__init__.py", line 112, in <module>
+    from numpy.__config__ import show_config
+  File "WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+ImportError: cannot import name '__cpu_features__' from partially initialized module 'numpy._core._multiarray_umath' (most likely due to a circular import) (WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\_core\_multiarray_umath.cp311-win_amd64.pyd)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from "WORKSPACE_ROOT\work\mirrorbot-vision\python.exe"
+  * The NumPy version is: "2.4.6"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: cannot import name '__cpu_features__' from partially initialized module 'numpy._core._multiarray_umath' (most likely due to a circular import) (WORKSPACE_ROOT\work\mirrorbot-vision\Lib\site-packages\numpy\_core\_multiarray_umath.cp311-win_amd64.pyd)
+
+OpenCV bindings requires "numpy" package.
+Install it via command:
+    pip install numpy
+Traceback (most recent call last):
+  File "REPO_ROOT\src\mirrorbot\sim\scene.py", line 71, in __enter__
+    import pybullet as p
+ImportError: numpy._core.multiarray failed to import
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "REPO_ROOT\src\mirrorbot\sim\session.py", line 90, in _run
+    with PyBulletScene(gui=self.gui) as world:
+  File "REPO_ROOT\src\mirrorbot\sim\scene.py", line 74, in __enter__
+    raise RuntimeError('PyBullet unavailable. Run: python -m pip install -e ".[sim,dev]"') from exc
+RuntimeError: PyBullet unavailable. Run: python -m pip install -e ".[sim,dev]"
+
+Error: The desktop window requires the optional vision dependencies

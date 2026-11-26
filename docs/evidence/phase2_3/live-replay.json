@@ -1,0 +1,4088 @@
+{
+  "input_mode": "webcam",
+  "input_active": true,
+  "camera_reads": 12863,
+  "tracking": true,
+  "gesture": "OPEN / READY",
+  "pointer": [
+    0.5092942267656326,
+    0.3267526924610138
+  ],
+  "selected_object": null,
+  "selected_zone": null,
+  "message": "Move OPEN index finger to BOTTOM-RIGHT; press C again",
+  "error": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel.",
+  "calibration_stage": "bottom_right",
+  "calibration": {
+    "x_min": 0.1,
+    "y_min": 0.1,
+    "x_max": 0.9,
+    "y_max": 0.9,
+    "mirror_x": false
+  },
+  "statistics": {
+    "frames_read": 12863,
+    "frames_with_hand": 5588,
+    "tracking_losses": 47,
+    "pinch_starts": 27,
+    "pinch_ends": 23
+  },
+  "task": null,
+  "state": "SELECT_OBJECT",
+  "events": [
+    {
+      "elapsed_s": 0.016,
+      "event": "task_restored",
+      "path": "REPO_ROOT\\runs\\taught-task.json",
+      "task": {
+        "schema_version": 1,
+        "name": "gesture_taught_red_cube_to_B",
+        "actions": [
+          {
+            "action": "pick",
+            "object_id": "red_cube"
+          },
+          {
+            "action": "place",
+            "zone_id": "zone_B"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_s": 1.703,
+      "event": "ready"
+    },
+    {
+      "elapsed_s": 33.219,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 33.219,
+      "event": "teach_started",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 34.422,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 35.469,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 35.469,
+      "event": "teach_started",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 36.641,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 37.391,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 39.812,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 39.812,
+      "event": "teach_started",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 41.0,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 53.25,
+      "event": "ui_error",
+      "action": "replay",
+      "message": "Select both targets before confirming a task"
+    },
+    {
+      "elapsed_s": 66.469,
+      "event": "ui_error",
+      "action": "replay",
+      "message": "Select both targets before confirming a task"
+    },
+    {
+      "elapsed_s": 67.891,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 67.891,
+      "event": "teach_started",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 69.109,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 75.375,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.747124582529068,
+        0.5405889004468918
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 76.297,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 77.0,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7413754910230637,
+        0.5345588475465775
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 77.766,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 80.125,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.2589509189128876,
+        0.4742472916841507
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 81.766,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 83.219,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.2829265147447586,
+        0.4869395047426224
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 83.406,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 84.719,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.29923032224178314,
+        0.5162593275308609
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 85.25,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 88.109,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 90.297,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7585768699645996,
+        0.5221557170152664
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 90.734,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 91.234,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7604104578495026,
+        0.5371837615966797
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 91.391,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 91.891,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7589362114667892,
+        0.5755360722541809
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 92.031,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 92.344,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7688131481409073,
+        0.5811853259801865
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 92.562,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 93.094,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7622734010219574,
+        0.5760228931903839
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 93.547,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 93.953,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7849820256233215,
+        0.6469063013792038
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 94.625,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 94.922,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7622392773628235,
+        0.5665475428104401
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 95.187,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 95.484,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7517236769199371,
+        0.6129301637411118
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 95.687,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 95.828,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 97.5,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Show an open hand with a visible index fingertip before pressing C"
+    },
+    {
+      "elapsed_s": 106.141,
+      "event": "ui_error",
+      "action": "replay",
+      "message": "Select both targets before confirming a task"
+    },
+    {
+      "elapsed_s": 127.062,
+      "event": "input_closed",
+      "frames_read": 2733
+    },
+    {
+      "elapsed_s": 127.062,
+      "event": "stop_requested"
+    },
+    {
+      "elapsed_s": 129.172,
+      "event": "ui_error",
+      "action": "replay",
+      "message": "Select both targets before confirming a task"
+    },
+    {
+      "elapsed_s": 136.578,
+      "event": "ui_error",
+      "action": "replay",
+      "message": "Select both targets before confirming a task"
+    },
+    {
+      "elapsed_s": 260.234,
+      "event": "reset_requested"
+    },
+    {
+      "elapsed_s": 261.453,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 266.797,
+      "event": "task_loaded",
+      "path": "REPO_ROOT\\runs\\taught-task.json",
+      "task": {
+        "schema_version": 1,
+        "name": "gesture_taught_red_cube_to_B",
+        "actions": [
+          {
+            "action": "pick",
+            "object_id": "red_cube"
+          },
+          {
+            "action": "place",
+            "zone_id": "zone_B"
+          }
+        ]
+      }
+    },
+    {
+      "elapsed_s": 270.781,
+      "event": "execution_started",
+      "mode": "replay",
+      "task": {
+        "schema_version": 1,
+        "name": "gesture_taught_red_cube_to_B",
+        "actions": [
+          {
+            "action": "pick",
+            "object_id": "red_cube"
+          },
+          {
+            "action": "place",
+            "zone_id": "zone_B"
+          }
+        ]
+      },
+      "camera_reads_before": 2733,
+      "input_active": false
+    },
+    {
+      "elapsed_s": 270.812,
+      "event": "robot_progress",
+      "message": "Step 1/8: move"
+    },
+    {
+      "elapsed_s": 272.203,
+      "event": "robot_progress",
+      "message": "Step 2/8: move"
+    },
+    {
+      "elapsed_s": 274.172,
+      "event": "robot_progress",
+      "message": "Step 3/8: grasp"
+    },
+    {
+      "elapsed_s": 274.375,
+      "event": "robot_progress",
+      "message": "Step 4/8: move"
+    },
+    {
+      "elapsed_s": 276.328,
+      "event": "robot_progress",
+      "message": "Step 5/8: move"
+    },
+    {
+      "elapsed_s": 278.125,
+      "event": "robot_progress",
+      "message": "Step 6/8: move"
+    },
+    {
+      "elapsed_s": 280.094,
+      "event": "robot_progress",
+      "message": "Step 7/8: release"
+    },
+    {
+      "elapsed_s": 280.875,
+      "event": "robot_progress",
+      "message": "Step 8/8: move"
+    },
+    {
+      "elapsed_s": 285.078,
+      "event": "execution_finished",
+      "mode": "replay",
+      "success": true,
+      "camera_reads_during": 0,
+      "target_error_m": 6.462829844195022e-05
+    },
+    {
+      "elapsed_s": 383.953,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 385.484,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 385.484,
+      "event": "teach_started",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 386.672,
+      "event": "reset"
+    },
+    {
+      "elapsed_s": 439.031,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.19660803675651548,
+        0.7934340387582779
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 451.187,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 474.656,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 482.547,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 483.609,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 484.156,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 486.906,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 488.656,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 516.062,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 517.828,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.8071380406618118,
+        0.8638801723718643
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 523.609,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 525.531,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 526.562,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 528.594,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 530.156,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.4853339418768883,
+        0.7052486687898636
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 533.594,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 535.187,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 540.562,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 541.703,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 543.094,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.172,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.234,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.359,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.594,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.656,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 543.766,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 544.437,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.6853667199611664,
+        0.876884788274765
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 544.984,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 545.547,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7104635536670685,
+        0.8834802657365799
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 546.078,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 546.359,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 546.687,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7245733141899109,
+        0.9006487876176834
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 547.312,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 548.016,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 551.047,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 554.125,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 557.562,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.806144580245018,
+        0.2985626384615898
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 558.969,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 561.094,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 578.359,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 580.344,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 581.844,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7368419617414474,
+        0.7667208760976791
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 584.953,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 588.75,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 591.312,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 593.562,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 595.875,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7205507457256317,
+        0.8057459741830826
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 597.797,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 598.953,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 599.094,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 599.344,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 600.266,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 600.781,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 601.219,
+      "event": "ui_error",
+      "action": "calibrate",
+      "message": "Calibration rectangle is too small/reversed. Move down-right or Esc to cancel."
+    },
+    {
+      "elapsed_s": 601.453,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 651.0,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 651.078,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 652.734,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 654.984,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 657.266,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 674.937,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7893705666065216,
+        0.19201490283012387
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 681.734,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 684.891,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7306181192398071,
+        0.1693981438875198
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 684.984,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 685.734,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.7039458602666855,
+        0.2800877317786217
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 686.781,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 690.391,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.6056961715221405,
+        0.46835123747587204
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 691.219,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 703.125,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 703.219,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 708.328,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.47870150953531265,
+        0.5483836233615875
+      ],
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 709.969,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 711.687,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 713.078,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 713.719,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 714.469,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 714.562,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 714.687,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 715.328,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 716.047,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 716.406,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 716.656,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 716.719,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 716.984,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 717.25,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 717.516,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 717.891,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 720.078,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 720.234,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    },
+    {
+      "elapsed_s": 721.172,
+      "event": "tracking_lost",
+      "state": "SELECT_OBJECT"
+    }
+  ],
+  "executions": [
+    {
+      "mode": "replay",
+      "input_source": "webcam",
+      "camera_reads_before": 2733,
+      "camera_reads_after": 2733,
+      "camera_reads_during": 0,
+      "result": {
+        "success": true,
+        "failure_reason": null,
+        "start_m": [
+          0.5699981149685708,
+          3.826176211334809e-05,
+          0.06998860646170922
+        ],
+        "final_m": [
+          0.520058912149205,
+          0.22997599259580992,
+          0.06998860613412361
+        ],
+        "target_m": [
+          0.52,
+          0.23,
+          0.07
+        ],
+        "target_error_m": 6.462829844195022e-05,
+        "max_lift_m": 0.24918659019891432,
+        "attached_travel_m": 0.2353612770618562,
+        "stable_drift_m": 1.2342303455111162e-05,
+        "final_speed_m_s": 1.2341742912475847e-05,
+        "final_angular_speed_rad_s": 0.0001193576482257143,
+        "released": true,
+        "trace": [
+          {
+            "simulation_s": 0.0,
+            "tcp_m": [
+              0.43363156914711,
+              4.950706170347985e-06,
+              0.4372778832912445
+            ],
+            "cube_m": [
+              0.5699981149685708,
+              3.826176211334809e-05,
+              0.06998860646170922
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.05,
+            "tcp_m": [
+              0.43870076537132263,
+              7.686881872359663e-06,
+              0.43295925855636597
+            ],
+            "cube_m": [
+              0.5699981124553503,
+              3.8879768456443415e-05,
+              0.06998860646071435
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.1,
+            "tcp_m": [
+              0.4443756639957428,
+              9.167497410089709e-06,
+              0.4280763864517212
+            ],
+            "cube_m": [
+              0.5699981099436975,
+              3.9497772088288585e-05,
+              0.06998860645971956
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.15,
+            "tcp_m": [
+              0.4500579833984375,
+              1.0650287549651694e-05,
+              0.42319008708000183
+            ],
+            "cube_m": [
+              0.5699981074336126,
+              4.0115773008589686e-05,
+              0.0699886064587249
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.2,
+            "tcp_m": [
+              0.4557403028011322,
+              1.2126172805437818e-05,
+              0.4183036684989929
+            ],
+            "cube_m": [
+              0.5699981049250957,
+              4.0733771217050594e-05,
+              0.06998860645773032
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.25,
+            "tcp_m": [
+              0.4614226818084717,
+              1.3509574273484759e-05,
+              0.41341719031333923
+            ],
+            "cube_m": [
+              0.5699981024181471,
+              4.1351766713369156e-05,
+              0.06998860645673582
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.3,
+            "tcp_m": [
+              0.46710503101348877,
+              1.4831121916358825e-05,
+              0.4085306227207184
+            ],
+            "cube_m": [
+              0.5699980999127666,
+              4.1969759497248984e-05,
+              0.06998860645574143
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.35,
+            "tcp_m": [
+              0.47278720140457153,
+              1.614610300748609e-05,
+              0.4036438465118408
+            ],
+            "cube_m": [
+              0.5699980974089544,
+              4.258774956839607e-05,
+              0.06998860645474712
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.4,
+            "tcp_m": [
+              0.47846946120262146,
+              1.734024226607289e-05,
+              0.39875707030296326
+            ],
+            "cube_m": [
+              0.5699980949067104,
+              4.3205736926505736e-05,
+              0.06998860645375292
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.45,
+            "tcp_m": [
+              0.4841514825820923,
+              1.838718162616715e-05,
+              0.3938699960708618
+            ],
+            "cube_m": [
+              0.569998092406035,
+              4.382372157128711e-05,
+              0.0699886064527588
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.5,
+            "tcp_m": [
+              0.4898334741592407,
+              1.918175257742405e-05,
+              0.3889828324317932
+            ],
+            "cube_m": [
+              0.5699980899069281,
+              4.4441703502441005e-05,
+              0.06998860645176479
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.55,
+            "tcp_m": [
+              0.49551570415496826,
+              1.996840728679672e-05,
+              0.38409584760665894
+            ],
+            "cube_m": [
+              0.56999808740939,
+              4.505968271966702e-05,
+              0.06998860645077086
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.6,
+            "tcp_m": [
+              0.5011981725692749,
+              2.0776717065018602e-05,
+              0.379209041595459
+            ],
+            "cube_m": [
+              0.5699980849134204,
+              4.5677659222672886e-05,
+              0.06998860644977702
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.65,
+            "tcp_m": [
+              0.5068808197975159,
+              2.1877358449273743e-05,
+              0.3743222653865814
+            ],
+            "cube_m": [
+              0.5699980824190197,
+              4.629563301115492e-05,
+              0.0699886064487833
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.7,
+            "tcp_m": [
+              0.5125635862350464,
+              2.3283675545826554e-05,
+              0.3694356083869934
+            ],
+            "cube_m": [
+              0.5699980799261879,
+              4.691360408481409e-05,
+              0.06998860644778966
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.75,
+            "tcp_m": [
+              0.518246054649353,
+              2.4752433091634884e-05,
+              0.3645488917827606
+            ],
+            "cube_m": [
+              0.5699980774349251,
+              4.75315724433656e-05,
+              0.0699886064467961
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.8,
+            "tcp_m": [
+              0.5239282846450806,
+              2.6248215363011695e-05,
+              0.359661728143692
+            ],
+            "cube_m": [
+              0.5699980749452314,
+              4.81495380864946e-05,
+              0.06998860644580265
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.85,
+            "tcp_m": [
+              0.5296104550361633,
+              2.7717362172552384e-05,
+              0.35477450489997864
+            ],
+            "cube_m": [
+              0.5699980724571068,
+              4.876750101391996e-05,
+              0.0699886064448093
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.9,
+            "tcp_m": [
+              0.5352925658226013,
+              2.9063177862553857e-05,
+              0.3498872220516205
+            ],
+            "cube_m": [
+              0.5699980699705514,
+              4.9385461225329605e-05,
+              0.06998860644381603
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 0.95,
+            "tcp_m": [
+              0.5409747958183289,
+              3.0139532100292854e-05,
+              0.3449999988079071
+            ],
+            "cube_m": [
+              0.5699980674855651,
+              5.0003418720435456e-05,
+              0.06998860644282287
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.0,
+            "tcp_m": [
+              0.5466569662094116,
+              3.1125098757911474e-05,
+              0.34011274576187134
+            ],
+            "cube_m": [
+              0.5699980650021486,
+              5.0621373498932366e-05,
+              0.06998860644182979
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.05,
+            "tcp_m": [
+              0.5523391962051392,
+              3.215349352103658e-05,
+              0.33522555232048035
+            ],
+            "cube_m": [
+              0.5699980625203014,
+              5.123932556052932e-05,
+              0.0699886064408368
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.1,
+            "tcp_m": [
+              0.5580212473869324,
+              3.317395021440461e-05,
+              0.3303382098674774
+            ],
+            "cube_m": [
+              0.5699980600400238,
+              5.185727490492027e-05,
+              0.06998860643984392
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.15,
+            "tcp_m": [
+              0.5637032389640808,
+              3.421510336920619e-05,
+              0.3254508078098297
+            ],
+            "cube_m": [
+              0.5699980575613159,
+              5.247522153181775e-05,
+              0.06998860643885113
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.2,
+            "tcp_m": [
+              0.5693852305412292,
+              3.527885928633623e-05,
+              0.320563405752182
+            ],
+            "cube_m": [
+              0.5699980550841777,
+              5.309316544092169e-05,
+              0.06998860643785842
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.2,
+            "tcp_m": [
+              0.5693852305412292,
+              3.527885928633623e-05,
+              0.320563405752182
+            ],
+            "cube_m": [
+              0.5699980550841777,
+              5.309316544092169e-05,
+              0.06998860643785842
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.25,
+            "tcp_m": [
+              0.5694094896316528,
+              3.363712676218711e-05,
+              0.31390273571014404
+            ],
+            "cube_m": [
+              0.5699980526086093,
+              5.3711106631923283e-05,
+              0.06998860643686583
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.3,
+            "tcp_m": [
+              0.5694277286529541,
+              3.365507291164249e-05,
+              0.30647096037864685
+            ],
+            "cube_m": [
+              0.5699980501346109,
+              5.432904510453743e-05,
+              0.06998860643587332
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.35,
+            "tcp_m": [
+              0.5694456100463867,
+              3.367098543094471e-05,
+              0.299028217792511
+            ],
+            "cube_m": [
+              0.5699980476621825,
+              5.494698085846113e-05,
+              0.0699886064348809
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.4,
+            "tcp_m": [
+              0.5694636702537537,
+              3.3742868254194036e-05,
+              0.29158541560173035
+            ],
+            "cube_m": [
+              0.5699980451913242,
+              5.5564913893400747e-05,
+              0.06998860643388857
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.45,
+            "tcp_m": [
+              0.569481611251831,
+              3.3820524549810216e-05,
+              0.2841426432132721
+            ],
+            "cube_m": [
+              0.5699980427220361,
+              5.6182844209044e-05,
+              0.06998860643289635
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.5,
+            "tcp_m": [
+              0.5694994926452637,
+              3.3911826903931797e-05,
+              0.2766997814178467
+            ],
+            "cube_m": [
+              0.5699980402543182,
+              5.680077180511817e-05,
+              0.06998860643190423
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.55,
+            "tcp_m": [
+              0.5695173144340515,
+              3.399998968234286e-05,
+              0.26925691962242126
+            ],
+            "cube_m": [
+              0.5699980377881708,
+              5.7418696681301636e-05,
+              0.0699886064309122
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.6,
+            "tcp_m": [
+              0.5695351958274841,
+              3.4085016523022205e-05,
+              0.26181405782699585
+            ],
+            "cube_m": [
+              0.5699980353235938,
+              5.8036618837306964e-05,
+              0.06998860642992026
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.65,
+            "tcp_m": [
+              0.5695530772209167,
+              3.419529821258038e-05,
+              0.25437119603157043
+            ],
+            "cube_m": [
+              0.5699980328605874,
+              5.86545382728337e-05,
+              0.0699886064289284
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.7,
+            "tcp_m": [
+              0.5695708990097046,
+              3.4287211747141555e-05,
+              0.2469283640384674
+            ],
+            "cube_m": [
+              0.5699980303991514,
+              5.9272454987587704e-05,
+              0.06998860642793665
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.75,
+            "tcp_m": [
+              0.5695887804031372,
+              3.436440965742804e-05,
+              0.23948553204536438
+            ],
+            "cube_m": [
+              0.5699980279392861,
+              5.989036898126283e-05,
+              0.06998860642694499
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.8,
+            "tcp_m": [
+              0.5696068406105042,
+              3.4447926736902446e-05,
+              0.23204274475574493
+            ],
+            "cube_m": [
+              0.5699980254809918,
+              6.050828025357078e-05,
+              0.06998860642595342
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.8499999999999999,
+            "tcp_m": [
+              0.5696251392364502,
+              3.452935197856277e-05,
+              0.22460110485553741
+            ],
+            "cube_m": [
+              0.5699980230242683,
+              6.112618880420884e-05,
+              0.06998860642496196
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.9,
+            "tcp_m": [
+              0.5696435570716858,
+              3.4563610824989155e-05,
+              0.21715998649597168
+            ],
+            "cube_m": [
+              0.5699980205691157,
+              6.17440946328823e-05,
+              0.06998860642397058
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 1.95,
+            "tcp_m": [
+              0.5696619749069214,
+              3.466961425147019e-05,
+              0.20971885323524475
+            ],
+            "cube_m": [
+              0.5699980181155341,
+              6.236199773928837e-05,
+              0.0699886064229793
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.0,
+            "tcp_m": [
+              0.5696805119514465,
+              3.4726203011814505e-05,
+              0.20227769017219543
+            ],
+            "cube_m": [
+              0.5699980156635237,
+              6.297989812312903e-05,
+              0.06998860642198812
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.05,
+            "tcp_m": [
+              0.5696990489959717,
+              3.479390943539329e-05,
+              0.19483648240566254
+            ],
+            "cube_m": [
+              0.5699980132130846,
+              6.359779578410724e-05,
+              0.06998860642099702
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.1,
+            "tcp_m": [
+              0.5697175860404968,
+              3.487028880044818e-05,
+              0.18739525973796844
+            ],
+            "cube_m": [
+              0.5699980107642169,
+              6.421569072192906e-05,
+              0.06998860642000602
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.15,
+            "tcp_m": [
+              0.569736123085022,
+              3.493851545499638e-05,
+              0.17995399236679077
+            ],
+            "cube_m": [
+              0.5699980083169204,
+              6.483358293629087e-05,
+              0.06998860641901512
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.2,
+            "tcp_m": [
+              0.5697544813156128,
+              3.5025266697630286e-05,
+              0.1725126951932907
+            ],
+            "cube_m": [
+              0.5699980058711954,
+              6.5451472426898e-05,
+              0.06998860641802432
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.25,
+            "tcp_m": [
+              0.5697728395462036,
+              3.5138848033966497e-05,
+              0.16507135331630707
+            ],
+            "cube_m": [
+              0.569998003427042,
+              6.60693591934501e-05,
+              0.0699886064170336
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.3,
+            "tcp_m": [
+              0.5697908401489258,
+              3.518636367516592e-05,
+              0.15762996673583984
+            ],
+            "cube_m": [
+              0.5699980009844603,
+              6.668724323565327e-05,
+              0.06998860641604297
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.35,
+            "tcp_m": [
+              0.5698089599609375,
+              3.527097942424007e-05,
+              0.15018849074840546
+            ],
+            "cube_m": [
+              0.5699979985434503,
+              6.730512455320612e-05,
+              0.06998860641505246
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.4,
+            "tcp_m": [
+              0.5698275566101074,
+              3.53349641954992e-05,
+              0.14274701476097107
+            ],
+            "cube_m": [
+              0.5699987961960382,
+              6.77979738968994e-05,
+              0.06998905759717035
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.45,
+            "tcp_m": [
+              0.5698461532592773,
+              3.54748590325471e-05,
+              0.1353055089712143
+            ],
+            "cube_m": [
+              0.5699993920800297,
+              6.779758166946741e-05,
+              0.06998965351438166
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.5,
+            "tcp_m": [
+              0.5698647499084473,
+              3.5475368349580094e-05,
+              0.12786395847797394
+            ],
+            "cube_m": [
+              0.569999611170535,
+              6.779743846531907e-05,
+              0.0699898726094647
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.55,
+            "tcp_m": [
+              0.569883406162262,
+              3.5597029636846855e-05,
+              0.1204223558306694
+            ],
+            "cube_m": [
+              0.5699996917233012,
+              6.779738597099564e-05,
+              0.06998995316286051
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.6,
+            "tcp_m": [
+              0.5699020624160767,
+              3.568187457858585e-05,
+              0.11298070102930069
+            ],
+            "cube_m": [
+              0.5699997213399204,
+              6.779736669182116e-05,
+              0.06998998277956872
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.65,
+            "tcp_m": [
+              0.5699207186698914,
+              3.57282224285882e-05,
+              0.1055389866232872
+            ],
+            "cube_m": [
+              0.5699997322289656,
+              6.779735960638777e-05,
+              0.06998999366862768
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.7,
+            "tcp_m": [
+              0.569939374923706,
+              3.584464866435155e-05,
+              0.09809722751379013
+            ],
+            "cube_m": [
+              0.569999736232503,
+              6.779735700169794e-05,
+              0.0699899976721674
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.75,
+            "tcp_m": [
+              0.5699580311775208,
+              3.5904602555092424e-05,
+              0.09065540879964828
+            ],
+            "cube_m": [
+              0.5699997377044694,
+              6.779735604407615e-05,
+              0.06998999914413422
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.8,
+            "tcp_m": [
+              0.5699766874313354,
+              3.6040561099071056e-05,
+              0.08321353048086166
+            ],
+            "cube_m": [
+              0.569999738245662,
+              6.779735569192958e-05,
+              0.0699899996853269
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.85,
+            "tcp_m": [
+              0.5699953436851501,
+              3.6094599636271596e-05,
+              0.07577159255743027
+            ],
+            "cube_m": [
+              0.5699997384446405,
+              6.779735556227456e-05,
+              0.0699899998843052
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.8833333333333333,
+            "tcp_m": [
+              0.5700077414512634,
+              3.6184716009302065e-05,
+              0.07081026583909988
+            ],
+            "cube_m": [
+              0.5699997385009588,
+              6.779735552543681e-05,
+              0.0699899999406231
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 2.9,
+            "tcp_m": [
+              0.5700197815895081,
+              2.6626226826920174e-05,
+              0.07020939886569977
+            ],
+            "cube_m": [
+              0.5699949638252366,
+              5.6352411920177396e-05,
+              0.06998255604782594
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 2.95,
+            "tcp_m": [
+              0.5700453519821167,
+              1.5696865375502966e-05,
+              0.07003793120384216
+            ],
+            "cube_m": [
+              0.5699658719566143,
+              1.6399142670074366e-05,
+              0.06993642006468415
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.0,
+            "tcp_m": [
+              0.5700445175170898,
+              9.722891263663769e-06,
+              0.07003483176231384
+            ],
+            "cube_m": [
+              0.5699591246472471,
+              -2.3889389609609246e-06,
+              0.06992641458651921
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.05,
+            "tcp_m": [
+              0.5700444579124451,
+              6.3332436184282415e-06,
+              0.07003475725650787
+            ],
+            "cube_m": [
+              0.5699599733431728,
+              -1.2559959047324359e-05,
+              0.0699215472525391
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.0833333333333335,
+            "tcp_m": [
+              0.570044755935669,
+              3.1703614240541356e-06,
+              0.07003477960824966
+            ],
+            "cube_m": [
+              0.5699658730824088,
+              -2.1252904713850476e-05,
+              0.0699129784678883
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.1,
+            "tcp_m": [
+              0.5699171423912048,
+              2.899211494877818e-06,
+              0.07164174318313599
+            ],
+            "cube_m": [
+              0.5698803057253012,
+              1.1760190514926256e-05,
+              0.07110756206747261
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.15,
+            "tcp_m": [
+              0.5699639916419983,
+              5.545702606468694e-06,
+              0.07904432713985443
+            ],
+            "cube_m": [
+              0.5699555514017102,
+              3.558535594415747e-05,
+              0.07824381726119498
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.2,
+            "tcp_m": [
+              0.5699663162231445,
+              6.5332492340530735e-06,
+              0.08654392510652542
+            ],
+            "cube_m": [
+              0.5699598307133407,
+              3.802763191909145e-05,
+              0.08572509883428091
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.25,
+            "tcp_m": [
+              0.5699676275253296,
+              7.536350949521875e-06,
+              0.0940442755818367
+            ],
+            "cube_m": [
+              0.5699613155759014,
+              3.910370019542122e-05,
+              0.09322416748641615
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.3,
+            "tcp_m": [
+              0.569969117641449,
+              8.471164619550109e-06,
+              0.1015448346734047
+            ],
+            "cube_m": [
+              0.5699627945402365,
+              4.001637312662635e-05,
+              0.10072461430365727
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.35,
+            "tcp_m": [
+              0.5699705481529236,
+              9.398604561283719e-06,
+              0.10904548317193985
+            ],
+            "cube_m": [
+              0.5699642529664086,
+              4.090922400654689e-05,
+              0.10822522668971898
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.4,
+            "tcp_m": [
+              0.5699719786643982,
+              1.0380746061855461e-05,
+              0.11654622852802277
+            ],
+            "cube_m": [
+              0.5699656808166422,
+              4.18546420244639e-05,
+              0.1157259411683096
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.4499999999999997,
+            "tcp_m": [
+              0.5699737668037415,
+              1.1384946446924005e-05,
+              0.12404729425907135
+            ],
+            "cube_m": [
+              0.5699674070381735,
+              4.2889277639712966e-05,
+              0.12322698901587227
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.5,
+            "tcp_m": [
+              0.5699752569198608,
+              1.2373810022836551e-05,
+              0.13154830038547516
+            ],
+            "cube_m": [
+              0.5699689082319823,
+              4.3926934446415414e-05,
+              0.13072797729423447
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.55,
+            "tcp_m": [
+              0.5699767470359802,
+              1.3424296412267722e-05,
+              0.13904942572116852
+            ],
+            "cube_m": [
+              0.5699703828434527,
+              4.497546996346982e-05,
+              0.13822906927944886
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.6,
+            "tcp_m": [
+              0.5699781775474548,
+              1.4511779227177612e-05,
+              0.14655062556266785
+            ],
+            "cube_m": [
+              0.5699718222231885,
+              4.605443900417892e-05,
+              0.14573024497299916
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.65,
+            "tcp_m": [
+              0.5699794292449951,
+              1.565729508001823e-05,
+              0.15405184030532837
+            ],
+            "cube_m": [
+              0.5699730740883334,
+              4.714023852858853e-05,
+              0.15323142390725397
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.6999999999999997,
+            "tcp_m": [
+              0.5699807405471802,
+              1.6770589354564436e-05,
+              0.16155315935611725
+            ],
+            "cube_m": [
+              0.5699743836704477,
+              4.828346994854632e-05,
+              0.16073271368853537
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.75,
+            "tcp_m": [
+              0.56998211145401,
+              1.7865049812826328e-05,
+              0.1690545678138733
+            ],
+            "cube_m": [
+              0.5699757283774877,
+              4.93621814203299e-05,
+              0.168234115119391
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.8,
+            "tcp_m": [
+              0.5699833631515503,
+              1.89429301826749e-05,
+              0.1765560507774353
+            ],
+            "cube_m": [
+              0.56997697728838,
+              5.043529697865805e-05,
+              0.17573557952271204
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.85,
+            "tcp_m": [
+              0.5699844360351562,
+              2.0071389371878468e-05,
+              0.1840575784444809
+            ],
+            "cube_m": [
+              0.5699780586588868,
+              5.158085881424386e-05,
+              0.18323708169222244
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.9,
+            "tcp_m": [
+              0.5699853301048279,
+              2.11920851143077e-05,
+              0.19155915081501007
+            ],
+            "cube_m": [
+              0.5699789856799723,
+              5.271700963617745e-05,
+              0.1907386404023307
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 3.9499999999999997,
+            "tcp_m": [
+              0.5699863433837891,
+              2.2280488337855786e-05,
+              0.1990608125925064
+            ],
+            "cube_m": [
+              0.5699800256307187,
+              5.382471941432675e-05,
+              0.1982402800853916
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.0,
+            "tcp_m": [
+              0.5699873566627502,
+              2.3407656044582836e-05,
+              0.20656251907348633
+            ],
+            "cube_m": [
+              0.5699810453165863,
+              5.496577872135492e-05,
+              0.20574197341442757
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.05,
+            "tcp_m": [
+              0.5699883699417114,
+              2.449639760015998e-05,
+              0.21406430006027222
+            ],
+            "cube_m": [
+              0.5699820518293657,
+              5.606938501563382e-05,
+              0.21324373086965454
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.1,
+            "tcp_m": [
+              0.5699893236160278,
+              2.5588858989067376e-05,
+              0.2215661257505417
+            ],
+            "cube_m": [
+              0.5699830063309872,
+              5.717545953500892e-05,
+              0.22074554011947875
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.15,
+            "tcp_m": [
+              0.5699901580810547,
+              2.6735018764156848e-05,
+              0.22906798124313354
+            ],
+            "cube_m": [
+              0.569983843746189,
+              5.8333138892907414e-05,
+              0.2282473846408858
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.2,
+            "tcp_m": [
+              0.5699908137321472,
+              2.783433774311561e-05,
+              0.2365698665380478
+            ],
+            "cube_m": [
+              0.5699845495230195,
+              5.944269650186607e-05,
+              0.23574926075418146
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.25,
+            "tcp_m": [
+              0.5699916481971741,
+              2.895886245823931e-05,
+              0.244071826338768
+            ],
+            "cube_m": [
+              0.5699852910540399,
+              6.0350653929854985e-05,
+              0.24325125537255915
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.3,
+            "tcp_m": [
+              0.569992184638977,
+              3.002548692165874e-05,
+              0.2515738010406494
+            ],
+            "cube_m": [
+              0.569985859734053,
+              6.13994697934112e-05,
+              0.25075321250711713
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.35,
+            "tcp_m": [
+              0.5699926614761353,
+              3.10591931338422e-05,
+              0.25907576084136963
+            ],
+            "cube_m": [
+              0.5699863319755416,
+              6.243039384557861e-05,
+              0.25825518471504755
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.4,
+            "tcp_m": [
+              0.5699930191040039,
+              3.213735544704832e-05,
+              0.26657775044441223
+            ],
+            "cube_m": [
+              0.5699867184223839,
+              6.350433228754e-05,
+              0.26575717342015026
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.45,
+            "tcp_m": [
+              0.5699933171272278,
+              3.316780203022063e-05,
+              0.2740797698497772
+            ],
+            "cube_m": [
+              0.5699870200225144,
+              6.453108939136983e-05,
+              0.2732591773092223
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.5,
+            "tcp_m": [
+              0.5699935555458069,
+              3.415819810470566e-05,
+              0.2815817594528198
+            ],
+            "cube_m": [
+              0.5699872345439552,
+              6.55167901023856e-05,
+              0.28076119029477026
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.55,
+            "tcp_m": [
+              0.5699936747550964,
+              3.5155626392224804e-05,
+              0.2890837788581848
+            ],
+            "cube_m": [
+              0.569987359842349,
+              6.650946697706926e-05,
+              0.28826320741638123
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.6,
+            "tcp_m": [
+              0.5699936747550964,
+              3.615152672864497e-05,
+              0.2965857982635498
+            ],
+            "cube_m": [
+              0.5699873975242501,
+              6.750041781924196e-05,
+              0.29576522654710874
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.65,
+            "tcp_m": [
+              0.5699936151504517,
+              3.714709237101488e-05,
+              0.3040878176689148
+            ],
+            "cube_m": [
+              0.5699873427711118,
+              6.849105754742308e-05,
+              0.3032672392705981
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.7,
+            "tcp_m": [
+              0.5699934363365173,
+              3.817162723862566e-05,
+              0.3115898072719574
+            ],
+            "cube_m": [
+              0.5699871960890184,
+              6.951034680685201e-05,
+              0.31076924229255853
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.75,
+            "tcp_m": [
+              0.5699931979179382,
+              3.921318057109602e-05,
+              0.3190917670726776
+            ],
+            "cube_m": [
+              0.5699869563189763,
+              7.054651577156372e-05,
+              0.31827123073553554
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.75,
+            "tcp_m": [
+              0.5699931979179382,
+              3.921318057109602e-05,
+              0.3190917670726776
+            ],
+            "cube_m": [
+              0.5699869563189763,
+              7.054651577156372e-05,
+              0.31827123073553554
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.8,
+            "tcp_m": [
+              0.5685873627662659,
+              0.006611397489905357,
+              0.31911951303482056
+            ],
+            "cube_m": [
+              0.5685808048201003,
+              0.006642583072053335,
+              0.3182992270650255
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.85,
+            "tcp_m": [
+              0.5670098662376404,
+              0.013870235532522202,
+              0.31914809346199036
+            ],
+            "cube_m": [
+              0.5670034154257172,
+              0.013901176250695752,
+              0.3183278189740237
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.9,
+            "tcp_m": [
+              0.5654302835464478,
+              0.021132206544280052,
+              0.3191768527030945
+            ],
+            "cube_m": [
+              0.5654238596121761,
+              0.021163175190867908,
+              0.31835656389381634
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 4.95,
+            "tcp_m": [
+              0.5638505220413208,
+              0.028394129127264023,
+              0.31920555233955383
+            ],
+            "cube_m": [
+              0.563844093028192,
+              0.02842514212922156,
+              0.31838524987150296
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.0,
+            "tcp_m": [
+              0.5622707605361938,
+              0.03565600514411926,
+              0.31923428177833557
+            ],
+            "cube_m": [
+              0.5622643477113981,
+              0.03568705781927178,
+              0.31841394607774876
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.05,
+            "tcp_m": [
+              0.5606909990310669,
+              0.04291783273220062,
+              0.3192629814147949
+            ],
+            "cube_m": [
+              0.5606845885361741,
+              0.04294892490441775,
+              0.3184426388327101
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.1,
+            "tcp_m": [
+              0.5591112375259399,
+              0.050179626792669296,
+              0.3192916810512543
+            ],
+            "cube_m": [
+              0.5591048143595512,
+              0.050210748776116164,
+              0.3184713272742598
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.15,
+            "tcp_m": [
+              0.557531476020813,
+              0.05744139105081558,
+              0.3193203806877136
+            ],
+            "cube_m": [
+              0.5575250865710486,
+              0.057472541243652656,
+              0.3185000335297128
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.2,
+            "tcp_m": [
+              0.5559519529342651,
+              0.06470315903425217,
+              0.31934916973114014
+            ],
+            "cube_m": [
+              0.5559455615785609,
+              0.0647343292739643,
+              0.3185288149271115
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.25,
+            "tcp_m": [
+              0.5543720126152039,
+              0.07196484506130219,
+              0.3193778097629547
+            ],
+            "cube_m": [
+              0.5543655952854897,
+              0.07199603327295391,
+              0.318557437845575
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.3,
+            "tcp_m": [
+              0.5527922511100769,
+              0.0792265310883522,
+              0.31940653920173645
+            ],
+            "cube_m": [
+              0.5527858662328337,
+              0.07925773746237338,
+              0.3185861555940242
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.35,
+            "tcp_m": [
+              0.551212728023529,
+              0.08648820221424103,
+              0.31943538784980774
+            ],
+            "cube_m": [
+              0.5512063344601977,
+              0.08651941210210312,
+              0.3186149838420911
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.4,
+            "tcp_m": [
+              0.5496324300765991,
+              0.09374953806400299,
+              0.3194640576839447
+            ],
+            "cube_m": [
+              0.5496260709484566,
+              0.09378075167251392,
+              0.3186436694920412
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.45,
+            "tcp_m": [
+              0.5480508804321289,
+              0.10100926458835602,
+              0.319492906332016
+            ],
+            "cube_m": [
+              0.5480444808541564,
+              0.1010404751122189,
+              0.31867249213564214
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.5,
+            "tcp_m": [
+              0.546465277671814,
+              0.10826939344406128,
+              0.3195197284221649
+            ],
+            "cube_m": [
+              0.5464589402388776,
+              0.10830060034643534,
+              0.31869931306529614
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.55,
+            "tcp_m": [
+              0.5448817014694214,
+              0.11553141474723816,
+              0.3195463716983795
+            ],
+            "cube_m": [
+              0.5448753586658808,
+              0.11556260452942876,
+              0.318725938351575
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.6,
+            "tcp_m": [
+              0.543301522731781,
+              0.12279333174228668,
+              0.3195744752883911
+            ],
+            "cube_m": [
+              0.5432951962863557,
+              0.12282450231402822,
+              0.3187540496518373
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.65,
+            "tcp_m": [
+              0.541721522808075,
+              0.1300548017024994,
+              0.31960296630859375
+            ],
+            "cube_m": [
+              0.5417151769516093,
+              0.13008595301444,
+              0.31878254018296626
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.7,
+            "tcp_m": [
+              0.5401419401168823,
+              0.13731633126735687,
+              0.3196316957473755
+            ],
+            "cube_m": [
+              0.5401356127985764,
+              0.13734745758069722,
+              0.3188112529883815
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.75,
+            "tcp_m": [
+              0.5385622978210449,
+              0.14457783102989197,
+              0.3196604251861572
+            ],
+            "cube_m": [
+              0.5385560192555545,
+              0.1446089273575652,
+              0.3188399796662589
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.8,
+            "tcp_m": [
+              0.5369829535484314,
+              0.15183939039707184,
+              0.31968924403190613
+            ],
+            "cube_m": [
+              0.5369766493429744,
+              0.15187045468174865,
+              0.31886879335511537
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.85,
+            "tcp_m": [
+              0.5354031920433044,
+              0.15910083055496216,
+              0.3197179436683655
+            ],
+            "cube_m": [
+              0.5353969146555697,
+              0.15913185014923162,
+              0.31889747768166393
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.9,
+            "tcp_m": [
+              0.5338234901428223,
+              0.16636227071285248,
+              0.31974664330482483
+            ],
+            "cube_m": [
+              0.533817251369854,
+              0.16639324878744635,
+              0.3189261856549248
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 5.95,
+            "tcp_m": [
+              0.5322439074516296,
+              0.173623725771904,
+              0.31977540254592896
+            ],
+            "cube_m": [
+              0.5322376691523731,
+              0.1736546527086906,
+              0.31895491942373105
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.0,
+            "tcp_m": [
+              0.5306642651557922,
+              0.18088512122631073,
+              0.3198041021823883
+            ],
+            "cube_m": [
+              0.5306580366584128,
+              0.18091601021882603,
+              0.31898363028324406
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.05,
+            "tcp_m": [
+              0.5290848016738892,
+              0.18814659118652344,
+              0.3198328912258148
+            ],
+            "cube_m": [
+              0.5290786171739053,
+              0.18817741909125543,
+              0.31901241225665494
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.1,
+            "tcp_m": [
+              0.5275051593780518,
+              0.1954079270362854,
+              0.31986159086227417
+            ],
+            "cube_m": [
+              0.5274989868388736,
+              0.19543870457130674,
+              0.31904111061850726
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.15,
+            "tcp_m": [
+              0.5259256958961487,
+              0.20266930758953094,
+              0.3198903799057007
+            ],
+            "cube_m": [
+              0.5259195617494606,
+              0.20270003100567305,
+              0.31906987470700504
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.2,
+            "tcp_m": [
+              0.5243460536003113,
+              0.20993055403232574,
+              0.31991907954216003
+            ],
+            "cube_m": [
+              0.5243399377903537,
+              0.2099612164997648,
+              0.31909855654378516
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.25,
+            "tcp_m": [
+              0.522766649723053,
+              0.21719184517860413,
+              0.31994783878326416
+            ],
+            "cube_m": [
+              0.5227605826816119,
+              0.21722246310794724,
+              0.31912732409655364
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.3,
+            "tcp_m": [
+              0.5211871862411499,
+              0.22445304691791534,
+              0.3199765682220459
+            ],
+            "cube_m": [
+              0.5211811486080399,
+              0.22448360571137396,
+              0.3191560496328036
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.333333333333333,
+            "tcp_m": [
+              0.5201342105865479,
+              0.2292938083410263,
+              0.3199957311153412
+            ],
+            "cube_m": [
+              0.5201282063747188,
+              0.22932433161712235,
+              0.31917519666062355
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.35,
+            "tcp_m": [
+              0.5201202630996704,
+              0.22934168577194214,
+              0.318106085062027
+            ],
+            "cube_m": [
+              0.5201141047855166,
+              0.22937195168334254,
+              0.3172853616771251
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.4,
+            "tcp_m": [
+              0.5201376676559448,
+              0.2293211817741394,
+              0.3107931613922119
+            ],
+            "cube_m": [
+              0.5201316419420767,
+              0.22935313551071237,
+              0.309972529484363
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.45,
+            "tcp_m": [
+              0.5201335549354553,
+              0.22934174537658691,
+              0.3032958507537842
+            ],
+            "cube_m": [
+              0.5201276404440278,
+              0.22937379126001384,
+              0.30247519906035597
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.5,
+            "tcp_m": [
+              0.5201292634010315,
+              0.2293626219034195,
+              0.29579591751098633
+            ],
+            "cube_m": [
+              0.5201233057133146,
+              0.22939465401607842,
+              0.2949752699847472
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.55,
+            "tcp_m": [
+              0.5201249122619629,
+              0.22938351333141327,
+              0.2882959842681885
+            ],
+            "cube_m": [
+              0.520118962907144,
+              0.22941552917097793,
+              0.2874753229542218
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.6,
+            "tcp_m": [
+              0.5201205611228943,
+              0.22940440475940704,
+              0.2807960510253906
+            ],
+            "cube_m": [
+              0.5201146284311052,
+              0.22943640443948732,
+              0.27997539424205103
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.6499999999999995,
+            "tcp_m": [
+              0.5201162695884705,
+              0.22942528128623962,
+              0.2732961177825928
+            ],
+            "cube_m": [
+              0.5201103095592002,
+              0.22945726478354544,
+              0.27247548404246047
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.7,
+            "tcp_m": [
+              0.5201119780540466,
+              0.2294461578130722,
+              0.2657962441444397
+            ],
+            "cube_m": [
+              0.5201060024205502,
+              0.22947811891290026,
+              0.26497559182433694
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.75,
+            "tcp_m": [
+              0.520107626914978,
+              0.22946703433990479,
+              0.25829634070396423
+            ],
+            "cube_m": [
+              0.5201016960792575,
+              0.2294989915118549,
+              0.25747571688643384
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.8,
+            "tcp_m": [
+              0.5201033353805542,
+              0.22948794066905975,
+              0.25079646706581116
+            ],
+            "cube_m": [
+              0.5200973897619362,
+              0.2295198844941568,
+              0.2499758586605537
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.85,
+            "tcp_m": [
+              0.5200990438461304,
+              0.22950886189937592,
+              0.24329662322998047
+            ],
+            "cube_m": [
+              0.5200930828914578,
+              0.22954079951039144,
+              0.24247601656885903
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.8999999999999995,
+            "tcp_m": [
+              0.5200948715209961,
+              0.22952982783317566,
+              0.23579749464988708
+            ],
+            "cube_m": [
+              0.5200888990945963,
+              0.2295617610429857,
+              0.23497690441467858
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 6.95,
+            "tcp_m": [
+              0.5200908780097961,
+              0.22955086827278137,
+              0.22829940915107727
+            ],
+            "cube_m": [
+              0.5200849180080731,
+              0.2295827965412527,
+              0.2274788383259725
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.0,
+            "tcp_m": [
+              0.520086944103241,
+              0.22957195341587067,
+              0.22080132365226746
+            ],
+            "cube_m": [
+              0.5200809781208184,
+              0.2296038690487148,
+              0.2199807748574098
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.05,
+            "tcp_m": [
+              0.5200830698013306,
+              0.22959305346012115,
+              0.21330322325229645
+            ],
+            "cube_m": [
+              0.5200770754035804,
+              0.22962497662613462,
+              0.21248269131319225
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.1,
+            "tcp_m": [
+              0.5200791954994202,
+              0.22961419820785522,
+              0.20580507814884186
+            ],
+            "cube_m": [
+              0.5200732083492006,
+              0.22964611832231532,
+              0.20498458359517918
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.1499999999999995,
+            "tcp_m": [
+              0.5200753808021545,
+              0.22963537275791168,
+              0.19830691814422607
+            ],
+            "cube_m": [
+              0.5200693750771025,
+              0.2296672938396738,
+              0.19748644775767799
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.2,
+            "tcp_m": [
+              0.5200715661048889,
+              0.22965657711029053,
+              0.1908087283372879
+            ],
+            "cube_m": [
+              0.5200655742641453,
+              0.2296885013603937,
+              0.1899882799935774
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.25,
+            "tcp_m": [
+              0.5200678110122681,
+              0.22967781126499176,
+              0.18331049382686615
+            ],
+            "cube_m": [
+              0.5200618040463515,
+              0.22970973972547826,
+              0.18249007641489576
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.3,
+            "tcp_m": [
+              0.5200640559196472,
+              0.22969907522201538,
+              0.175812229514122
+            ],
+            "cube_m": [
+              0.5200580629149734,
+              0.2297310068852337,
+              0.1749918334230595
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.35,
+            "tcp_m": [
+              0.5200603604316711,
+              0.2297203540802002,
+              0.1683139055967331
+            ],
+            "cube_m": [
+              0.5200543487500916,
+              0.22975230165964872,
+              0.16749354745254624
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.3999999999999995,
+            "tcp_m": [
+              0.5200566649436951,
+              0.2297416776418686,
+              0.1608155369758606
+            ],
+            "cube_m": [
+              0.5200506600423044,
+              0.2297736213743988,
+              0.15999521528062405
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.45,
+            "tcp_m": [
+              0.5200530290603638,
+              0.22976289689540863,
+              0.15331712365150452
+            ],
+            "cube_m": [
+              0.5200470331343164,
+              0.22979487612683144,
+              0.1524968333104853
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.5,
+            "tcp_m": [
+              0.5200494527816772,
+              0.22978414595127106,
+              0.14581865072250366
+            ],
+            "cube_m": [
+              0.5200434277287772,
+              0.22981615132519942,
+              0.14499839950147667
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.55,
+            "tcp_m": [
+              0.5200458765029907,
+              0.2298053652048111,
+              0.13832013309001923
+            ],
+            "cube_m": [
+              0.5200398588952412,
+              0.229837405789583,
+              0.13749991173397325
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.6,
+            "tcp_m": [
+              0.520042359828949,
+              0.22982656955718994,
+              0.13082155585289001
+            ],
+            "cube_m": [
+              0.520036313813218,
+              0.22985866093957838,
+              0.13000136785419633
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.6499999999999995,
+            "tcp_m": [
+              0.520038902759552,
+              0.2298477292060852,
+              0.12332291156053543
+            ],
+            "cube_m": [
+              0.5200328062212404,
+              0.22987987795521886,
+              0.12250276594793463
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.7,
+            "tcp_m": [
+              0.5200353860855103,
+              0.22986896336078644,
+              0.11582421511411667
+            ],
+            "cube_m": [
+              0.520029280706848,
+              0.22990117685472633,
+              0.11500410514678985
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.75,
+            "tcp_m": [
+              0.5200318694114685,
+              0.22989019751548767,
+              0.10832545161247253
+            ],
+            "cube_m": [
+              0.5200257681805764,
+              0.2299224788022966,
+              0.10750538421980974
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.8,
+            "tcp_m": [
+              0.5200284123420715,
+              0.2299114614725113,
+              0.10082663595676422
+            ],
+            "cube_m": [
+              0.520022257449368,
+              0.22994380257310312,
+              0.10000660277603572
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.85,
+            "tcp_m": [
+              0.5200248956680298,
+              0.2299327701330185,
+              0.09332776069641113
+            ],
+            "cube_m": [
+              0.5200187340625173,
+              0.22996517417302834,
+              0.09250776083262276
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.8999999999999995,
+            "tcp_m": [
+              0.520021378993988,
+              0.22995413839817047,
+              0.08582882583141327
+            ],
+            "cube_m": [
+              0.5200151920328387,
+              0.22998660127348738,
+              0.085008859817816
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 7.95,
+            "tcp_m": [
+              0.5200178623199463,
+              0.22997544705867767,
+              0.07832983136177063
+            ],
+            "cube_m": [
+              0.5200116754774812,
+              0.2300079723626228,
+              0.0775098992235975
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.0,
+            "tcp_m": [
+              0.5200143456459045,
+              0.22999684512615204,
+              0.07083078473806381
+            ],
+            "cube_m": [
+              0.5200081264756412,
+              0.23002941765873605,
+              0.07001088195850541
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.0,
+            "tcp_m": [
+              0.5200143456459045,
+              0.22999684512615204,
+              0.07083078473806381
+            ],
+            "cube_m": [
+              0.5200081264756412,
+              0.23002941765873605,
+              0.07001088195850541
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.05,
+            "tcp_m": [
+              0.5200414657592773,
+              0.2300073653459549,
+              0.07005498558282852
+            ],
+            "cube_m": [
+              0.5199700814626295,
+              0.22999083308666407,
+              0.06986077333706635
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.1,
+            "tcp_m": [
+              0.5200429558753967,
+              0.23000457882881165,
+              0.07004427164793015
+            ],
+            "cube_m": [
+              0.519964872954141,
+              0.22997715351065742,
+              0.0698999423890855
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.15,
+            "tcp_m": [
+              0.5200445652008057,
+              0.23000197112560272,
+              0.07004440575838089
+            ],
+            "cube_m": [
+              0.5199670025587172,
+              0.2299684145370424,
+              0.06991110110896705
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.2,
+            "tcp_m": [
+              0.5200470685958862,
+              0.2299967110157013,
+              0.07004421949386597
+            ],
+            "cube_m": [
+              0.5199800989348287,
+              0.22995611378327688,
+              0.06990048041521721
+            ],
+            "attached": true
+          },
+          {
+            "simulation_s": 8.25,
+            "tcp_m": [
+              0.5199990272521973,
+              0.2299942970275879,
+              0.07001199573278427
+            ],
+            "cube_m": [
+              0.5200325538665623,
+              0.2299424295829164,
+              0.0699566457096228
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.3,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154869794846
+            ],
+            "cube_m": [
+              0.5200503988190539,
+              0.2299391797768067,
+              0.0699777407976969
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.35,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200569639097694,
+              0.2299379857120481,
+              0.06998549325106987
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.4,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200593782265842,
+              0.22993754679911135,
+              0.06998834309395434
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.45,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200602659645246,
+              0.22993738543966605,
+              0.0699893908213508
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.5,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200605923660355,
+              0.22993732611512402,
+              0.06998977602683996
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.55,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200607123742664,
+              0.22993730430374104,
+              0.06998991765278027
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.6,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200607564974439,
+              0.22993729628446338,
+              0.06998996972371992
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.65,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200607727200781,
+              0.22993729333604923,
+              0.06998998886843283
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.7,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200607786845988,
+              0.2299372922520171,
+              0.06998999590729736
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.7,
+            "tcp_m": [
+              0.5199983716011047,
+              0.2299942523241043,
+              0.07001154124736786
+            ],
+            "cube_m": [
+              0.5200607786845988,
+              0.2299372922520171,
+              0.06998999590729736
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.75,
+            "tcp_m": [
+              0.5199189782142639,
+              0.2299768626689911,
+              0.07653005421161652
+            ],
+            "cube_m": [
+              0.5200607809363006,
+              0.22993729191105908,
+              0.06998999846451844
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.8,
+            "tcp_m": [
+              0.5199251770973206,
+              0.22997891902923584,
+              0.08402697741985321
+            ],
+            "cube_m": [
+              0.5200607817246198,
+              0.22993729172724287,
+              0.069989999435455
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.85,
+            "tcp_m": [
+              0.5199280977249146,
+              0.22997988760471344,
+              0.09152814745903015
+            ],
+            "cube_m": [
+              0.5200607820144579,
+              0.22993729165965993,
+              0.06998999979243578
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.9,
+            "tcp_m": [
+              0.5199309587478638,
+              0.22998076677322388,
+              0.09902944415807724
+            ],
+            "cube_m": [
+              0.5200607821210218,
+              0.22993729163481194,
+              0.06998999992368563
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 8.95,
+            "tcp_m": [
+              0.5199338793754578,
+              0.22998158633708954,
+              0.10653086006641388
+            ],
+            "cube_m": [
+              0.5200607821602016,
+              0.2299372916256762,
+              0.06998999997194176
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.0,
+            "tcp_m": [
+              0.519936740398407,
+              0.229982390999794,
+              0.11403237283229828
+            ],
+            "cube_m": [
+              0.5200607821746067,
+              0.22993729162231724,
+              0.06998999998968394
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.05,
+            "tcp_m": [
+              0.5199396014213562,
+              0.22998319566249847,
+              0.12153400480747223
+            ],
+            "cube_m": [
+              0.5200607821799031,
+              0.22993729162108228,
+              0.06998999999620714
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.1,
+            "tcp_m": [
+              0.5199425220489502,
+              0.2299838662147522,
+              0.12903572618961334
+            ],
+            "cube_m": [
+              0.5200607821818506,
+              0.2299372916206282,
+              0.0699899999986055
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.15,
+            "tcp_m": [
+              0.5199453830718994,
+              0.22998449206352234,
+              0.1365375518798828
+            ],
+            "cube_m": [
+              0.5200607821825666,
+              0.22993729162046125,
+              0.0699899999994873
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.2,
+            "tcp_m": [
+              0.5199482440948486,
+              0.22998513281345367,
+              0.14403948187828064
+            ],
+            "cube_m": [
+              0.5200607821828299,
+              0.22993729162039986,
+              0.0699899999998115
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.25,
+            "tcp_m": [
+              0.5199511051177979,
+              0.22998569905757904,
+              0.15154150128364563
+            ],
+            "cube_m": [
+              0.5200598363212918,
+              0.22993752069949147,
+              0.06998940384873784
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.3,
+            "tcp_m": [
+              0.5199539065361023,
+              0.2299862802028656,
+              0.15904362499713898
+            ],
+            "cube_m": [
+              0.5200593299441746,
+              0.22993813893693227,
+              0.06998889937958579
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.35,
+            "tcp_m": [
+              0.519956648349762,
+              0.22998684644699097,
+              0.1665458232164383
+            ],
+            "cube_m": [
+              0.5200591425089769,
+              0.22993875655350574,
+              0.06998871395534369
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.4,
+            "tcp_m": [
+              0.5199593305587769,
+              0.22998742759227753,
+              0.17404812574386597
+            ],
+            "cube_m": [
+              0.520059072301461,
+              0.22993937393868713,
+              0.0699886458004672
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.45,
+            "tcp_m": [
+              0.5199620127677917,
+              0.2299879789352417,
+              0.18155048787593842
+            ],
+            "cube_m": [
+              0.5200590451824183,
+              0.22993999123669812,
+              0.0699886207490312
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.5,
+            "tcp_m": [
+              0.5199645161628723,
+              0.22998856008052826,
+              0.18905292451381683
+            ],
+            "cube_m": [
+              0.5200590339017885,
+              0.2299406085007946,
+              0.06998861154059141
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.55,
+            "tcp_m": [
+              0.5199670195579529,
+              0.2299891859292984,
+              0.19655545055866241
+            ],
+            "cube_m": [
+              0.5200590284436725,
+              0.22994122575062195,
+              0.06998860815535524
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.6,
+            "tcp_m": [
+              0.5199694037437439,
+              0.22998979687690735,
+              0.20405802130699158
+            ],
+            "cube_m": [
+              0.5200590251266658,
+              0.22994184299342424,
+              0.06998860691047683
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.65,
+            "tcp_m": [
+              0.5199717879295349,
+              0.2299903929233551,
+              0.21156065165996552
+            ],
+            "cube_m": [
+              0.5200590225976445,
+              0.22994246023187215,
+              0.0699886064523012
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.7,
+            "tcp_m": [
+              0.5199739933013916,
+              0.22999097406864166,
+              0.21906332671642303
+            ],
+            "cube_m": [
+              0.5200590203592595,
+              0.22994307746695009,
+              0.06998860628328346
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.75,
+            "tcp_m": [
+              0.5199761986732483,
+              0.22999155521392822,
+              0.22656604647636414
+            ],
+            "cube_m": [
+              0.5200590182287068,
+              0.22994369469902082,
+              0.06998860622054769
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.8,
+            "tcp_m": [
+              0.5199782848358154,
+              0.2299921214580536,
+              0.23406879603862762
+            ],
+            "cube_m": [
+              0.5200590161387953,
+              0.2299443119282179,
+              0.06998860619687658
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.85,
+            "tcp_m": [
+              0.5199803113937378,
+              0.22999267280101776,
+              0.2415715903043747
+            ],
+            "cube_m": [
+              0.5200590140648291,
+              0.22994492915459036,
+              0.06998860618756404
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.9,
+            "tcp_m": [
+              0.5199822187423706,
+              0.22999320924282074,
+              0.24907439947128296
+            ],
+            "cube_m": [
+              0.5200590119977307,
+              0.2299455463781561,
+              0.06998860618352913
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 9.95,
+            "tcp_m": [
+              0.5199840664863586,
+              0.22999374568462372,
+              0.2565772235393524
+            ],
+            "cube_m": [
+              0.520059009934164,
+              0.2299461635989215,
+              0.06998860618143411
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.0,
+            "tcp_m": [
+              0.5199857950210571,
+              0.2299942523241043,
+              0.26408007740974426
+            ],
+            "cube_m": [
+              0.5200590078729023,
+              0.22994678081688866,
+              0.06998860618005218
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.05,
+            "tcp_m": [
+              0.5199874639511108,
+              0.2299947589635849,
+              0.2715829312801361
+            ],
+            "cube_m": [
+              0.5200590058134951,
+              0.22994739803205833,
+              0.0699886061789324
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.1,
+            "tcp_m": [
+              0.519989013671875,
+              0.22999528050422668,
+              0.27908578515052795
+            ],
+            "cube_m": [
+              0.520059003755777,
+              0.22994801524443054,
+              0.06998860617790904
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.15,
+            "tcp_m": [
+              0.5199904441833496,
+              0.22999578714370728,
+              0.2865886390209198
+            ],
+            "cube_m": [
+              0.520059001699687,
+              0.229948632454005,
+              0.06998860617692118
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.2,
+            "tcp_m": [
+              0.5199916958808899,
+              0.22999605536460876,
+              0.29409146308898926
+            ],
+            "cube_m": [
+              0.5200589996452031,
+              0.22994924966078148,
+              0.06998860617594645
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.25,
+            "tcp_m": [
+              0.5199926495552063,
+              0.22999699413776398,
+              0.30159425735473633
+            ],
+            "cube_m": [
+              0.5200589975923169,
+              0.22994986686475968,
+              0.06998860617497658
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.3,
+            "tcp_m": [
+              0.5199940800666809,
+              0.22999750077724457,
+              0.30909714102745056
+            ],
+            "cube_m": [
+              0.5200589955410254,
+              0.22995048406593938,
+              0.06998860617400857
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.35,
+            "tcp_m": [
+              0.5199951529502869,
+              0.2299979031085968,
+              0.31659996509552
+            ],
+            "cube_m": [
+              0.5200589934913279,
+              0.22995110126432028,
+              0.0699886061730413
+            ],
+            "attached": false
+          },
+          {
+            "simulation_s": 10.366666666666667,
+            "tcp_m": [
+              0.5199955105781555,
+              0.22999806702136993,
+              0.31910091638565063
+            ],
+            "cube_m": [
+              0.5200589928084495,
+              0.22995130699649188,
+              0.06998860617271896
+            ],
+            "attached": false
+          }
+        ]
+      }
+    }
+  ],
+  "grasp_model": "proximity-checked fixed constraint, not frictional grasp",
+  "object_pose_source": "PyBullet internal state"
+}

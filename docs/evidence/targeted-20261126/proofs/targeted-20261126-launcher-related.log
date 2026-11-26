@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: REPO_ROOT
+configfile: pyproject.toml
+collected 35 items
+
+tests\test_cli.py ..                                                     [  5%]
+tests\test_vision_cli.py ................                                [ 51%]
+tests\test_dynamic_cli.py .............                                  [ 88%]
+tests\test_scene_config_cli.py ....                                      [100%]
+
+- generated xml file: WORKSPACE_ROOT\work\targeted-20261126-launcher-related.xml -
+============================= 35 passed in 24.02s =============================

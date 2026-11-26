@@ -1,0 +1,2 @@
+# Preserve measured evidence bytes, including historical CRLF Task SHA values.
+docs/evidence/** -text -whitespace

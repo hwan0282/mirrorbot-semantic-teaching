@@ -1,0 +1,108 @@
+{
+  "note": "Historical measurements, not new runs or a combined accuracy estimate. Earlier source revisions differ from the current release.",
+  "test_suites": [
+    {
+      "phase": "0",
+      "passed": 15,
+      "elapsed_s": 0.39,
+      "source": "docs/evidence/baseline-pytest.log",
+      "kind": "historical_automated_suite"
+    },
+    {
+      "phase": "1",
+      "passed": 52,
+      "elapsed_s": 7.75,
+      "source": "docs/evidence/pytest-phase1-final.log",
+      "kind": "historical_automated_suite"
+    },
+    {
+      "phase": "2-3",
+      "passed": 169,
+      "elapsed_s": 18.62,
+      "source": "docs/evidence/phase2_3/pytest-phase23-acceptance.log",
+      "kind": "historical_automated_suite"
+    },
+    {
+      "phase": "4A",
+      "passed": 216,
+      "elapsed_s": 165.8,
+      "source": "docs/evidence/phase4a/pytest-acceptance.log",
+      "kind": "historical_automated_suite"
+    },
+    {
+      "phase": "4B",
+      "passed": 272,
+      "elapsed_s": 241.52,
+      "source": "docs/evidence/phase4b/pytest-acceptance.log",
+      "kind": "historical_automated_suite"
+    },
+    {
+      "phase": "4C",
+      "passed": 309,
+      "elapsed_s": 249.06,
+      "source": "docs/evidence/phase4c/final/regression.log",
+      "kind": "historical_automated_suite"
+    }
+  ],
+  "matrices": [
+    {
+      "phase": "4A-B",
+      "attempts": 30,
+      "successes": 18,
+      "execution_failures": 3,
+      "invalid_positions": 9,
+      "runtime_errors": 0,
+      "source": "docs/evidence/phase4a/evaluation.json",
+      "kind": "historical_DIRECT"
+    },
+    {
+      "phase": "4B-A",
+      "attempts": 10,
+      "successes": 6,
+      "execution_failures": 1,
+      "invalid_positions": 3,
+      "runtime_errors": 0,
+      "source": "docs/evidence/phase4b/processes/evaluation-A.json",
+      "kind": "historical_DIRECT"
+    },
+    {
+      "phase": "4B-B",
+      "attempts": 10,
+      "successes": 6,
+      "execution_failures": 1,
+      "invalid_positions": 3,
+      "runtime_errors": 0,
+      "source": "docs/evidence/phase4b/processes/evaluation-B.json",
+      "kind": "historical_DIRECT"
+    },
+    {
+      "phase": "4C-A",
+      "attempts": 30,
+      "successes": 18,
+      "execution_failures": 3,
+      "invalid_positions": 9,
+      "runtime_errors": 0,
+      "source": "docs/evidence/phase4c/final/matrix-A.json",
+      "kind": "historical_DIRECT"
+    },
+    {
+      "phase": "4C-B",
+      "attempts": 30,
+      "successes": 18,
+      "execution_failures": 3,
+      "invalid_positions": 9,
+      "runtime_errors": 0,
+      "source": "docs/evidence/phase4c/final/matrix-B.json",
+      "kind": "historical_DIRECT"
+    }
+  ],
+  "historical_webcam_replay": [
+    {
+      "success": true,
+      "reads_before": 2733,
+      "reads_after": 2733,
+      "reads_during": 0
+    }
+  ],
+  "current_phase_webcam": "not_run_this_phase"
+}

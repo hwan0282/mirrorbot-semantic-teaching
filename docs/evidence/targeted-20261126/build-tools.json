@@ -1,0 +1,15 @@
+{
+  "setuptools": "84.2.1",
+  "wheel": "0.48.0",
+  "method": "Installed distributions queried using the same environment as final evaluation",
+  "environment_files": [
+    "environment.yml",
+    "environment-vision.yml"
+  ],
+  "required": [
+    "setuptools>=68",
+    "wheel"
+  ],
+  "pip_check": "No broken requirements found.",
+  "pip": "26.2.2"
+}

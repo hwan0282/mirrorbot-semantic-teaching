@@ -1,0 +1,82 @@
+{
+  "source_sha256": "679c5cf657bc9571b360c45e14b2f4c8799cc1312cd5ac9cc97a6938637d5fb6",
+  "retained_phase4c_nodes": 309,
+  "current_tests": 353,
+  "pytest_elapsed_s": 302.38,
+  "total_protocol_wall_s": 482.642113,
+  "release_requirements": {
+    "test_task_save_protection.py": {
+      "file": "test_task_save_protection.py",
+      "function": null,
+      "minimum_cases": 19,
+      "matched_cases": 19,
+      "passed": true,
+      "cases": [
+        "tests/test_task_save_protection.py::test_identical_task_save_preserves_original_bytes_and_timestamp",
+        "tests/test_task_save_protection.py::test_different_task_cannot_replace_existing_task[different-actions]",
+        "tests/test_task_save_protection.py::test_different_task_cannot_replace_existing_task[different-name]",
+        "tests/test_task_save_protection.py::test_invalid_existing_file_is_preserved[invalid-json]",
+        "tests/test_task_save_protection.py::test_invalid_existing_file_is_preserved[invalid-utf8]",
+        "tests/test_task_save_protection.py::test_invalid_existing_file_is_preserved[invalid-task]",
+        "tests/test_task_save_protection.py::test_competing_task_creates_never_overwrite_each_other",
+        "tests/test_task_save_protection.py::test_manual_save_conflict_uses_exclusive_candidates_and_reentry_is_idempotent",
+        "tests/test_task_save_protection.py::test_failed_alternate_save_keeps_active_path_and_does_not_report_success",
+        "tests/test_task_save_protection.py::test_output_aliases_are_rejected_before_any_input_or_simulation_start[log]",
+        "tests/test_task_save_protection.py::test_output_aliases_are_rejected_before_any_input_or_simulation_start[calibration]",
+        "tests/test_task_save_protection.py::test_output_aliases_are_rejected_before_any_input_or_simulation_start[log-calibration]",
+        "tests/test_task_save_protection.py::test_existing_task_cannot_be_used_as_another_runtimes_log",
+        "tests/test_task_save_protection.py::test_existing_non_task_log_can_still_be_updated",
+        "tests/test_task_save_protection.py::test_alternate_task_skips_reserved_output_path[log]",
+        "tests/test_task_save_protection.py::test_alternate_task_skips_reserved_output_path[calibration]",
+        "tests/test_task_save_protection.py::test_log_atomic_write_never_truncates_task_at_old_fixed_temporary_name",
+        "tests/test_task_save_protection.py::test_failed_automatic_save_reports_physical_success_separately_and_can_retry",
+        "tests/test_task_save_protection.py::test_manual_app_saves_as_and_new_process_replays_old_and_new_tasks"
+      ]
+    },
+    "test_scene_overlap.py": {
+      "file": "test_scene_overlap.py",
+      "function": null,
+      "minimum_cases": 20,
+      "matched_cases": 20,
+      "passed": true,
+      "cases": [
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first0-second0]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first1-second1]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first2-second2]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first3-second3]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first4-second4]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[False-first5-second5]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first0-second0]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first1-second1]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first2-second2]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first3-second3]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first4-second4]",
+        "tests/test_scene_overlap.py::test_overlapping_region_interiors_are_rejected_in_either_order[True-first5-second5]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second0]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second1]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second2]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second3]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second4]",
+        "tests/test_scene_overlap.py::test_disjoint_or_touching_regions_are_valid_and_keep_task_v1[second5]",
+        "tests/test_scene_overlap.py::test_json_and_load_reject_overlapping_regions_without_changing_the_file",
+        "tests/test_scene_overlap.py::test_default_and_valid_unequal_custom_regions_still_roundtrip"
+      ]
+    },
+    "test_release_export.py": {
+      "file": "test_release_export.py",
+      "function": null,
+      "minimum_cases": 5,
+      "matched_cases": 5,
+      "passed": true,
+      "cases": [
+        "tests/test_release_export.py::test_json_derivative_preserves_failures_metrics_and_manual_status",
+        "tests/test_release_export.py::test_task_and_image_original_bytes_are_preserved_and_private_task_is_refused",
+        "tests/test_release_export.py::test_junit_and_csv_keep_numeric_measurements_and_failure_nodes",
+        "tests/test_release_export.py::test_export_manifest_omits_private_mapping_excludes_internal_files_and_never_overwrites",
+        "tests/test_release_export.py::test_credential_or_identity_in_tested_source_cannot_be_silently_exported"
+      ]
+    }
+  },
+  "original_evidence_count": 164,
+  "manual_webcam": "not_run_this_phase"
+}

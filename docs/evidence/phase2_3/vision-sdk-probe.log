@@ -1,0 +1,25 @@
+pybullet build time: Oct 21 2025 11:46:21
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1795171479.590016    4108 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1795171479.612198   30884 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1795171479.671030   59064 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+E0000 00:00:1795171479.866547   46028 portable_clearcut_uploader.cc:90] Failed to send to clearcut: INTERNAL: ResponseInfo[id: 1, type: 0, code: 2, description: "Status_ConnectFailed: 12007", headers: ]
+=== Source Location Trace: ===
+wireless/android/play/playlog/cplusplus/ion_http_client.cc:44
+{
+  "versions": {
+    "mediapipe": "0.10.35",
+    "opencv-contrib-python": "4.14.0.94",
+    "numpy": "2.4.6",
+    "pybullet": "3.2.5",
+    "pytest": "9.2.0"
+  },
+  "cv2": "4.14.0",
+  "blank_video_frames": 2,
+  "blank_frame_hands": [
+    0,
+    0
+  ],
+  "pybullet_direct_connection": 0,
+  "model_bytes": 7819105
+}

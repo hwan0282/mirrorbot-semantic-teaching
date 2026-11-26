@@ -1,0 +1,39 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______ test_direct_reset_after_close_failure_never_reads_retained_input _______
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_direct_reset_after_close_0')
+
+    def test_direct_reset_after_close_failure_never_reads_retained_input(tmp_path):
+        pipeline = FaultInput(RuntimeError("injected close failure before direct Reset"))
+        saved_task().save(tmp_path / "task.json")
+        runtime = make_runtime(tmp_path, input_pipeline=pipeline)
+        try:
+            wait(runtime, lambda: runtime.ready)
+            with pytest.raises(RuntimeError, match="close failure"):
+                runtime.confirm()
+            assert pipeline.active and runtime.software_stopped
+            assert runtime.executions == []
+            runtime.reset()  # intentionally no public Stop to release the failed input first
+            wait(runtime, lambda: not runtime.session.busy and not runtime.software_stopped)
+>           runtime.read_input()
+
+tests\test_runtime_release_fixes.py:177: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\mirrorbot\interaction\runtime.py:276: in read_input
+    received = self.input.read()
+               ^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_runtime_release_fixes.FaultInput object at 0x000001FD315BDE10>
+
+    def read(self):
+>       raise AssertionError("No camera or frames may be acquired by release-fix checks")
+E       AssertionError: No camera or frames may be acquired by release-fix checks
+
+tests\test_runtime_release_fixes.py:35: AssertionError
+---------------------------- Captured stderr call -----------------------------
+pybullet build time: Oct 21 2025 11:46:21
+=========================== short test summary info ===========================
+FAILED tests/test_runtime_release_fixes.py::test_direct_reset_after_close_failure_never_reads_retained_input
+1 failed in 0.70s

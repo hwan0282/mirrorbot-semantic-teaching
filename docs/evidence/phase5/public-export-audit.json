@@ -1,0 +1,53 @@
+{
+  "completed": true,
+  "verified_utc": "2026-11-25T06:37:46.367437+00:00",
+  "archive_name": "phase5f-rehearsal.zip",
+  "archive_bytes": 4688038,
+  "archive_sha256": "faedf8e70c0599c52ae3a44048d3e36364a9beb5a9f74d14c611c04ad31d5706",
+  "source_commit": "8d1bf74b7b02c19cc5f63eeb5a7239d2da56de0f",
+  "source_sha256": "679c5cf657bc9571b360c45e14b2f4c8799cc1312cd5ac9cc97a6938637d5fb6",
+  "source_worktree_clean": true,
+  "source_and_unpacked_bytes_match": true,
+  "original_164_unchanged": true,
+  "original_phase4c_zip_unchanged": true,
+  "files": 346,
+  "redacted_files": 78,
+  "preserved": {
+    "tasks": 13,
+    "images": 9,
+    "json": 95,
+    "xml": 18,
+    "csv": 18
+  },
+  "failure_nodes_before": 1,
+  "failure_nodes_after": 1,
+  "local_links_valid": true,
+  "finite_credential_identity_scan": "passed",
+  "archive_crc": "passed",
+  "extracted_import": "passed",
+  "persistence_smoke": {
+    "fresh_processes": 5,
+    "successful_executions": 10,
+    "source": "manual_events_not_webcam"
+  },
+  "destination_smoke": {
+    "attempts": 2,
+    "expected_execution_failures": 1,
+    "successful_reset_recoveries": 1,
+    "native_cleanup_verified": true
+  },
+  "smoke_returncodes": [
+    0,
+    0,
+    0
+  ],
+  "full_regression": {
+    "tests": 353,
+    "passed": 353,
+    "skipped": 0
+  },
+  "manual_webcam": "not_run_this_phase",
+  "hardware": "not_tested",
+  "published": false,
+  "scope": "Public derivative rehearsal on the same frozen tested source; final delivery archive has its own verification record."
+}

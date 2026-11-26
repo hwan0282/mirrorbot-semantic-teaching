@@ -1,0 +1,35 @@
+...F                                                                     [100%]
+================================== FAILURES ===================================
+____ test_powershell_scene_config_reaches_teaching_and_independent_replay _____
+
+tmp_path = WindowsPath('PYTEST_TEMP_ROOT/test_powershell_scene_config_r0')
+
+    @pytest.mark.skipif(sys.platform != "win32", reason="PowerShell launcher is Windows-specific")
+    def test_powershell_scene_config_reaches_teaching_and_independent_replay(tmp_path):
+        pytest.importorskip("pybullet")
+        shell = shutil.which("pwsh") or shutil.which("powershell")
+        if shell is None:
+            pytest.skip("PowerShell unavailable")
+        config, definition = custom_config(tmp_path)
+        task, log = tmp_path / "task-A.json", tmp_path / "manual-session.json"
+        command = (
+            f"& {ps_quote(ROOT / 'Start-Teaching.ps1')} "
+            f"-EnvironmentPrefix {ps_quote(Path(sys.executable).parent)} "
+            f"-SceneConfig {ps_quote(config)} -Headless "
+            f"-Events {ps_quote(ROOT / 'examples/teaching_zone_A_events.json')} "
+            f"-Task {ps_quote(task)} -Log {ps_quote(log)} "
+            f"-Calibration {ps_quote(tmp_path / 'calibration.json')}"
+        )
+        completed = subprocess.run([shell, "-NoProfile", "-Command", command], capture_output=True,
+                                   text=True, timeout=60, cwd=ROOT)
+>       assert completed.returncode == 0, completed.stdout + completed.stderr
+E       AssertionError: pybullet build time: Oct 21 2025 11:46:21
+E         Error: Robot is busy. Stop and wait before changing the scene/task.
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3...err='pybullet build time: Oct 21 2025 11:46:21\nError: Robot is busy. Stop and wait before changing the scene/task.\n').returncode
+
+tests\test_scene_config_cli.py:107: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_scene_config_cli.py::test_powershell_scene_config_reaches_teaching_and_independent_replay
+1 failed, 3 passed in 4.55s

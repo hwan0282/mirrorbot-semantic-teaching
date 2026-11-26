@@ -1,0 +1,130 @@
+{
+  "input_kind": "manual_events_not_webcam",
+  "planned_processes": 5,
+  "completed": true,
+  "processes": [
+    {
+      "name": "teach-A",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\teaching_zone_A_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\taught-A.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\unused-calibration.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\teach-A-session.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.114368399954401
+    },
+    {
+      "name": "restart-A",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\replay_saved_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\taught-A.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\unused-calibration.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\restart-A-session.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.9998914999887347
+    },
+    {
+      "name": "teach-B",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\teaching_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\taught-B.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\unused-calibration.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\teach-B-session.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.146772800013423
+    },
+    {
+      "name": "restart-B",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\replay_saved_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\taught-B.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\unused-calibration.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\restart-B-session.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.1321046999655664
+    },
+    {
+      "name": "legacy-B",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\replay_saved_events.json",
+        "--task",
+        "REPO_ROOT\\docs\\evidence\\phase2_3\\taught-task.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\unused-calibration.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase4b-process-final\\legacy-B-session.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.087052799994126
+    }
+  ],
+  "tasks": {
+    "zone_A": {
+      "path": "taught-A.json",
+      "sha256": "caa966d8d02dbd21b99cf7ce17dbfdccf20d0d4a0a27ef4ad34ec01de86ea8f0"
+    },
+    "zone_B": {
+      "path": "taught-B.json",
+      "sha256": "21135c87fa08d4d3203dbec79cd69e63c55b95e27d9c07e8158a5e45bbfe20f2"
+    }
+  },
+  "error": null,
+  "successful_executions": 10,
+  "legacy_task_sha256": "aa392f2847b917cbbe88c7dfdfecd22e7fc3f35cb02da3f45181a852dc3d9115"
+}

@@ -1,0 +1,4 @@
+pybullet build time: Oct 21 2025 11:46:21
+Requested: [0.72, 0.3, 0.08] actual: [0.7199982249462026, 0.3000115819080361, 0.0699886065016787]
+Success: True reason: None target_error_m: 0.00027941332536354226 attempted_steps: 8 trial_elapsed_s: 0.7809999999590218
+Saved actual probe: WORKSPACE_ROOT\work\phase4a-edge-probe.json total_elapsed_s: 1.2190000000409782

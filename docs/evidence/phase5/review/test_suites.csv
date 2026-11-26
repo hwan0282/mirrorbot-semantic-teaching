@@ -1,0 +1,7 @@
+phase,passed,elapsed_s,source,kind
+0,15,0.39,docs/evidence/baseline-pytest.log,historical_automated_suite
+1,52,7.75,docs/evidence/pytest-phase1-final.log,historical_automated_suite
+2-3,169,18.62,docs/evidence/phase2_3/pytest-phase23-acceptance.log,historical_automated_suite
+4A,216,165.8,docs/evidence/phase4a/pytest-acceptance.log,historical_automated_suite
+4B,272,241.52,docs/evidence/phase4b/pytest-acceptance.log,historical_automated_suite
+4C,309,249.06,docs/evidence/phase4c/final/regression.log,historical_automated_suite

@@ -1,0 +1,96 @@
+{
+  "completed": true,
+  "url_count": 10,
+  "results": [
+    {
+      "url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.374688+00:00",
+      "http_status": 200,
+      "final_url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+      "status": "reachable",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/tree/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.375595+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/tree/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/palm_detection_mediapipe/tree/1e70dc0788301c4246c07c92bb0b8a778f5af864",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.375595+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/palm_detection_mediapipe/tree/1e70dc0788301c4246c07c92bb0b8a778f5af864",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/rdk_model_zoo/tree/13d69a032eeaa88c7ba425a7056bbfc9e5b0ffc7",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.375595+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/rdk_model_zoo/tree/13d69a032eeaa88c7ba425a7056bbfc9e5b0ffc7",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/CHANGELOG.md",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.375595+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/CHANGELOG.md",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://developer.d-robotics.cc/rdk_x_doc/Advanced_development/toolchain_development/intermediate/ptq_process",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:49.544659+00:00",
+      "http_status": 200,
+      "final_url": "https://developer.d-robotics.cc/rdk_x_doc/Advanced_development/toolchain_development/intermediate/ptq_process",
+      "status": "reachable",
+      "content_type": "text/html"
+    },
+    {
+      "url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/src/mono2d_hand_lmk_node.cpp#L434-L447",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:50.201495+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/src/mono2d_hand_lmk_node.cpp#L434-L447",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/launch/hand_landmarks.launch.py",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:50.383739+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/launch/hand_landmarks.launch.py",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/LICENSE",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:50.495285+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/hand_landmarks_mediapipe/blob/a25ee5fd629fe42a78ae3f8eef0e4ee09a106501/LICENSE",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://github.com/D-Robotics/palm_detection_mediapipe/blob/1e70dc0788301c4246c07c92bb0b8a778f5af864/README.md",
+      "method": "HTTP HEAD; no body or model download",
+      "checked_utc": "2026-11-26T15:05:50.546236+00:00",
+      "http_status": 200,
+      "final_url": "https://github.com/D-Robotics/palm_detection_mediapipe/blob/1e70dc0788301c4246c07c92bb0b8a778f5af864/README.md",
+      "status": "reachable",
+      "content_type": "text/html; charset=utf-8"
+    }
+  ]
+}

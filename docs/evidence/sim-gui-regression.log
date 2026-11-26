@@ -1,0 +1,24 @@
+pybullet build time: Oct 21 2025 11:46:21
+starting thread 0
+started testThreads thread 0 with threadHandle 0000000000000288
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 - Build 32.0.101.6881
+Vendor = Intel
+Renderer = Intel(R) RaptorLake-S Mobile Graphics Controller
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 0000000000000514
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 0000000000000514 exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 0000000000000288 exiting
+Thread TERMINATED
+Loaded Panda=1, red cube=3; scene preview only.

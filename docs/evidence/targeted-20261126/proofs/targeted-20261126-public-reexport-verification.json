@@ -1,0 +1,72 @@
+{
+  "completed": true,
+  "exported_files": 345,
+  "changed_files": [
+    {
+      "path": "docs/evidence/install-conda-project.log",
+      "rules": {
+        "TEMP_ROOT": 1
+      }
+    },
+    {
+      "path": "docs/evidence/phase2_3/vision-final-install-native.log",
+      "rules": {
+        "TEMP_ROOT": 1
+      }
+    },
+    {
+      "path": "docs/evidence/phase2_3/vision-final-install.log",
+      "rules": {
+        "TEMP_ROOT": 11
+      }
+    },
+    {
+      "path": "docs/evidence/phase2_3/vision-project-install.log",
+      "rules": {
+        "TEMP_ROOT": 1
+      }
+    },
+    {
+      "path": "docs/evidence/phase4a/pytest-evaluation-initial.log",
+      "rules": {
+        "TEMP_ROOT": 1,
+        "PYTEST_TEMP_ROOT": 1
+      }
+    },
+    {
+      "path": "docs/evidence/phase4a/pytest-evaluation-intermediate.log",
+      "rules": {
+        "TEMP_ROOT": 1,
+        "PYTEST_TEMP_ROOT": 1
+      }
+    },
+    {
+      "path": "docs/evidence/phase4a/pytest-initial-full.log",
+      "rules": {
+        "TEMP_ROOT": 2,
+        "PYTEST_TEMP_ROOT": 2
+      }
+    },
+    {
+      "path": "docs/evidence/phase4b/pytest-cli-initial.log",
+      "rules": {
+        "TEMP_ROOT": 1,
+        "PYTEST_TEMP_ROOT": 1
+      }
+    }
+  ],
+  "verified": {
+    "source_lock_or_example": 97,
+    "json": 96,
+    "images": 9,
+    "saved_tasks": 13,
+    "csv": 18,
+    "junit": 18
+  },
+  "old_candidate_unchanged": true,
+  "residual_private_sandbox_paths": [],
+  "failures": [],
+  "affected_private_originals_unchanged": true,
+  "public_http_urls_checked": 137,
+  "public_http_url_changes": []
+}

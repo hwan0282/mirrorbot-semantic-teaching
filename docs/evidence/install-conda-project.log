@@ -1,0 +1,20 @@
+Obtaining file:///REPO_ROOT
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: pybullet<4,>=3.2.5 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from mirrorbot-rdk==0.1.0) (3.2.5)
+Requirement already satisfied: pytest<10,>=8 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from mirrorbot-rdk==0.1.0) (9.2.0)
+Requirement already satisfied: colorama>=0.4 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from pytest<10,>=8->mirrorbot-rdk==0.1.0) (0.4.6)
+Requirement already satisfied: iniconfig>=2 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from pytest<10,>=8->mirrorbot-rdk==0.1.0) (2.3.1)
+Requirement already satisfied: packaging>=24 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from pytest<10,>=8->mirrorbot-rdk==0.1.0) (26.3)
+Requirement already satisfied: pluggy<2,>=1.6 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from pytest<10,>=8->mirrorbot-rdk==0.1.0) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in WORKSPACE_ROOT\work\mirrorbot-conda\Lib\site-packages (from pytest<10,>=8->mirrorbot-rdk==0.1.0) (2.21.0)
+Building wheels for collected packages: mirrorbot-rdk
+  Building editable for mirrorbot-rdk (pyproject.toml): started
+  Building editable for mirrorbot-rdk (pyproject.toml): finished with status 'done'
+  Created wheel for mirrorbot-rdk: filename=mirrorbot_rdk-0.1.0-0.editable-py3-none-any.whl size=4570 sha256=1050adc461f8f3c9b85b629692c692a2e16fc8f44481df0f30dd01fde0b63ae1
+  Stored in directory: TEMP_ROOT\pip-ephem-wheel-cache-5v_ma8sz\wheels\52\a3\35\ad3a7500a38135fa1405a6422051d356aae8b700cb611df906
+Successfully built mirrorbot-rdk
+Installing collected packages: mirrorbot-rdk
+Successfully installed mirrorbot-rdk-0.1.0

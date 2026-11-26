@@ -1,0 +1,86 @@
+{
+  "input_kind": "manual_events_not_webcam",
+  "processes": [
+    {
+      "name": "teach-A-with-existing-B",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\teaching_zone_A_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\teach-A-with-existing-B-session.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\calibration.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.1153607999440283,
+      "executions": 2,
+      "target_zone_id": "zone_A",
+      "camera_reads": 0,
+      "active_task_path": "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task-001.json",
+      "old_task_unchanged": true
+    },
+    {
+      "name": "restart-original-B",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\replay_saved_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\restart-original-B-session.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\calibration.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.0384470000863075,
+      "executions": 2,
+      "target_zone_id": "zone_B",
+      "camera_reads": 0,
+      "active_task_path": "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task.json",
+      "old_task_unchanged": true
+    },
+    {
+      "name": "restart-new-A",
+      "command": [
+        "WORKSPACE_ROOT\\work\\mirrorbot-vision\\python.exe",
+        "-m",
+        "mirrorbot",
+        "teach",
+        "--headless",
+        "--events",
+        "REPO_ROOT\\examples\\replay_saved_events.json",
+        "--task",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task-001.json",
+        "--log",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\restart-new-A-session.json",
+        "--calibration",
+        "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\calibration.json"
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.0191898001357913,
+      "executions": 2,
+      "target_zone_id": "zone_A",
+      "camera_reads": 0,
+      "active_task_path": "WORKSPACE_ROOT\\work\\phase5a-process-proof-final\\original-task-001.json",
+      "old_task_unchanged": true
+    }
+  ],
+  "completed": true,
+  "successful_executions": 6,
+  "original_task_sha256": "2ee365a8567bf4258529f3d6ee93f08dd79e4bf69cd55add356ef822657753eb",
+  "new_task_sha256": "caa966d8d02dbd21b99cf7ce17dbfdccf20d0d4a0a27ef4ad34ec01de86ea8f0",
+  "original_task_unchanged": true,
+  "camera_reads": 0
+}

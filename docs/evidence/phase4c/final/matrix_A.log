@@ -1,0 +1,32 @@
+pybullet build time: Oct 21 2025 11:46:21
+default #1: success; expected=True; error_m=4.5567732827727e-05; elapsed_s=1.033; reason=None
+default #2: success; expected=True; error_m=4.5567732827727e-05; elapsed_s=0.945; reason=None
+default #3: success; expected=True; error_m=4.5567732827727e-05; elapsed_s=1.793; reason=None
+near_left #1: success; expected=True; error_m=4.890056027726328e-05; elapsed_s=4.712; reason=None
+near_left #2: success; expected=True; error_m=4.890056027726328e-05; elapsed_s=4.881; reason=None
+near_left #3: success; expected=True; error_m=4.890056027726328e-05; elapsed_s=4.757; reason=None
+far_right #1: success; expected=True; error_m=4.9139025043939204e-05; elapsed_s=4.700; reason=None
+far_right #2: success; expected=True; error_m=4.9139025043939204e-05; elapsed_s=4.900; reason=None
+far_right #3: success; expected=True; error_m=4.9139025043939204e-05; elapsed_s=4.567; reason=None
+left_positive_y #1: success; expected=True; error_m=4.2314812852881896e-05; elapsed_s=4.319; reason=None
+left_positive_y #2: success; expected=True; error_m=4.2314812852881896e-05; elapsed_s=4.275; reason=None
+left_positive_y #3: success; expected=True; error_m=4.2314812852881896e-05; elapsed_s=4.276; reason=None
+right_positive_y #1: success; expected=True; error_m=4.2600322341422474e-05; elapsed_s=4.085; reason=None
+right_positive_y #2: success; expected=True; error_m=4.2600322341422474e-05; elapsed_s=4.054; reason=None
+right_positive_y #3: success; expected=True; error_m=4.2600322341422474e-05; elapsed_s=4.082; reason=None
+short_transfer #1: success; expected=True; error_m=4.011350326860738e-05; elapsed_s=4.700; reason=None
+short_transfer #2: success; expected=True; error_m=4.011350326860738e-05; elapsed_s=4.545; reason=None
+short_transfer #3: success; expected=True; error_m=4.011350326860738e-05; elapsed_s=4.545; reason=None
+outside_tcp_workspace #1: execution_failure; expected=True; error_m=0.4442018404474856; elapsed_s=0.888; reason=Step 1 (move) failed: TCP target outside bounded simulation workspace
+outside_tcp_workspace #2: execution_failure; expected=True; error_m=0.4442018404474856; elapsed_s=0.896; reason=Step 1 (move) failed: TCP target outside bounded simulation workspace
+outside_tcp_workspace #3: execution_failure; expected=True; error_m=0.4442018404474856; elapsed_s=0.871; reason=Step 1 (move) failed: TCP target outside bounded simulation workspace
+off_table #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube x must keep its complete footprint on the table (0.125..0.975 m)
+off_table #2: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube x must keep its complete footprint on the table (0.125..0.975 m)
+off_table #3: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube x must keep its complete footprint on the table (0.125..0.975 m)
+below_table #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube z must be between resting center 0.070 and 0.550 m
+below_table #2: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube z must be between resting center 0.070 and 0.550 m
+below_table #3: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Cube z must be between resting center 0.070 and 0.550 m
+not_numeric #1: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Coordinates must be numeric
+not_numeric #2: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Coordinates must be numeric
+not_numeric #3: invalid_position; expected=True; error_m=None; elapsed_s=0.001; reason=Coordinates must be numeric
+Recorded 30 attempts: 18 successful, 3 execution failures, 9 invalid, 0 runtime errors. Protocol matched: True

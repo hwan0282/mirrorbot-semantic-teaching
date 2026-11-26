@@ -1,0 +1,76 @@
+[
+  {
+    "file": "phase1-sim-lift.jpg",
+    "source": "docs/evidence/gui-lift.png",
+    "source_sha256": "7cd8fdf536a33b1d9e3c8ceec905c33ddaa59e5d0474f6416e8d02e650e1321c",
+    "derivative_sha256": "7cd8fdf536a33b1d9e3c8ceec905c33ddaa59e5d0474f6416e8d02e650e1321c",
+    "transformation": "byte-identical copy; extension corrected to match original JPEG encoding",
+    "caption": "Phase 1 actual native PyBullet GUI: lifted cube; simulated fixed attachment.",
+    "evidence_kind": "actual_native_simulation_GUI",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "JPEG"
+  },
+  {
+    "file": "phase1-sim-placed.jpg",
+    "source": "docs/evidence/gui-placed.png",
+    "source_sha256": "f462e28a1992931a0c7306420d3f5d251a307bc0e8d78890c58edc00942ae9eb",
+    "derivative_sha256": "f462e28a1992931a0c7306420d3f5d251a307bc0e8d78890c58edc00942ae9eb",
+    "transformation": "byte-identical copy; extension corrected to match original JPEG encoding",
+    "caption": "Phase 1 actual native PyBullet GUI: released cube in B; not physical hardware.",
+    "evidence_kind": "actual_native_simulation_GUI",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "JPEG"
+  },
+  {
+    "file": "20261126-sim-A.png",
+    "source": "docs/screenshots/20261126-sim-A.png",
+    "source_sha256": "24978a5a566af36e2a8bc6d2c980f0006e27ddfa9f516a45b590b8e058e9f2a1",
+    "derivative_sha256": "24978a5a566af36e2a8bc6d2c980f0006e27ddfa9f516a45b590b8e058e9f2a1",
+    "transformation": "RGBA buffer to RGB PNG only; no annotation or scene changes after execution",
+    "caption": "Actual successful zone_A DIRECT execution; TinyRenderer scene frame, not native GUI.",
+    "evidence_kind": "actual_executed_DIRECT_scene_TinyRenderer_frame",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "PNG",
+    "execution_record": "docs/evidence/targeted-20261126/simulation-stills.json"
+  },
+  {
+    "file": "20261126-sim-B.png",
+    "source": "docs/screenshots/20261126-sim-B.png",
+    "source_sha256": "1bfe7a5b714cf8bd97920b8688f2fe14aad32a7380b4a32f2dba0963f4467204",
+    "derivative_sha256": "1bfe7a5b714cf8bd97920b8688f2fe14aad32a7380b4a32f2dba0963f4467204",
+    "transformation": "RGBA buffer to RGB PNG only; no annotation or scene changes after execution",
+    "caption": "Actual successful zone_B DIRECT execution; TinyRenderer scene frame, not native GUI.",
+    "evidence_kind": "actual_executed_DIRECT_scene_TinyRenderer_frame",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "PNG",
+    "execution_record": "docs/evidence/targeted-20261126/simulation-stills.json"
+  },
+  {
+    "file": "../evidence/phase4b/ui-zone-A-layout.png",
+    "source": "docs/evidence/phase4b/ui-zone-A-layout.png",
+    "source_sha256": "0f89db3aff857984afdab4a4b22a5b95b74a4f98478fd23b5a64d585346785c3",
+    "derivative_sha256": "0f89db3aff857984afdab4a4b22a5b95b74a4f98478fd23b5a64d585346785c3",
+    "transformation": "none; existing original linked directly",
+    "caption": "Existing actual interface renderer; manually selected state, camera closed, no robot execution.",
+    "evidence_kind": "offscreen_UI_layout_preview",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "PNG"
+  },
+  {
+    "file": "../evidence/phase4b/ui-zone-B-layout.png",
+    "source": "docs/evidence/phase4b/ui-zone-B-layout.png",
+    "source_sha256": "7f84125d86c5288fb7c67a9aac4bd86c04616575ffafbf6b008b55ac2e00edf8",
+    "derivative_sha256": "7f84125d86c5288fb7c67a9aac4bd86c04616575ffafbf6b008b55ac2e00edf8",
+    "transformation": "none; existing original linked directly",
+    "caption": "Existing actual interface renderer; manually selected state, camera closed, no robot execution.",
+    "evidence_kind": "offscreen_UI_layout_preview",
+    "webcam": false,
+    "physical_robot": false,
+    "actual_image_format": "PNG"
+  }
+]

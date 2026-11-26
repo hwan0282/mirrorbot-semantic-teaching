@@ -1,0 +1,147 @@
+{
+  "python": "3.11.18",
+  "pybullet_python_distribution": "3.2.5",
+  "pybullet_api": 202010061,
+  "tcp_link_index": 11,
+  "table_top_z_m": 0.045000000000000005,
+  "cube_edge_m": 0.05,
+  "settled_cube_m": [
+    0.5699982249462022,
+    1.1581908036163125e-05,
+    0.06998860650167871
+  ],
+  "joints": [
+    {
+      "index": 0,
+      "name": "panda_joint1",
+      "link_name": "panda_link1",
+      "joint_type": 0,
+      "q_index": 7,
+      "lower": -2.9671,
+      "upper": 2.9671,
+      "max_force": 87.0,
+      "max_velocity": 2.175
+    },
+    {
+      "index": 1,
+      "name": "panda_joint2",
+      "link_name": "panda_link2",
+      "joint_type": 0,
+      "q_index": 8,
+      "lower": -1.8326,
+      "upper": 1.8326,
+      "max_force": 87.0,
+      "max_velocity": 2.175
+    },
+    {
+      "index": 2,
+      "name": "panda_joint3",
+      "link_name": "panda_link3",
+      "joint_type": 0,
+      "q_index": 9,
+      "lower": -2.9671,
+      "upper": 2.9671,
+      "max_force": 87.0,
+      "max_velocity": 2.175
+    },
+    {
+      "index": 3,
+      "name": "panda_joint4",
+      "link_name": "panda_link4",
+      "joint_type": 0,
+      "q_index": 10,
+      "lower": -3.1416,
+      "upper": 0.0,
+      "max_force": 87.0,
+      "max_velocity": 2.175
+    },
+    {
+      "index": 4,
+      "name": "panda_joint5",
+      "link_name": "panda_link5",
+      "joint_type": 0,
+      "q_index": 11,
+      "lower": -2.9671,
+      "upper": 2.9671,
+      "max_force": 12.0,
+      "max_velocity": 2.61
+    },
+    {
+      "index": 5,
+      "name": "panda_joint6",
+      "link_name": "panda_link6",
+      "joint_type": 0,
+      "q_index": 12,
+      "lower": -0.0873,
+      "upper": 3.8223,
+      "max_force": 12.0,
+      "max_velocity": 2.61
+    },
+    {
+      "index": 6,
+      "name": "panda_joint7",
+      "link_name": "panda_link7",
+      "joint_type": 0,
+      "q_index": 13,
+      "lower": -2.9671,
+      "upper": 2.9671,
+      "max_force": 12.0,
+      "max_velocity": 2.61
+    },
+    {
+      "index": 7,
+      "name": "panda_joint8",
+      "link_name": "panda_link8",
+      "joint_type": 4,
+      "q_index": -1,
+      "lower": 0.0,
+      "upper": -1.0,
+      "max_force": 0.0,
+      "max_velocity": 0.0
+    },
+    {
+      "index": 8,
+      "name": "panda_hand_joint",
+      "link_name": "panda_hand",
+      "joint_type": 4,
+      "q_index": -1,
+      "lower": 0.0,
+      "upper": -1.0,
+      "max_force": 0.0,
+      "max_velocity": 0.0
+    },
+    {
+      "index": 9,
+      "name": "panda_finger_joint1",
+      "link_name": "panda_leftfinger",
+      "joint_type": 1,
+      "q_index": 14,
+      "lower": 0.0,
+      "upper": 0.04,
+      "max_force": 20.0,
+      "max_velocity": 0.2
+    },
+    {
+      "index": 10,
+      "name": "panda_finger_joint2",
+      "link_name": "panda_rightfinger",
+      "joint_type": 1,
+      "q_index": 15,
+      "lower": 0.0,
+      "upper": 0.04,
+      "max_force": 20.0,
+      "max_velocity": 0.2
+    },
+    {
+      "index": 11,
+      "name": "panda_grasptarget_hand",
+      "link_name": "panda_grasptarget",
+      "joint_type": 4,
+      "q_index": -1,
+      "lower": 0.0,
+      "upper": -1.0,
+      "max_force": 0.0,
+      "max_velocity": 0.0
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "protocol_version": 1,
+  "started_utc": "2026-11-26T14:59:29.770128+00:00",
+  "environment": {
+    "python": "3.11.18",
+    "executable": "PYTHON_ENV\\python.exe",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "mirrorbot-rdk": "0.1.0",
+      "pybullet": "3.2.5",
+      "pytest": "9.2.0",
+      "numpy": "2.4.6",
+      "mediapipe": "0.10.35",
+      "opencv-contrib-python": "4.14.0.94",
+      "Pillow": "13.0.0"
+    },
+    "physics": "PyBullet DIRECT; simplified fixed attachment",
+    "webcam_inference": "not_run_this_phase"
+  },
+  "source": {
+    "sha256": "ec56f3ffdf61b78226c03cb99b0616091aa48b6561764ed4b3f7dd6bee4fb209",
+    "normalization": "UTF-8 text, LF newlines",
+    "files": {
+      "environment-vision.yml": "5caef261712eb1499a12599f9634fa41a2bf2200fd87762556fb8654c734cd84",
+      "environment.yml": "5f83f0c288a34274b8481fabe00a0b424c1435ec5ebd7b5466134f50689693e4",
+      "examples/demo_scene.json": "6eec3d0cf4f8f9a359fca019a48d5cd6eba6ea939d45701611cbd22d6ef20abb",
+      "examples/demo_task.json": "2ee365a8567bf4258529f3d6ee93f08dd79e4bf69cd55add356ef822657753eb",
+      "examples/demo_task_zone_A.json": "1740528141d72bda9b5b584c6fab6f7b42bb8fe9e0adc8d33af69dc0af687b85",
+      "examples/dynamic_replay_events.json": "85d67e7076e32ef865764f878afcc5f4d3b7c89aba6111ec1dd7c8f08f9a0a68",
+      "examples/dynamic_starts.json": "68f44a26de76ebe4e2f41d16c826ed898d14c27c19722f7198b6e0f1f2a4218e",
+      "examples/replay_saved_events.json": "a01f78ea2704185a7bfe53cb806e17cd0a82c8c097c5fdff771fd41b8f3a5d6e",
+      "examples/teaching_events.json": "a6fe77c62e8cc31a7d2b4b8ca58e2663fb91562720465737f26f6999ede169e6",
+      "examples/teaching_zone_A_events.json": "70736213ae168bf39900541cc53972a08791c51ff3e44e8bd062feceb57d74d1",
+      "examples/two_zone_scene.json": "abac7f61492fb9118c0e502d1e1f4113cf0bb0123dbd68cb76e9ca902d6f9d06",
+      "pyproject.toml": "468f99794a6dae4f86d6d0b0e6dd720d0cec35f91c532753bc0f2e4def06febe",
+      "repro/.gitattributes": "202d69fa031d2f646ed681ba066805cfaa7064825f753d56ce6a05bc8a28217f",
+      "repro/capture_environment.py": "f76f6a2316d9de141412988cb7efb5e21fb87cab45fced42530384164357716c",
+      "repro/locked-win-64/conda-win-64.explicit.txt": "67246a68ce6d9a1a30658fe177409b52b51a82fc4cfaf16ab2e2f2b75b2e74ca",
+      "repro/locked-win-64/environment-audit.json": "5ffccb31bb1eb0aecddcff9b83b9904c14270dae46f0a17826d463c18a0ce3e1",
+      "repro/locked-win-64/pip-win-64.lock.txt": "f31fa456851a6e3b1f81c64f39829605d7ac9b7a34c095ab997557a111b08d9f",
+      "repro/verification/cached-artifacts.json": "2b7be5cbf8b716535d85e0a2490055e9d8ef0fc37ee6985cb771fc891efcfbae",
+      "repro/verification/clean-doctor.log": "7c817ea6bfa420082f20c0a1ea76084ae3d7a0de1df1f067185f479b66caf93d",
+      "repro/verification/clean-pip-check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "repro/verification/clean-pip-install.log": "1d68fda3cd1d0acfed7e848073478538b48651f0184778eacd2488f19224118e",
+      "repro/verification/clean-project-install.log": "76b7824761d05c13f8dc2cc0e595f16b14248971ba4a64eab768d967c50b25f1",
+      "repro/verification/clean-verification.log": "ebcedbf13a625596e5f5a19f520065e48b1480421e5dd6447b39054f2850730d",
+      "repro/verification/conda-create-native.log": "f601aaa76a2c4723d4cc174ef0216179e193d0e4c4ff03a9856cd15ef81299c0",
+      "repro/verification/isolated-source.json": "c1992c15cded03a6b5ac4fc7cb0dcd104f4ab1e8e84b03f8b93cdc3d37306975",
+      "repro/verification/offline-rebuild.json": "1f72c5d76e2719c05664d9bda38a00480ae7480734d89a9501ab56f86c1bbc89",
+      "repro/verification/original-pip-check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "repro/verification/original-verification.log": "ebcedbf13a625596e5f5a19f520065e48b1480421e5dd6447b39054f2850730d",
+      "repro/verify_environment.py": "7486c87c9d98bed9e32de4ec7a28b741046983c9d8fdf923c6a1dfb0efc00f0a",
+      "scripts/build_release.py": "32e1d87d236ece9b1c081d6755c7c44df4700da4cd24a376db16239317f44a6c",
+      "scripts/fetch_hand_model.py": "10c29e985abc515adb39cb700d62f4df11fe2db8faebe6df58986d3d120d18a8",
+      "scripts/inspect_scene.py": "aeed8e34918fd4cce75bf3274994ed3463ed240d57437a52abeeb6ba298bb99f",
+      "scripts/run_evaluation.py": "051dfd6a2889d4d78c1dbe34ddb28deb75d4a092e3ae9b4f6ef5fede7ffe06d3",
+      "scripts/summarize_evidence.py": "818e993b719bf3782d06e7d842b1323aeaf6be64e85fe0849b4df7a01ec2f5c4",
+      "scripts/verify_destination_failure.py": "64bcfedd2a73fd061621f57daa684e17403e8465660e44c75aa69da5bc9edef0",
+      "scripts/verify_two_destinations.py": "161445996993a97e821aa0150e75958b0c739421a13f4adec30a132853d672b7",
+      "src/mirrorbot/__init__.py": "e6f27d9b643b96d12b2e28bcf45e6a68da55728a87b2eeee98b191305d68ef15",
+      "src/mirrorbot/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+      "src/mirrorbot/app.py": "20b0992e5637ded8fbb90c1ef3539377332db36ef08939e67b552188b52eb36d",
+      "src/mirrorbot/cli.py": "21ad873b16a5b8db119e356efd2665d75f6fee4d12b6fa3fe100223d6b26b151",
+      "src/mirrorbot/domain/__init__.py": "b5545d4c6e4b8b910735c0fd4eeb1ab43435518af4be5b8f20284276f98f00ec",
+      "src/mirrorbot/domain/models.py": "e3beb962b27a7df93bfa78b213286070a0e2d85c576f39d2f0064fa1eeb1333a",
+      "src/mirrorbot/domain/planning.py": "7c472f966b24224f19f536abd721f7c47a3a26b914c1294e111390250e8bb675",
+      "src/mirrorbot/domain/scene_definition.py": "b2e3dc9f7e9bd8a3988326ceda10bfca94a6424ad339b6f1684916816dd1d830",
+      "src/mirrorbot/interaction/__init__.py": "3eb17178951512424986dca0ae5dd6b8941f107b0fe5ee8c25b5984e741e4b02",
+      "src/mirrorbot/interaction/gestures.py": "4c301f72a05ee8b3a663e1d6c4b3d2a815ca753b99e164a0f6af9a56c979fe09",
+      "src/mirrorbot/interaction/runtime.py": "3ad5ed0037e0415f79c1ebd1cd7447f617222ed1466b6918443f3f3380a9ae3d",
+      "src/mirrorbot/interaction/teaching.py": "3d2b6aff9610691f906e5bb9a76a3818454c1f0f633c07f366866873303226b8",
+      "src/mirrorbot/interaction/ui_text.py": "5db89274830f0e27dd194e03a61d3ba7500ccc69595fd916bf229e6c0cc31c3b",
+      "src/mirrorbot/interaction/workspace_mapper.py": "9c3baba529d76b4065d2ec4456c0dec183e8eeeecb35214491370c2196b2a502",
+      "src/mirrorbot/perception/__init__.py": "c2b2f23d10f35c9f875115c5242356090e40877d9810df74bddd94f9c04e23d9",
+      "src/mirrorbot/perception/capture.py": "f2eb1b505f52c1cc6cbf7d276e3420da6c39b106de5ad0f0cc2342effb5a9af8",
+      "src/mirrorbot/perception/mediapipe_tracker.py": "8fa04682f0838bde1a041446c629ab39d4914c3ef77049a0bd4a21936da07db9",
+      "src/mirrorbot/perception/ports.py": "99cee1de86eaa3fe24bb056d2caa88ea6bde0d636140c09307737a9622798ecc",
+      "src/mirrorbot/robotics/__init__.py": "54a137948a64e57b0e8d0a15ed7507bc3de7c3fe6d6a30fa2c10972252b030a8",
+      "src/mirrorbot/robotics/execution.py": "e319ac9a39d1498feb999d32e715488da14d27b85c61fcd72fbd22e03ef71a4d",
+      "src/mirrorbot/robotics/ports.py": "417ad174218ed41d6a3d3cc32d76ea24aa24f194fd02ef28db54a7f17a17e60b",
+      "src/mirrorbot/sim/__init__.py": "dba5fdeb4ae52938f858241979d7a6f3cfcde8f85a23602dab70a44ce0315827",
+      "src/mirrorbot/sim/controller.py": "865edd3a182f856eab1de994efb072c84453be36b97a3cd318185eb06a23f620",
+      "src/mirrorbot/sim/demo.py": "4279d635dbffe9410f449f2ae52c9d9c3c0da1b4d07e0903895c1eef46630ee3",
+      "src/mirrorbot/sim/evaluation.py": "28a4fa16a80e11e313216ffe2df54a9d9109d9d2a165aed5f560150e627b08e5",
+      "src/mirrorbot/sim/scene.py": "3214b9f495b22345aa962ec4fa41776e48d23b3b636e4a532dcf4b55a39be981",
+      "src/mirrorbot/sim/session.py": "e911a60d74be1014d58aeebef0689e79e57315fdb7fe72456a150faf427e85d6",
+      "Start-Demo.ps1": "08788169289748d9ebbd69a4afb1f8abc1854bd44d2e62d38bbd22015d69e711",
+      "Start-Teaching.ps1": "1fd52a0374a1dca3bb24ec33a10c13f0e3fe16073ecf64cbe15bb6b2af243235",
+      "tests/test_app.py": "ef324215901ccc607cfaba51421187fc9b3d58b3564d8150a6657a8e5c09ee05",
+      "tests/test_calibration_runtime.py": "714949f1d8ed3774bbf3ffd9a59eabe7305d360d5988c789ce360c773abb527e",
+      "tests/test_cleanup_reliability.py": "fc3c84404f4b06fafc5ae3eed5d9cddd0c22718458711458755fc4a5367b59ea",
+      "tests/test_cli.py": "fe281e08bc5d66f120b4234be3a8c9bb3a3ec16edd30f3e2d7ea848947c5af34",
+      "tests/test_destination_failure_recovery.py": "6691042e4d81f9fad54468a5e27a6a10c5557501211fa404a5f3bae6fd292c63",
+      "tests/test_dynamic_cli.py": "98bcaef262bdfe6020f38fbcef43cc7f6ad0fd54615143560076b9ecb2a0c764",
+      "tests/test_dynamic_session.py": "1c43e6817a7f29295e7b3e2fdfaecf1f476c8b21b00fb6f45caeac60c327ed68",
+      "tests/test_dynamic_starts.py": "2058a918c49c5900c1d2ad04ddaf1db657a8fb0a960f09ac74adc5399dcf10c6",
+      "tests/test_evaluation_protocol.py": "be050a0292f752bb6e1a9b5679361d3cea35e8040cbd91cce2a03bf72de0672f",
+      "tests/test_execution.py": "1591ab38f3eb9bce36b86e732ad03c932884b97e099915859a16189f0740ca34",
+      "tests/test_gestures.py": "e0b1fe209f0380e068405e0d55d6e4e1dba6a8b6f74098fe479276fd7c45b3fe",
+      "tests/test_interaction_reliability.py": "c75b41a551e283b7b73a97ae3bdcaf4ff815ba9799729454cdf5f4a843770844",
+      "tests/test_launcher_paths.py": "067c172e63e48ef8d0dfbde025bca88481a5963b4718c5eceb96f41d30a775b0",
+      "tests/test_multi_destination_sim.py": "eda986616c2f3b3fd6e57cb3da8cca3978a13b32857760d9fe0a54eb778ad7fc",
+      "tests/test_perception.py": "f9af2bfe5794e134d3a139c0c85116b7576d38f4b188870559cf799d2abcc5f0",
+      "tests/test_pick_place.py": "809962041d23ca2c5e62601f18f14c31fe9324ccdd9b1db5215826774c4394ec",
+      "tests/test_release_export.py": "b5f969d4fd18f8be2f909855242bf7cde2617c072ec4ac9dfc0abbf9f4f972d1",
+      "tests/test_runtime.py": "523042e80f72716f7838347936593976e2a1f9eda94f258bb3d994c448479179",
+      "tests/test_runtime_release_fixes.py": "23e11793bba6e02ff68e7ca34fdf1095211b4b23b07bb5002260e841caf2dbb3",
+      "tests/test_runtime_stop_epoch.py": "99cae173e0cd1b5ac0b299af1dd5ab8a9c67e07aee05d02a4ca4e6337271fac6",
+      "tests/test_scene.py": "0c0e10be58af0c0bc93e14e84c88b99b185b80e6e3a55a391fd018d1f175c4a4",
+      "tests/test_scene_config_cli.py": "cc88018aa4a91316f2cf91ff19596bc0621e76b77688ef89572ba6eb2e93b859",
+      "tests/test_scene_definition.py": "683b0b896c324ffcd1ad408d4d6dfccb31582de651d0f5bc09252a286c8748c2",
+      "tests/test_scene_overlap.py": "1ff4613ef715d1b1503a2d09e63e92b58d6d6a84321e6ed2a8c0f5fc069c07b1",
+      "tests/test_scene_runtime.py": "1d91f0e52a2bcb83c3baa3ffc7747ea6ddd9eb07cf0c16085716bd2b0d0fd8ce",
+      "tests/test_scene_teaching.py": "6c9c84fbdf3ef3e91cfa7d478d8b4d6b36cde92a15b326bb7082b4b447fac2ef",
+      "tests/test_session.py": "87e936ee7f533673f38c54a587450513acb38b2e3ddb88c456f54e9401a0b62a",
+      "tests/test_session_error_order.py": "ba49b0c33045fe648942aaec607d15636ac5b20280820e743af51d8a1e98b984",
+      "tests/test_sim_optional.py": "f40564a1c60a6043ac51b429d32449ba1b316f87d96c4b3a4ad8e6b151f911c4",
+      "tests/test_start_evaluation.py": "2196b8713e86fc41b98eaf5dd5939b5f569c2a8707124e26d08072319fd2ecf0",
+      "tests/test_task_save_protection.py": "6b447e51456922a15f934afd2637b9990008e79995a4819e8f3b3e4796629f9d",
+      "tests/test_tasks.py": "d0af1395112313e8838c36488d5bbeb036133b42138e32ff8cfe096c2eedaa63",
+      "tests/test_teaching.py": "edca4fdc9cc14e191d34f312704b9c586ddd2912777e8446f3f182638bc1da6d",
+      "tests/test_vision_cli.py": "d7ed72baffd1288aea879070c73553ded43cdbd338de78c4e4d438bd7a4ece76"
+    }
+  },
+  "repeat": 3,
+  "pytest_environment": {
+    "removed_variable_names": [],
+    "plugin_autoload": "disabled; built-in plugins only",
+    "project_addopts": "overridden empty"
+  },
+  "planned_stages": [
+    "collection",
+    "regression",
+    "persistence",
+    "matrix_A",
+    "matrix_B",
+    "destination_failure"
+  ],
+  "stages": {
+    "collection": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "-m",
+        "pytest",
+        "--collect-only",
+        "-q",
+        "-o",
+        "addopts=",
+        "tests"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "collection.log",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_s": 2.358194899978116,
+      "error": null,
+      "pid": 84476
+    },
+    "regression": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-o",
+        "addopts=",
+        "-o",
+        "junit_family=xunit1",
+        "--junitxml",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\pytest.xml",
+        "tests"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "regression.log",
+      "status": "failed",
+      "returncode": 0,
+      "elapsed_s": 295.45764119992964,
+      "error": null,
+      "pid": 69692,
+      "validation_error": "Collected/executed test nodes differ: missing=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[////]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[//]'], extra=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\\\\\\\\\]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\]']",
+      "validation_traceback": "Traceback (most recent call last):\n  File \"REPO_ROOT\\scripts\\run_evaluation.py\", line 432, in main\n    if len(rows) < 272 or any(r[\"status\"] != \"passed\" for r in rows):\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"REPO_ROOT\\scripts\\run_evaluation.py\", line 107, in require_matching_nodes\n    raise ValueError(f\"Collected/executed test nodes differ: missing={missing}, extra={extra}\")\nValueError: Collected/executed test nodes differ: missing=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[////]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[//]'], extra=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\\\\\\\\\]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\]']\n"
+    },
+    "persistence": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "REPO_ROOT\\scripts\\verify_two_destinations.py",
+        "--output-dir",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\persistence"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "persistence.log",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_s": 10.661420000018552,
+      "error": null,
+      "pid": 62124
+    },
+    "matrix_A": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "-m",
+        "mirrorbot",
+        "evaluate-starts",
+        "--task",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\persistence\\taught-A.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--scenarios",
+        "REPO_ROOT\\examples\\dynamic_starts.json",
+        "--repeat",
+        "3",
+        "--output",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\matrix-A.json",
+        "--csv",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\matrix-A.csv"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "matrix_A.log",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_s": 77.04125580005348,
+      "error": null,
+      "pid": 15844
+    },
+    "matrix_B": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "-m",
+        "mirrorbot",
+        "evaluate-starts",
+        "--task",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\persistence\\taught-B.json",
+        "--scene-config",
+        "REPO_ROOT\\examples\\two_zone_scene.json",
+        "--scenarios",
+        "REPO_ROOT\\examples\\dynamic_starts.json",
+        "--repeat",
+        "3",
+        "--output",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\matrix-B.json",
+        "--csv",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\matrix-B.csv"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "matrix_B.log",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_s": 75.66209460003302,
+      "error": null,
+      "pid": 40056
+    },
+    "destination_failure": {
+      "command": [
+        "PYTHON_ENV\\python.exe",
+        "REPO_ROOT\\scripts\\verify_destination_failure.py",
+        "--task-a",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\persistence\\taught-A.json",
+        "--task-b",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\persistence\\taught-B.json",
+        "--output-dir",
+        "WORKSPACE_ROOT\\work\\targeted-20261126-final\\destination-failure",
+        "--repeat",
+        "3"
+      ],
+      "cwd": "REPO_ROOT",
+      "log": "destination_failure.log",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_s": 6.880275700008497,
+      "error": null,
+      "pid": 40708
+    }
+  },
+  "summaries": {
+    "collection": {
+      "collected_tests": 389
+    },
+    "persistence": {
+      "fresh_processes": 5,
+      "successful_executions": 10,
+      "source": "manual_events_not_webcam"
+    },
+    "matrix_A": {
+      "attempts": 30,
+      "successes": 18,
+      "execution_failures": 3,
+      "invalid_positions": 9,
+      "max_successful_error_m": 4.9139025043939204e-05,
+      "task_sha256": "caa966d8d02dbd21b99cf7ce17dbfdccf20d0d4a0a27ef4ad34ec01de86ea8f0"
+    },
+    "matrix_B": {
+      "attempts": 30,
+      "successes": 18,
+      "execution_failures": 3,
+      "invalid_positions": 9,
+      "max_successful_error_m": 0.00013919815087204589,
+      "task_sha256": "21135c87fa08d4d3203dbec79cd69e63c55b95e27d9c07e8158a5e45bbfe20f2"
+    },
+    "destination_failure": {
+      "attempts": 6,
+      "expected_execution_failures": 3,
+      "successful_reset_recoveries": 3,
+      "native_cleanup_verified": true
+    }
+  },
+  "coverage": [
+    {
+      "topic": "different_initial_positions",
+      "passed": true,
+      "evidence_kind": "DIRECT",
+      "stages": [
+        "matrix_A",
+        "matrix_B"
+      ],
+      "required_tests": []
+    },
+    {
+      "topic": "reachable_unreachable_destinations",
+      "passed": true,
+      "evidence_kind": "DIRECT",
+      "stages": [
+        "matrix_A",
+        "matrix_B",
+        "destination_failure"
+      ],
+      "required_tests": []
+    },
+    {
+      "topic": "execution_success_failure",
+      "passed": true,
+      "evidence_kind": "DIRECT",
+      "stages": [
+        "matrix_A",
+        "matrix_B",
+        "destination_failure"
+      ],
+      "required_tests": []
+    },
+    {
+      "topic": "saved_reload_replay",
+      "passed": true,
+      "evidence_kind": "manual_events_and_DIRECT_fresh_processes",
+      "stages": [
+        "persistence"
+      ],
+      "required_tests": []
+    },
+    {
+      "topic": "release_launcher_paths",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_launcher_paths.py",
+          "function": "test_teaching_file_paths_use_powershell_location_before_project_push",
+          "minimum_cases": 4,
+          "matched_cases": 4,
+          "passed": true,
+          "cases": [
+            "tests/test_launcher_paths.py::test_teaching_file_paths_use_powershell_location_before_project_push[powershell-events-teaching]",
+            "tests/test_launcher_paths.py::test_teaching_file_paths_use_powershell_location_before_project_push[powershell-video-preview]",
+            "tests/test_launcher_paths.py::test_teaching_file_paths_use_powershell_location_before_project_push[pwsh-events-teaching]",
+            "tests/test_launcher_paths.py::test_teaching_file_paths_use_powershell_location_before_project_push[pwsh-video-preview]"
+          ]
+        },
+        {
+          "file": "test_launcher_paths.py",
+          "function": "test_local_config_prefix_uses_config_directory",
+          "minimum_cases": 8,
+          "matched_cases": 8,
+          "passed": true,
+          "cases": [
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[powershell-relative-prefix-Start-Demo.ps1-runtime.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[powershell-relative-prefix-Start-Teaching.ps1-runtime.vision.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[powershell-absolute-prefix-Start-Demo.ps1-runtime.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[powershell-absolute-prefix-Start-Teaching.ps1-runtime.vision.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[pwsh-relative-prefix-Start-Demo.ps1-runtime.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[pwsh-relative-prefix-Start-Teaching.ps1-runtime.vision.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[pwsh-absolute-prefix-Start-Demo.ps1-runtime.local.json]",
+            "tests/test_launcher_paths.py::test_local_config_prefix_uses_config_directory[pwsh-absolute-prefix-Start-Teaching.ps1-runtime.vision.local.json]"
+          ]
+        },
+        {
+          "file": "test_launcher_paths.py",
+          "function": "test_real_headless_demo_uses_relative_environment_after_set_location",
+          "minimum_cases": 2,
+          "matched_cases": 2,
+          "passed": true,
+          "cases": [
+            "tests/test_launcher_paths.py::test_real_headless_demo_uses_relative_environment_after_set_location[powershell]",
+            "tests/test_launcher_paths.py::test_real_headless_demo_uses_relative_environment_after_set_location[pwsh]"
+          ]
+        },
+        {
+          "file": "test_launcher_paths.py",
+          "function": "test_real_events_teaching_resolves_all_relative_paths_after_set_location",
+          "minimum_cases": 2,
+          "matched_cases": 2,
+          "passed": true,
+          "cases": [
+            "tests/test_launcher_paths.py::test_real_events_teaching_resolves_all_relative_paths_after_set_location[powershell]",
+            "tests/test_launcher_paths.py::test_real_events_teaching_resolves_all_relative_paths_after_set_location[pwsh]"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "release_input_close_recovery",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_input_close_failure_submits_nothing_and_reset_recovers_real_execution",
+          "minimum_cases": 2,
+          "matched_cases": 2,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_input_close_failure_submits_nothing_and_reset_recovers_real_execution[close-only]",
+            "tests/test_runtime_release_fixes.py::test_input_close_failure_submits_nothing_and_reset_recovers_real_execution[close-and-stop]"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "release_calibration_files",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file",
+          "minimum_cases": 3,
+          "matched_cases": 3,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[broken-json]",
+            "tests/test_runtime_release_fixes.py::test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[wrong-structure]",
+            "tests/test_runtime_release_fixes.py::test_invalid_calibration_starts_direct_with_defaults_warning_and_unchanged_file[invalid-utf8]"
+          ]
+        },
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_calibration_replace_failure_preserves_previous_file_and_bounds_and_cleans_temp",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_calibration_replace_failure_preserves_previous_file_and_bounds_and_cleans_temp"
+          ]
+        },
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_successful_calibration_atomically_replaces_and_never_touches_old_fixed_temp_name",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_successful_calibration_atomically_replaces_and_never_touches_old_fixed_temp_name"
+          ]
+        },
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_interrupted_calibration_temp_write_keeps_original_and_removes_partial_temp",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_interrupted_calibration_temp_write_keeps_original_and_removes_partial_temp"
+          ]
+        },
+        {
+          "file": "test_runtime_release_fixes.py",
+          "function": "test_valid_task_misused_as_calibration_is_still_rejected_before_physics",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_release_fixes.py::test_valid_task_misused_as_calibration_is_still_rejected_before_physics"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "release_export_paths",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_release_export.py",
+          "function": "test_nested_execution_account_and_fixture_roots_are_redacted",
+          "minimum_cases": 3,
+          "matched_cases": 3,
+          "passed": true,
+          "cases": [
+            "tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[/]",
+            "tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\]",
+            "tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\]"
+          ]
+        },
+        {
+          "file": "test_release_export.py",
+          "function": "test_temporary_fixture_owner_does_not_depend_on_current_identity",
+          "minimum_cases": 6,
+          "matched_cases": 6,
+          "passed": true,
+          "cases": [
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts0]",
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts1]",
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts2]",
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts3]",
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts4]",
+            "tests/test_release_export.py::test_temporary_fixture_owner_does_not_depend_on_current_identity[parts5]"
+          ]
+        },
+        {
+          "file": "test_release_export.py",
+          "function": "test_temporary_path_rules_preserve_public_urls_and_deployment_commands",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_release_export.py::test_temporary_path_rules_preserve_public_urls_and_deployment_commands"
+          ]
+        },
+        {
+          "file": "test_release_export.py",
+          "function": "test_temporary_path_export_preserves_failures_status_hashes_and_original_bytes",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_release_export.py::test_temporary_path_export_preserves_failures_status_hashes_and_original_bytes"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "stop_reset",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_runtime.py",
+          "function": "test_runtime_busy_rejection_stop_then_reset_recovers",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime.py::test_runtime_busy_rejection_stop_then_reset_recovers"
+          ]
+        },
+        {
+          "file": "test_runtime_stop_epoch.py",
+          "function": "test_stop_before_initial_ready_stays_latched_until_a_new_explicit_reset",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_stop_epoch.py::test_stop_before_initial_ready_stays_latched_until_a_new_explicit_reset"
+          ]
+        },
+        {
+          "file": "test_runtime_stop_epoch.py",
+          "function": "test_stop_during_reset_survives_the_old_response_and_new_reset_clears_it",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_stop_epoch.py::test_stop_during_reset_survives_the_old_response_and_new_reset_clears_it"
+          ]
+        },
+        {
+          "file": "test_runtime_stop_epoch.py",
+          "function": "test_queued_old_reset_cannot_acknowledge_a_new_explicit_reset",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_runtime_stop_epoch.py::test_queued_old_reset_cannot_acknowledge_a_new_explicit_reset"
+          ]
+        },
+        {
+          "file": "test_scene_runtime.py",
+          "function": "test_a_replay_busy_stop_and_dynamic_reset_preserve_camera_and_task",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_scene_runtime.py::test_a_replay_busy_stop_and_dynamic_reset_preserve_camera_and_task"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "pinch_debouncing",
+      "passed": false,
+      "evidence_kind": "synthetic_landmarks_and_DIRECT",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_gestures.py",
+          "function": "test_pinch_hysteresis_and_debounce",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_gestures.py::test_pinch_hysteresis_and_debounce"
+          ]
+        },
+        {
+          "file": "test_teaching.py",
+          "function": "test_held_pinch_and_repeated_frame_do_not_advance_next_card",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_teaching.py::test_held_pinch_and_repeated_frame_do_not_advance_next_card"
+          ]
+        },
+        {
+          "file": "test_interaction_reliability.py",
+          "function": "test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay",
+          "minimum_cases": 2,
+          "matched_cases": 2,
+          "passed": true,
+          "cases": [
+            "tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_A]",
+            "tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_B]"
+          ]
+        },
+        {
+          "file": "test_interaction_reliability.py",
+          "function": "test_duplicate_synthetic_timestamp_cannot_select_destination",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_interaction_reliability.py::test_duplicate_synthetic_timestamp_cannot_select_destination"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "temporary_tracking_loss",
+      "passed": false,
+      "evidence_kind": "synthetic_landmarks_and_DIRECT",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_gestures.py",
+          "function": "test_occluded_pinch_requires_stable_open_hand_before_new_start",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_gestures.py::test_occluded_pinch_requires_stable_open_hand_before_new_start"
+          ]
+        },
+        {
+          "file": "test_teaching.py",
+          "function": "test_tracking_loss_clears_hover_and_cannot_select_previous_pointer",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_teaching.py::test_tracking_loss_clears_hover_and_cannot_select_previous_pointer"
+          ]
+        },
+        {
+          "file": "test_teaching.py",
+          "function": "test_occluded_hand_cannot_select_destination_until_open_hand_rearms",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_teaching.py::test_occluded_hand_cannot_select_destination_until_open_hand_rearms"
+          ]
+        },
+        {
+          "file": "test_interaction_reliability.py",
+          "function": "test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay",
+          "minimum_cases": 2,
+          "matched_cases": 2,
+          "passed": true,
+          "cases": [
+            "tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_A]",
+            "tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_B]"
+          ]
+        },
+        {
+          "file": "test_interaction_reliability.py",
+          "function": "test_loss_during_confirmation_cannot_auto_execute_a_returning_held_pinch",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_interaction_reliability.py::test_loss_during_confirmation_cannot_auto_execute_a_returning_held_pinch"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "shutdown_resources",
+      "passed": false,
+      "evidence_kind": "DIRECT_and_explicit_fault_injection",
+      "stages": [
+        "regression"
+      ],
+      "required_tests": [
+        {
+          "file": "test_session.py",
+          "function": "test_session_ready_reset_real_execution_and_close_cleanup",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_session.py::test_session_ready_reset_real_execution_and_close_cleanup"
+          ]
+        },
+        {
+          "file": "test_session.py",
+          "function": "test_session_close_interrupts_a_real_execution_and_joins",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_session.py::test_session_close_interrupts_a_real_execution_and_joins"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_hand_input_close_attempts_both_resources_and_preserves_errors",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_hand_input_close_attempts_both_resources_and_preserves_errors"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_partial_input_close_is_inactive_and_reopen_retries_before_recovery",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_partial_input_close_is_inactive_and_reopen_retries_before_recovery"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_capture_adapter_preserves_failed_native_handle_for_real_retry",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_capture_adapter_preserves_failed_native_handle_for_real_retry"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_tracker_adapter_preserves_failed_native_handle_for_real_retry",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_tracker_adapter_preserves_failed_native_handle_for_real_retry"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_open_failure_keeps_original_error_and_releases_partial_resources",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_open_failure_keeps_original_error_and_releases_partial_resources"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_input_close_failure_still_stops_and_joins_real_owner_then_retries",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_input_close_failure_still_stops_and_joins_real_owner_then_retries"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_failed_physics_close_does_not_latch_closed_or_block_retry",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_failed_physics_close_does_not_latch_closed_or_block_retry"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_failed_final_log_write_is_not_reported_as_successful_close",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_failed_final_log_write_is_not_reported_as_successful_close"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_app_preserves_business_error_and_attempts_window_after_real_shutdown_failure",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_app_preserves_business_error_and_attempts_window_after_real_shutdown_failure"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_app_normal_return_still_exposes_primary_cleanup_error_and_closes_window",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_app_normal_return_still_exposes_primary_cleanup_error_and_closes_window"
+          ]
+        },
+        {
+          "file": "test_cleanup_reliability.py",
+          "function": "test_desktop_read_error_remains_primary_when_input_cleanup_also_fails",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_cleanup_reliability.py::test_desktop_read_error_remains_primary_when_input_cleanup_also_fails"
+          ]
+        },
+        {
+          "file": "test_evaluation_protocol.py",
+          "function": "test_cli_log_retains_primary_error_and_secondary_cleanup_notes",
+          "minimum_cases": 1,
+          "matched_cases": 1,
+          "passed": true,
+          "cases": [
+            "tests/test_evaluation_protocol.py::test_cli_log_retains_primary_error_and_secondary_cleanup_notes"
+          ]
+        }
+      ]
+    }
+  ],
+  "manual_webcam": {
+    "status": "not_run_this_phase",
+    "observations": 0,
+    "procedure": "docs/EVALUATION.md",
+    "historical_only": "docs/PHASE2_3_EVIDENCE.md"
+  },
+  "completed": true,
+  "automated_expectations_met": false,
+  "errors": [
+    {
+      "stage": "regression",
+      "error": "Collected/executed test nodes differ: missing=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[////]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[//]'], extra=['tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\\\\\\\\\]', 'tests/test_release_export.py::test_nested_execution_account_and_fixture_roots_are_redacted[\\\\\\\\]']"
+    }
+  ],
+  "source_unchanged": false,
+  "finished_utc": "2026-11-26T15:07:18.712663+00:00"
+}

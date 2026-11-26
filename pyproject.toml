@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirrorbot-rdk"
+version = "0.1.0"
+description = "Hardware-free, semantic robot demonstration starter for the D-Robotics Hackathon"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+authors = [{name = "MirrorBot Contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+sim = ["pybullet>=3.2.5,<4"]
+vision = ["mediapipe==0.10.35", "opencv-contrib-python==4.14.0.94", "numpy>=2,<3", "pillow>=10,<14"]
+dev = ["pytest>=8,<10"]
+all = ["pybullet>=3.2.5,<4", "mediapipe==0.10.35", "opencv-contrib-python==4.14.0.94", "numpy>=2,<3", "pillow>=10,<14", "pytest>=8,<10"]
+
+[project.scripts]
+mirrorbot = "mirrorbot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

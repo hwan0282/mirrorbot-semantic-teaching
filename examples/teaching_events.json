@@ -1,0 +1,20 @@
+{
+  "input_kind": "manual_events",
+  "description": "Deterministic virtual-card input; not webcam or human-gesture evidence.",
+  "events": [
+    {"action": "begin"},
+    {"action": "wait"},
+    {"action": "pointer", "x": 0.28, "y": 0.50},
+    {"action": "pinch"},
+    {"action": "pointer", "x": 0.72, "y": 0.50},
+    {"action": "pinch"},
+    {"action": "confirm"},
+    {"action": "wait"},
+    {"action": "save"},
+    {"action": "reset"},
+    {"action": "wait"},
+    {"action": "load"},
+    {"action": "replay"},
+    {"action": "wait"}
+  ]
+}

@@ -1,0 +1,5 @@
+pybullet: installed
+pybullet_data: installed
+mediapipe: not installed (optional)
+cv2: not installed (optional)
+pytest: installed

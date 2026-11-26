@@ -1,0 +1,1 @@
+{"reproduction": "original non-atomic calibration save", "error": "injected interruption during direct calibration write", "old_file_preserved": false, "old_size": 76, "remaining_size": 9, "in_memory_bounds_preserved": true}

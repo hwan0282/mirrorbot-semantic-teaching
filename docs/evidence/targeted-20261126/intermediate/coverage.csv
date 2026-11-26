@@ -1,0 +1,13 @@
+topic,passed,evidence_kind,stages
+different_initial_positions,True,DIRECT,"[""matrix_A"", ""matrix_B""]"
+reachable_unreachable_destinations,True,DIRECT,"[""matrix_A"", ""matrix_B"", ""destination_failure""]"
+execution_success_failure,True,DIRECT,"[""matrix_A"", ""matrix_B"", ""destination_failure""]"
+saved_reload_replay,True,manual_events_and_DIRECT_fresh_processes,"[""persistence""]"
+release_launcher_paths,False,DIRECT_and_explicit_fault_injection,"[""regression""]"
+release_input_close_recovery,False,DIRECT_and_explicit_fault_injection,"[""regression""]"
+release_calibration_files,False,DIRECT_and_explicit_fault_injection,"[""regression""]"
+release_export_paths,False,DIRECT_and_explicit_fault_injection,"[""regression""]"
+stop_reset,False,DIRECT_and_explicit_fault_injection,"[""regression""]"
+pinch_debouncing,False,synthetic_landmarks_and_DIRECT,"[""regression""]"
+temporary_tracking_loss,False,synthetic_landmarks_and_DIRECT,"[""regression""]"
+shutdown_resources,False,DIRECT_and_explicit_fault_injection,"[""regression""]"

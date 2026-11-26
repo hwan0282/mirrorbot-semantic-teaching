@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {"id": "default", "cube_position_m": [0.57, 0.0, 0.08], "expected_outcome": "success", "note": "Historical default position"},
+    {"id": "near_left", "cube_position_m": [0.45, -0.14, 0.08], "expected_outcome": "success"},
+    {"id": "far_right", "cube_position_m": [0.65, -0.18, 0.08], "expected_outcome": "success"},
+    {"id": "left_positive_y", "cube_position_m": [0.48, 0.12, 0.08], "expected_outcome": "success"},
+    {"id": "right_positive_y", "cube_position_m": [0.60, 0.10, 0.08], "expected_outcome": "success"},
+    {"id": "short_transfer", "cube_position_m": [0.52, 0.18, 0.08], "expected_outcome": "success", "note": "Only 5 cm planar travel to zone_B; still requires lift, attachment and release"},
+    {"id": "outside_tcp_workspace", "cube_position_m": [0.90, 0.0, 0.08], "expected_outcome": "execution_failure", "note": "On table, outside bounded TCP workspace; not claimed to be an IK search result"},
+    {"id": "off_table", "cube_position_m": [1.2, 0.0, 0.08], "expected_outcome": "invalid_position"},
+    {"id": "below_table", "cube_position_m": [0.57, 0.0, 0.02], "expected_outcome": "invalid_position"},
+    {"id": "not_numeric", "cube_position_m": ["nan", 0.0, 0.08], "expected_outcome": "invalid_position", "note": "A string is used to keep this scenario file valid standard JSON"}
+  ]
+}

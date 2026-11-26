@@ -1,0 +1,6 @@
+phase,attempts,successes,execution_failures,invalid_positions,runtime_errors,source,kind
+4A-B,30,18,3,9,0,docs/evidence/phase4a/evaluation.json,historical_DIRECT
+4B-A,10,6,1,3,0,docs/evidence/phase4b/processes/evaluation-A.json,historical_DIRECT
+4B-B,10,6,1,3,0,docs/evidence/phase4b/processes/evaluation-B.json,historical_DIRECT
+4C-A,30,18,3,9,0,docs/evidence/phase4c/final/matrix-A.json,historical_DIRECT
+4C-B,30,18,3,9,0,docs/evidence/phase4c/final/matrix-B.json,historical_DIRECT

@@ -1,0 +1,123 @@
+{
+  "input_mode": "webcam",
+  "calibration": {
+    "x_min": 0.1,
+    "y_min": 0.1,
+    "x_max": 0.9,
+    "y_max": 0.9,
+    "mirror_x": false
+  },
+  "statistics": {
+    "frames_read": 1606,
+    "frames_with_hand": 718,
+    "tracking_losses": 8,
+    "pinch_starts": 3,
+    "pinch_ends": 3
+  },
+  "task": null,
+  "state": "IDLE",
+  "events": [
+    {
+      "elapsed_s": 1.188,
+      "event": "input_opened",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 13.657,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 20.0,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.3736391216516495,
+        0.553967759013176
+      ],
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 21.75,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 23.5,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.3745892569422722,
+        0.5982540845870972
+      ],
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 24.25,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 24.922,
+      "event": "pinch_start",
+      "source": "webcam",
+      "pointer": [
+        0.40174688398838043,
+        0.5404238700866699
+      ],
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 26.032,
+      "event": "pinch_end",
+      "source": "webcam"
+    },
+    {
+      "elapsed_s": 31.125,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 33.344,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 38.86,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 47.094,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 49.125,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 53.735,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 55.141,
+      "event": "tracking_lost",
+      "state": "IDLE"
+    },
+    {
+      "elapsed_s": 56.782,
+      "event": "input_closed",
+      "frames_read": 1606
+    },
+    {
+      "elapsed_s": 56.782,
+      "event": "application_closed"
+    }
+  ],
+  "executions": [],
+  "grasp_model": "proximity-checked fixed constraint, not frictional grasp",
+  "object_pose_source": "PyBullet internal state"
+}

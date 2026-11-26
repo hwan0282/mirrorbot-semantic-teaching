@@ -1,0 +1,6 @@
+teach-A: child exited 0 in 2.109s
+restart-A: child exited 0 in 1.979s
+teach-B: child exited 0 in 2.045s
+restart-B: child exited 0 in 2.074s
+legacy-B: child exited 0 in 2.054s
+Verified 5 fresh processes, 10 successful DIRECT executions; camera reads=0. Not webcam evidence.

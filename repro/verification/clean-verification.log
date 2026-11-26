@@ -1,0 +1,4 @@
+pybullet build time: Oct 21 2025 11:46:21
+Verified 44 Conda identities, 31 distribution versions and four NumPy payload hashes.
+Native smoke passed: NumPy, one cv2 provider, MediaPipe Tasks import, PyBullet DIRECT connect/step/disconnect, Pillow.
+Camera/GUI/model inference/RDK: not run.

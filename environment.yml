@@ -1,0 +1,11 @@
+name: mirrorbot-sim
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # Conda package version 3.25 exposes Python distribution version 3.2.5.
+  - pybullet=3.25
+  - pytest>=8,<10
+  - pip
+  - setuptools>=68
+  - wheel

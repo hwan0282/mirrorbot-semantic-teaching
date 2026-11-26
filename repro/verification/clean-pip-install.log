@@ -1,0 +1,21 @@
+Looking in links: <WHEELHOUSE>
+Processing <WHEELHOUSE>\absl_py-2.5.1-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 3))
+Processing <WHEELHOUSE>\certifi-2026.10.23-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 4))
+Processing <WHEELHOUSE>\cffi-2.1.1-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 5))
+Processing <WHEELHOUSE>\contourpy-1.3.3-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 6))
+Processing <WHEELHOUSE>\cycler-0.12.1-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 7))
+Processing <WHEELHOUSE>\flatbuffers-25.12.19-py2.py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 8))
+Processing <WHEELHOUSE>\fonttools-4.68.0-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 9))
+Processing <WHEELHOUSE>\kiwisolver-1.5.1-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 10))
+Processing <WHEELHOUSE>\matplotlib-3.11.2-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 11))
+Processing <WHEELHOUSE>\mediapipe-0.10.35-py3-none-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 12))
+Processing <WHEELHOUSE>\opencv_contrib_python-4.14.0.94-cp37-abi3-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 13))
+Processing <WHEELHOUSE>\pillow-13.0.0-cp311-cp311-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 14))
+Processing <WHEELHOUSE>\pycparser-3.12-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 15))
+Processing <WHEELHOUSE>\pyparsing-3.3.3-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 16))
+Processing <WHEELHOUSE>\python_dateutil-4.0.0-py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 17))
+Processing <WHEELHOUSE>\sounddevice-0.5.6-py3-none-win_amd64.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 18))
+Processing <WHEELHOUSE>\tzdata-2026.6-py2.py3-none-any.whl (from -r <REPO>\repro\locked-win-64\pip-win-64.lock.txt (line 19))
+Installing collected packages: mediapipe, flatbuffers, tzdata, sounddevice, python-dateutil, pyparsing, pycparser, pillow, opencv-contrib-python, matplotlib, kiwisolver, fonttools, cycler, contourpy, cffi, certifi, absl-py
+
+Successfully installed absl-py-2.5.1 certifi-2026.10.23 cffi-2.1.1 contourpy-1.3.3 cycler-0.12.1 flatbuffers-25.12.19 fonttools-4.68.0 kiwisolver-1.5.1 matplotlib-3.11.2 mediapipe-0.10.35 opencv-contrib-python-4.14.0.94 pillow-13.0.0 pycparser-3.12 pyparsing-3.3.3 python-dateutil-4.0.0 sounddevice-0.5.6 tzdata-2026.6

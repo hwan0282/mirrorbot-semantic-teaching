@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-11-25T06:16:42.498942+00:00",
+  "scope": "New prefix on the same Windows machine, existing verified caches, offline; not a new-machine/cold-cache test",
+  "completed": true,
+  "network_download_bytes": 0,
+  "micromamba_version": "2.10.0",
+  "python": "3.11.18",
+  "conda_packages": 44,
+  "pip_overlay_packages": 17,
+  "non_project_distributions": 31,
+  "source_metadata_inventory_sha256": "7ae91ec8eb96dbc876e37c1ae9f3c77948f442954d3b81c8c8f57c3d06173f05",
+  "initial_sandbox_attempts": [
+    {
+      "command": "micromamba info --json",
+      "status": "cancelled_no_output",
+      "elapsed_s": null
+    },
+    {
+      "command": "micromamba create --offline --always-copy (same explicit lock and new prefix)",
+      "status": "cancelled_no_output",
+      "target_created": false,
+      "elapsed_s": null
+    }
+  ],
+  "conda_create": {
+    "command": [
+      "<MICROMAMBA>",
+      "--no-rc",
+      "--root-prefix",
+      "<MAMBA_ROOT>",
+      "create",
+      "--prefix",
+      "<CLEAN_PREFIX>",
+      "--file",
+      "repro/locked-win-64/conda-win-64.explicit.txt",
+      "--offline",
+      "--always-copy",
+      "--yes"
+    ],
+    "environment_overrides": {
+      "MAMBA_PKGS_DIRS": "<CONDA_CACHE>"
+    },
+    "cwd": "<REPO>",
+    "execution_context": "authorized native process after default sandbox attempts",
+    "returncode": 0,
+    "log": "conda-create-native.log"
+  },
+  "commands": [
+    {
+      "name": "original-pip-check",
+      "command": [
+        "<SOURCE_PREFIX>\\python.exe",
+        "-B",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 0.5244855999480933,
+      "log": "original-pip-check.log"
+    },
+    {
+      "name": "original-verification",
+      "command": [
+        "<SOURCE_PREFIX>\\python.exe",
+        "-B",
+        "<REPO>\\repro\\verify_environment.py",
+        "--audit",
+        "<REPO>\\repro\\locked-win-64\\environment-audit.json",
+        "--smoke"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 1.193894000025466,
+      "log": "original-verification.log"
+    },
+    {
+      "name": "clean-pip-install",
+      "command": [
+        "<CLEAN_PREFIX>\\python.exe",
+        "-B",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--find-links",
+        "<WHEELHOUSE>",
+        "--no-deps",
+        "--require-hashes",
+        "-r",
+        "<REPO>\\repro\\locked-win-64\\pip-win-64.lock.txt"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 68.30561930011027,
+      "log": "clean-pip-install.log"
+    },
+    {
+      "name": "clean-project-install",
+      "command": [
+        "<CLEAN_PREFIX>\\python.exe",
+        "-B",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--no-build-isolation",
+        "-e",
+        "<ISOLATED_SOURCE>"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 6.960436100140214,
+      "log": "clean-project-install.log"
+    },
+    {
+      "name": "clean-pip-check",
+      "command": [
+        "<CLEAN_PREFIX>\\python.exe",
+        "-B",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 1.6396030001342297,
+      "log": "clean-pip-check.log"
+    },
+    {
+      "name": "clean-verification",
+      "command": [
+        "<CLEAN_PREFIX>\\python.exe",
+        "-B",
+        "<REPO>\\repro\\verify_environment.py",
+        "--audit",
+        "<REPO>\\repro\\locked-win-64\\environment-audit.json",
+        "--smoke"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 9.545586100080982,
+      "log": "clean-verification.log"
+    },
+    {
+      "name": "clean-doctor",
+      "command": [
+        "<CLEAN_PREFIX>\\python.exe",
+        "-B",
+        "-m",
+        "mirrorbot",
+        "doctor"
+      ],
+      "cwd": "<REPO>",
+      "returncode": 0,
+      "elapsed_s": 0.22051210002973676,
+      "log": "clean-doctor.log"
+    }
+  ],
+  "logs": [
+    {
+      "file": "conda-create-native.log",
+      "raw_sha256": "9e23d0ee893d79afba9373f2c37c123f0b9f4c15a3e97740db9facd491eb3686",
+      "published_sha256": "f601aaa76a2c4723d4cc174ef0216179e193d0e4c4ff03a9856cd15ef81299c0",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "original-pip-check.log",
+      "raw_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "published_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "original-verification.log",
+      "raw_sha256": "12badd617859db703c39dd0a8234bb2f305303ee45131aec22e1d072dcfffd3e",
+      "published_sha256": "ebcedbf13a625596e5f5a19f520065e48b1480421e5dd6447b39054f2850730d",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "clean-pip-install.log",
+      "raw_sha256": "4f00e035bdd4c7a90b95369373565d2d9cf0ddf7813ab01bdd472605dcfc9dd6",
+      "published_sha256": "1d68fda3cd1d0acfed7e848073478538b48651f0184778eacd2488f19224118e",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "clean-project-install.log",
+      "raw_sha256": "da39aa523f273417a8b2ab94edff210877d32f679315e45fd2def1ddbaf7c201",
+      "published_sha256": "76b7824761d05c13f8dc2cc0e595f16b14248971ba4a64eab768d967c50b25f1",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "clean-pip-check.log",
+      "raw_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "published_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "clean-verification.log",
+      "raw_sha256": "12badd617859db703c39dd0a8234bb2f305303ee45131aec22e1d072dcfffd3e",
+      "published_sha256": "ebcedbf13a625596e5f5a19f520065e48b1480421e5dd6447b39054f2850730d",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    },
+    {
+      "file": "clean-doctor.log",
+      "raw_sha256": "fe6171221b051b87a7d489a3ec0b32cafdd260407353365a5139b4296ef00426",
+      "published_sha256": "7c817ea6bfa420082f20c0a1ea76084ae3d7a0de1df1f067185f479b66caf93d",
+      "transformation": "Local paths replaced with role tokens; UTF-8/LF text. Raw file retained in audit workspace."
+    }
+  ],
+  "lock_sha256": {
+    "conda-win-64.explicit.txt": "67246a68ce6d9a1a30658fe177409b52b51a82fc4cfaf16ab2e2f2b75b2e74ca",
+    "pip-win-64.lock.txt": "f31fa456851a6e3b1f81c64f39829605d7ac9b7a34c095ab997557a111b08d9f",
+    "environment-audit.json": "5ffccb31bb1eb0aecddcff9b83b9904c14270dae46f0a17826d463c18a0ce3e1"
+  },
+  "editable_project": {
+    "name": "mirrorbot-rdk",
+    "version": "0.1.0",
+    "target": "<ISOLATED_SOURCE>",
+    "original_repository_build_metadata_modified": false
+  },
+  "native_checks": [
+    "NumPy matrix arithmetic",
+    "OpenCV in-memory color conversion",
+    "MediaPipe Tasks API import only",
+    "PyBullet DIRECT connect/step/disconnect",
+    "Pillow in-memory image",
+    "mirrorbot doctor"
+  ],
+  "not_run": [
+    "full application regression by this dependency audit",
+    "camera",
+    "GUI",
+    "MediaPipe model inference",
+    "RDK",
+    "physical robot"
+  ]
+}

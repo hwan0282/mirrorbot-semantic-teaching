@@ -1,0 +1,62 @@
+........................................................................ [ 97%]
+..                                                                       [100%]
+============================== warnings summary ===============================
+tests/test_cleanup_reliability.py::test_hand_input_close_attempts_both_resources_and_preserves_errors
+  tests\test_cleanup_reliability.py:27: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_hand_input_close_attempts_both_resources_and_preserves_errors(record_property):
+
+tests/test_cleanup_reliability.py::test_open_failure_keeps_original_error_and_releases_partial_resources
+  tests\test_cleanup_reliability.py:48: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_open_failure_keeps_original_error_and_releases_partial_resources(monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_input_close_failure_still_stops_and_joins_real_owner_then_retries
+  tests\test_cleanup_reliability.py:118: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_input_close_failure_still_stops_and_joins_real_owner_then_retries(tmp_path, monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_failed_physics_close_does_not_latch_closed_or_block_retry
+  tests\test_cleanup_reliability.py:162: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_failed_physics_close_does_not_latch_closed_or_block_retry(tmp_path, monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_failed_final_log_write_is_not_reported_as_successful_close
+  tests\test_cleanup_reliability.py:192: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_failed_final_log_write_is_not_reported_as_successful_close(tmp_path, monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_app_preserves_business_error_and_attempts_window_after_real_shutdown_failure
+  tests\test_cleanup_reliability.py:226: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_app_preserves_business_error_and_attempts_window_after_real_shutdown_failure(tmp_path, monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_app_normal_return_still_exposes_primary_cleanup_error_and_closes_window
+  tests\test_cleanup_reliability.py:272: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_app_normal_return_still_exposes_primary_cleanup_error_and_closes_window(tmp_path, monkeypatch, record_property):
+
+tests/test_cleanup_reliability.py::test_desktop_read_error_remains_primary_when_input_cleanup_also_fails
+  tests\test_cleanup_reliability.py:310: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_desktop_read_error_remains_primary_when_input_cleanup_also_fails(record_property):
+
+tests/test_cleanup_reliability.py::test_capture_adapter_preserves_failed_native_handle_for_real_retry
+  tests\test_cleanup_reliability.py:342: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_capture_adapter_preserves_failed_native_handle_for_real_retry(record_property):
+
+tests/test_cleanup_reliability.py::test_tracker_adapter_preserves_failed_native_handle_for_real_retry
+  tests\test_cleanup_reliability.py:374: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_tracker_adapter_preserves_failed_native_handle_for_real_retry(record_property):
+
+tests/test_cleanup_reliability.py::test_partial_input_close_is_inactive_and_reopen_retries_before_recovery
+  tests\test_cleanup_reliability.py:394: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_partial_input_close_is_inactive_and_reopen_retries_before_recovery(monkeypatch, record_property):
+
+tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_A]
+tests/test_interaction_reliability.py::test_synthetic_jitter_hold_loss_rearm_teach_and_saved_replay[zone_B]
+  tests\test_interaction_reliability.py:88: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    @pytest.mark.parametrize("zone_id", ["zone_A", "zone_B"])
+
+tests/test_interaction_reliability.py::test_duplicate_synthetic_timestamp_cannot_select_destination
+  tests\test_interaction_reliability.py:185: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_duplicate_synthetic_timestamp_cannot_select_destination(tmp_path, record_property):
+
+tests/test_interaction_reliability.py::test_loss_during_confirmation_cannot_auto_execute_a_returning_held_pinch
+  tests\test_interaction_reliability.py:208: PytestWarning: record_property is incompatible with junit_family 'xunit2' (use 'legacy' or 'xunit1')
+    def test_loss_during_confirmation_cannot_auto_execute_a_returning_held_pinch(tmp_path, record_property):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+74 passed, 15 warnings in 101.81s (0:01:41)
