@@ -91,7 +91,7 @@ Task v1只存 `PICK(red_cube) → PLACE(zone_A或zone_B)`。改变起点后，�
 
 ## 实测结果与复现
 
-本次发布修复后冻结源码完整回归：**395 passed in 315.88s (0:05:15)，0 skipped**，上一候选353个旧节点全部保留通过。[完整报告](docs/EVALUATION.md)与[历史证据](docs/EVIDENCE_REVIEW.md)分别标明来源。
+2026-11-26已验证候选的冻结源码完整回归：**395 passed in 315.88s (0:05:15)，0 skipped**，上一候选353个旧节点全部保留通过。当前GitHub发布准备仅更新许可证、许可元数据与相关文档，未重跑完整套件或新增机器人实验；上述成绩及源码摘要属于原受测候选。[完整报告](docs/EVALUATION.md)与[历史证据](docs/EVIDENCE_REVIEW.md)分别标明来源。
 
 | 实验 | 实际结果 | 证据性质 |
 |---|---|---|
@@ -123,4 +123,4 @@ conda run --prefix .\.visionenv python scripts/run_evaluation.py --output-dir .\
 
 AI编程助手参与了实现、调试、测试与文档整理，实际执行证据和人工验收分别标注。
 
-自有源码尚未选择公开许可证；[许可选项](docs/LICENSING_OPTIONS.md)和 [第三方许可](docs/THIRD_PARTY.md)供所有者核对。当前为本地候选包，公开发布与许可选择由项目所有者确认。本次不制作视频/GIF，不自动公开推送。
+自有源码采用 [MIT许可证](LICENSE)，版权署名为 `Copyright (c) 2026 Wang Heng`；[许可决定与范围](docs/LICENSING_OPTIONS.md)及[第三方许可](docs/THIRD_PARTY.md)分别说明。项目所有者已授权创建公开GitHub仓库并推送；报名提交仍须另行授权。本次不制作视频/GIF。

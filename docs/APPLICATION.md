@@ -45,7 +45,7 @@
 
 ## 开发披露与发布状态
 
-项目采用 AI 编程助手参与实现、调试、测试和文档整理，人工操作与自动实验分别记录。自有源码许可证尚未选择，不能称为已经开源；[MIT 与 Apache-2.0 选项](LICENSING_OPTIONS.md)供所有者决定，第三方内容另按其条款处理。当前只生成本地可审阅候选包，公开发布、推送和报名提交须由所有者另行授权。
+项目采用 AI 编程助手参与实现、调试、测试和文档整理，人工操作与自动实验分别记录。本发布版自有源码采用 [MIT许可证](../LICENSE)，版权署名为 `Copyright (c) 2026 Wang Heng`；[许可决定与范围](LICENSING_OPTIONS.md)记录所有者的确认，第三方内容继续按其条款处理。所有者已授权创建公开GitHub仓库并推送，报名提交仍须另行授权。
 
 ## English reviewer summary
 
@@ -57,4 +57,4 @@ The [evaluation report](EVALUATION.md) records the latest regression and unified
 
 Object localization currently uses simulator truth. Grasping uses a checked fixed attachment rather than frictional contact; planning has local checks rather than general obstacle avoidance. Software Stop is not a certified hardware emergency stop. User diversity, illumination robustness, long-duration reliability, and physical accuracy remain unmeasured.
 
-The proposed on-site path is RDK X5 perception feeding the existing semantic interface and PC simulation. Physical control requires a compatible authorized arm, localization, calibration, and hardware safety checks. Neither RDK deployment nor physical pick-and-place has been validated. AI coding assistants contributed to implementation, debugging, testing, and documentation. The source license remains an owner decision, and this local candidate has not been published or submitted.
+The proposed on-site path is RDK X5 perception feeding the existing semantic interface and PC simulation. Physical control requires a compatible authorized arm, localization, calibration, and hardware safety checks. Neither RDK deployment nor physical pick-and-place has been validated. AI coding assistants contributed to implementation, debugging, testing, and documentation. The owner approved the MIT license for the project's own source, with Copyright (c) 2026 Wang Heng, and authorized public GitHub publication. Third-party terms remain applicable; hackathon submission requires separate authorization.

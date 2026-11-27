@@ -7,6 +7,7 @@ name = "mirrorbot-rdk"
 version = "0.1.0"
 description = "Hardware-free, semantic robot demonstration starter for the D-Robotics Hackathon"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.11,<3.13"
 authors = [{name = "MirrorBot Contributors"}]
 dependencies = []
